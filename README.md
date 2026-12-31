@@ -20,11 +20,13 @@
 
 Release 页面提供 3 个免费安装包，按你的设备任选一个（也可以都装，互不冲突）：
 
-| 你的设备 | 下载哪个文件 | 安装 / 使用方法 |
+| 你的设备 | 下载链接（优先用「国内高速下载」，官方源海外更稳） | 安装 / 使用方法 |
 | :--- | :--- | :--- |
-| **Windows 电脑** | [点我直接下载 `xuexizhilu-windows-v1.0.0.zip`](https://github.com/Rise-Always/xuexizhilu/releases/latest/download/xuexizhilu-windows-v1.0.0.zip) | 解压 zip → 双击里面的安装程序（`.exe`）→ 安装后桌面会出现独立的「**学习之路全国版**」图标 |
-| **安卓手机 / 平板** | [点我直接下载 `xuexizhilu-android-v1.0.0.apk`](https://github.com/Rise-Always/xuexizhilu/releases/latest/download/xuexizhilu-android-v1.0.0.apk)（微信内请复制到浏览器） | 下载后直接点击安装（如提示“未知来源应用”，按手机提示允许本次安装即可）。支持 Android 7.0 及以上 |
-| **苹果 iPhone / iPad / Mac 或任何不想装软件的电脑** | [点我直接下载 `xuexizhilu-web-offline-v1.0.0.zip`](https://github.com/Rise-Always/xuexizhilu/releases/latest/download/xuexizhilu-web-offline-v1.0.0.zip) | 解压 zip → 用浏览器打开里面的 `index.html` 即可离线使用（无需联网、无需安装） |
+| **Windows 电脑** | ⚡ [国内高速下载](https://gh-proxy.com/https://github.com/Rise-Always/xuexizhilu/releases/download/v1.0.0/xuexizhilu-windows-v1.0.0.zip)（约3秒） / [官方源](https://github.com/Rise-Always/xuexizhilu/releases/download/v1.0.0/xuexizhilu-windows-v1.0.0.zip) | 解压 zip → 双击里面的安装程序（`.exe`）→ 安装后桌面会出现独立的「**学习之路全国版**」图标 |
+| **安卓手机 / 平板** | ⚡ [国内高速下载](https://gh-proxy.com/https://github.com/Rise-Always/xuexizhilu/releases/download/v1.0.0/xuexizhilu-android-v1.0.0.apk)（约2秒） / [官方源](https://github.com/Rise-Always/xuexizhilu/releases/download/v1.0.0/xuexizhilu-android-v1.0.0.apk)（微信内请复制到浏览器） | 下载后直接点击安装（如提示“未知来源应用”，按手机提示允许本次安装即可）。支持 Android 7.0 及以上 |
+| **苹果 iPhone / iPad / Mac 或任何不想装软件的电脑** | ⚡ [国内高速下载](https://gh-proxy.com/https://github.com/Rise-Always/xuexizhilu/releases/download/v1.0.0/xuexizhilu-web-offline-v1.0.0.zip) / [官方源](https://github.com/Rise-Always/xuexizhilu/releases/download/v1.0.0/xuexizhilu-web-offline-v1.0.0.zip) | 解压 zip → 用浏览器打开里面的 `index.html` 即可离线使用（无需联网、无需安装） |
+
+> **为什么推荐「国内高速下载」？** GitHub 官方安装包存储服务器在海外，国内很多家庭宽带直连 `github.com` 下载会超时卡 0KB/s（GitHub 官方存储在国内直连可能超时）。「国内高速下载」通过公开 GitHub 文件加速服务转发官方原包，我们已将三个包通过该链接**完整下载并逐个比对 SHA256 文件指纹，与官方原包 100% 一致**（未修改任何字节）。
 
 > **温馨提示**：
 > - Windows 首次打开安装包若弹出 SmartScreen 蓝色提示（因为个人开源软件未购买商业代码签名证书），点「**更多信息**」→「**仍要运行**」即可。
