@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+
+<html lang="zh-CN">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+
+<title>语文英语最优学习方法 · 学习之路</title>
+
+<style>
+
+:root{--brand:#0f6b5c;--brand-soft:#e7f4f0;--ink:#1f2a27;--muted:#5b6b66;--bg:#f4f7f5;--card:#ffffff;--line:#dfe8e4;--warn:#fff6e8;--warn-b:#b86b16;--lime:#d9f2b7}
+
+*{box-sizing:border-box}
+
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei","PingFang SC",sans-serif;line-height:1.75;font-size:15px}
+
+a{color:var(--brand);text-decoration:none}
+
+.wrap{max-width:980px;margin:0 auto;padding:20px 16px 90px}
+
+.hero{background:linear-gradient(135deg,#0f6b5c,#16856f);color:#fff;border-radius:18px;padding:24px 24px 20px;margin-bottom:18px;box-shadow:0 8px 24px rgba(15,107,92,.18)}
+
+.hero h1{margin:0 0 8px;font-size:24px;line-height:1.35}
+
+.hero p{margin:0;opacity:.94;font-size:14px}
+
+.badges{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+
+.badge{background:rgba(255,255,255,.16);border-radius:999px;padding:4px 12px;font-size:12px}
+
+.top-actions{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0}
+
+.btn{display:inline-block;background:var(--brand);color:#fff;border:none;border-radius:10px;padding:9px 16px;font-size:14px;cursor:pointer}
+
+.btn.sec{background:#e3efe9;color:var(--brand)}
+
+.toc{position:sticky;top:0;z-index:5;background:rgba(244,247,245,.96);backdrop-filter:blur(6px);padding:10px 0;border-bottom:1px solid var(--line);margin-bottom:16px}
+
+.toc-inner{display:flex;flex-wrap:wrap;gap:6px;font-size:12px}
+
+.toc a{background:#fff;border:1px solid var(--line);border-radius:999px;padding:3px 10px;color:#2c4a43}
+
+.toc a:hover{background:var(--brand-soft)}
+
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px 22px;margin-bottom:16px;box-shadow:0 2px 10px rgba(20,60,45,.03)}
+
+h2{font-size:20px;margin:0 0 12px;color:var(--brand);border-left:4px solid var(--brand);padding-left:10px}
+
+h3{font-size:18px;margin:0 0 10px;display:flex;align-items:center;gap:10px}
+
+h3 .num{background:var(--brand);color:#fff;width:26px;height:26px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-size:14px;flex-shrink:0}
+
+h4{font-size:15px;margin:14px 0 6px;color:#243f37}
+
+.pre{white-space:pre-wrap;line-height:1.85}
+
+.goal{background:var(--brand-soft);color:#0d5246;border-radius:10px;padding:10px 12px;margin-bottom:12px;font-size:14px}
+
+.warn{background:var(--warn);border-radius:12px;padding:12px 14px;margin-top:14px;border-left:4px solid #e39a3b}
+
+.warn b{color:var(--warn-b)}
+
+.plan-box{margin-top:14px;background:#f7faf8;border:1px dashed #b9d4ca;border-radius:12px;padding:12px 14px}
+
+.plan-box>b{display:block;margin-bottom:8px;color:var(--brand)}
+
+.chk{display:flex;align-items:flex-start;gap:8px;padding:5px 0;cursor:pointer;border-bottom:1px solid #edf3f0}
+
+.chk:last-child{border-bottom:none}
+
+.chk input{margin-top:6px;accent-color:var(--brand);width:15px;height:15px;flex-shrink:0}
+
+.chk input:checked+span{text-decoration:line-through;color:#8aa199}
+
+.list{margin:8px 0;padding-left:22px}
+
+.list li{margin:5px 0}
+
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+
+@media(max-width:700px){.two-col{grid-template-columns:1fr}.card{padding:16px 15px}.hero h1{font-size:20px}}
+
+.sec-title{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;margin-top:24px}
+
+footer{text-align:center;color:var(--muted);font-size:12px;margin-top:30px}
+
+@media print{.toc,.top-actions,.btn{display:none!important}body{background:#fff}.card,.hero{box-shadow:none;break-inside:avoid}.hero{background:#fff;color:#000;border:1px solid #ccc}}
+
+{quiz_css}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="wrap">
+
+  <div class="hero">
+
+    <h1>语文与英语最优学习方法（三年长期有效 · 全国通用可执行版）</h1>
+
+    <p>适合全国高中生按自身基础与选科组合定制（建议每天 40–60 分钟） · 只讲能落地提分的动作、材料与工具</p>
+
+    <div class="badges"><span class="badge">不跟物化抢大块时间</span><span class="badge">真题高频优先</span><span class="badge">三行主动回想</span><span class="badge">1/2/4/7/15 天间隔复习</span><span class="badge">离线可用·勾选自动保存</span></div>
+
+  </div>
+
+
+
+  <div class="top-actions">
+
+    <button class="btn" onclick="window.print()">打印 / 导出 PDF</button>
+
+    <a class="btn sec" href="#materials">跳转到准备材料清单</a>
+
+    <button class="btn sec" onclick="if(confirm('确定清空本页所有已勾选的执行打卡吗？')){localStorage.removeItem('kp_lang_checks');renderChk();}">重置打卡勾选</button>
+
+  </div>
+
+
+
+  <nav class="toc"><div class="toc-inner">
+
+    <a href="#overview">总体策略</a><a href="#materials">准备材料</a>
+
+    <a href="#sec-chinese">语文总览</a><a href="#mod-chinese-1">名句默写（课标72篇）</a><a href="#mod-chinese-2">文言文阅读</a><a href="#mod-chinese-3">古代诗歌鉴赏</a><a href="#mod-chinese-4">现代文阅读</a><a href="#mod-chinese-5">语言文字运用</a><a href="#mod-chinese-6">高考作文</a>
+
+    <a href="#quiz-zh">语文真题练习</a>
+
+    <a href="#sec-english">英语总览</a><a href="#mod-english-1">高考词汇（3500–3600词）</a><a href="#mod-english-2">阅读理解与七选五</a><a href="#mod-english-3">完形填空与语法填空</a><a href="#mod-english-4">英语作文（应用文与读后续写）</a><a href="#mod-english-5">听力精听与语音语感</a><a href="#mod-english-6">英语错题复盘与真题三遍法</a>
+
+    <a href="#quiz-en">英语真题练习</a>
+
+    <a href="#review">间隔复习</a>
+
+  </div></nav>
+
+
+
+  <section class="card" id="overview">
+
+    <h2>一、总体策略与每天时间怎么分</h2>
+
+    <div class="pre">如果当前语文、英语基础薄弱，提分核心是“先抓背默与基础题的确定性得分，再用题型模板稳住中档题，最后靠限时真题闭环”。平时每天给语英合计40—50分钟：语文20分钟（早读10分钟背默＋晚自习10分钟文言或阅读改题）＋英语25分钟（早晚分开背词与阅读/听力），贵在天天不断。期末前冲刺以近三年真题为纲：语文主攻默写、文言实词、语用与作文框架，英语主攻高频词、阅读定位、听力场景与应用文模板，每周一次小限时测并做错题五问订正。三年路线分三步：高一打基础记背，吃透课本文言、72篇古诗文与3500—3600词；高二题型模型化，把阅读、语用和写作整理成固定步骤与素材库；高三真题套卷与限时闭环，严格按高考时长整卷训练、涂卡和归因，逐轮压缩失分清单。</div>
+
+  </section>
+
+
+
+  <section class="card" id="materials">
+
+    <h2>二、要准备什么材料（照单备齐，不花冤枉钱）</h2>
+
+    <ol class="list"><li>人教版语文必修上、必修下、选择性必修上中下五本课本：作为文言实词、虚词、文化常识和课内古诗文的母本；每天对照课下注释圈画重点实词，早读按篇目朗读翻译，试卷中遇到的课内迁移词句回到课本页码贴标签。</li><li>课标古诗文72篇口袋书或打印表：把72篇按“已熟、卡壳、未背”三色标记贴在目录上，每天指定2—3句或1小段滚动背诵，遮住下句做提示背诵，易错字用红笔单独圈出并贴书桌前，15天一轮清账。</li><li>高考语文真题分类汇编（全国甲/乙卷、新课标I/II卷）：不按套乱刷，先按题型拆用——默写每天抽2题、文言实词与翻译每天1组、信息类/文学类阅读隔天精练1题、语用隔天1组；严格对照参考答案划分点标出自己的漏点。</li><li>高考英语真题册（2020—2026全国卷）：前期只精做阅读与七选五，每篇限时8—10分钟，题干定位句画横线、生词摘录并归纳同义替换；后期高三再按整卷限时完成，作文对照范文改写并二次默写。</li><li>英语真题听力音频（学校资源或手机本地mp3）：每天10分钟精听1段真题材料，第一遍盲听做题，第二遍看原文查连读、弱读与失分场景词，第三遍跟读并脱稿复述关键数字、人物与态度，每周复盘错因分类。</li><li>英语3500—3600词汇书或乱序高频词表：优先背高频与熟词生义，每天新学25—30词，遮住中文说英文、遮住英文说中文双向检测；用符号区分“一眼会、迟疑、不会”，只把迟疑和不会的词带入次日1/2/4/7/15天复习队列。</li><li>英语单词小卡片或Anki记忆软件：正面写英文单词（或真题原句挖空），背面写词性、核心义项和1个真题搭配；等公交、饭前等碎片时间刷Anki到期卡片，纸质卡每天控制在40张以内，连续3次答对才移出短期卡盒。</li><li>自选英语课外阅读材料（如外刊简写本或同步阅读）：作为真题之外的日常阅读补充，每天晚自习用10—12分钟限时做1篇，先题后文找定位词；做完必须口头用三行说清主旨、每段作用与错题依据，并把生词并入单词复习表而非孤立抄写。</li><li>活页错题本3本（语文/英语/作文素材分开）：语文本记古诗文易错字、文言实词和阅读漏掉的采分点；英语本记语法错因、阅读同义替换陷阱与写作句型；作文素材本分人物、科技、家国、青年奋斗四类活页归档，按错题五问定期重做。</li><li>中文语音听写或默写本：每天早读最后用2—4分钟默写当天古诗文名句，或用手机中文语音听写朗读易错字词、文言实词释义进行自我检测；默写本只写完整句与标点后对照原文批改，错1字整句重写3遍并标下次复测日。</li><li>红蓝黑三色笔、计时器与高考应用文答题卡练字纸：黑笔限时独立作答，蓝笔写自己补充的思考，红笔只对答案采分点与批改符号，三色区分防止抄答案假会；计时器用于阅读、语用与写作限时，练字纸专练英语应用文卷面，要求字母倾斜一致、无连笔涂改。</li></ol>
+
+  </section>
+
+
+
+  <div class="sec-title" id="sec-chinese"><h2 style="border:none;padding:0;margin:0">三、语文专项最优方法（目标先冲 90 保 100）</h2></div>
+
+  <section class="card">
+
+    <h3 style="font-size:16px;color:var(--brand)">现状诊断与板块提分优先级</h3>
+
+    <div class="pre">语文基础薄弱时主要丢分在四点：①默写零敲碎打，72篇背默断断续续，易错字、通假字反复错，送分题不稳；②文言实词储备不足，凭现代汉语语感猜词义，翻译漏关键实词、活用与特殊句式；③现代文阅读凭感觉答，不定位原文区间，不按“术语＋文本依据”分点，写得多却踩不到采分点；④作文结构散、素材少，中心论点不明或中途偏移，主体段堆故事缺分析回扣，卷面涂改也拉低印象分。提分按性价比排序：默写＋文言＋作文框架优先。先用1个月保默写少丢分，每天滚动背高频实词与翻译句式，同步固定五段结构、背熟四类素材；基础稳后再练语用规律与现代文分点模板，先吃透送分和中低档题。</div>
+
+    <h3 style="font-size:16px;color:var(--brand);margin-top:16px">每天怎么排 &amp; 周末怎么安排</h3>
+
+    <ul class="list"><li>每天语文20分钟固定流程：【早读10分钟背默】①前2分钟不看书回想昨天背的句子与5个文言实词，卡壳处画问号；②中间5分钟朗读并背新内容（古诗文2—3句或文言实词5个），每句先理解意思再抓易错字；③最后3分钟在默写本上完整默写，红笔对照课本逐字改，错字整句重写1遍并标1/2/4/7/15天复测日期。【晚自习10分钟文言或阅读1题对答案改采分点】①前4分钟用计时器限时独立完成1道文言翻译/实词题，或1道现代文阅读简答题，黑笔分点写；②中间4分钟用蓝笔对照真题答案，把自己的漏点逐条写成规范术语和原文依据，不允许整段抄答案；③最后2分钟用红笔在错题本写错题五问关键词（错因、原文依据、漏的采分术语、正确表述、重做日期），3天后遮住答案重做。</li><li>周末90分钟语文安排：①0—20分钟（20分钟）做本周滚动测：默写8句古诗文＋翻译5个文言实词＋口头复述六类病句标志，红笔当场批改并算正确率；②20—45分钟（25分钟）精练现代文阅读2道简答题，每题限时6分钟作答、6分钟对照真题答案补分点，按“人物/情节/环境/主题”或“术语＋证据＋作用”改写答案；③45—70分钟（25分钟）作文专项：前10分钟按人物、科技、家国、青年奋斗四类整理或背诵本周素材卡各1例，后15分钟限时仿写1个200字主体议论段（含分论点、事例与分析回扣句）或每两周写1篇完整作文的一部分；④70—90分钟（20分钟）做语言文字运用1组（成语、病句、补写各1题）并完成本周错题五问归档，圈出下周早读优先复测的10个易错点。</li></ul>
+
+  </section>
+
+  
+
+    <article class="card mod" id="mod-chinese-1">
+
+      <h3><span class="num">1</span>名句默写（课标72篇）</h3>
+
+      <div class="goal"><b>目标与见效周期：</b>针对古诗文默写基础薄弱、易错字较多的情况，用30天按考频梯队把必修+选必教材必背古诗文（课标72篇，以学校发的《古诗文72篇》清单为准）第一轮过一遍：40首诗词曲短篇做到全文或指定段成诵，长篇文言先拿下高考标星高频句群（第二轮再扩全篇）。目标期末默写题6分先稳拿4–5分、60天内冲5–6分；若学校公布期末只考部分篇目，立即优先保校内考试清单篇目满分。</div>
+
+      <h4>最优执行方法（照着做）</h4>
+
+      <div class="pre">按考频分三梯队推进：第一梯队（前10天）放《论语》十二章、《劝学》《师说》《赤壁赋》《阿房宫赋》等文言高频句群与《蜀道难》《琵琶行》《登高》《念奴娇·赤壁怀古》等名篇，文言文先背高频句群再扩段，短诗词曲尽量全文成诵；第二梯队（11–22天）过课内常考古文名段与唐宋诗词；第三梯队（23–28天）补齐先秦诸子、史传及短篇词曲，第29–30天混抽总测。以理解性默写为主：先抓题干情境关键词（修辞、意象、情感、观点），遮住上句想下句、再反向默上句，不死背顺序。配合三行主动回想（核心名句/情境触发词/易错字）和错题五问归因：把错字分为同音混写、偏旁错、通假字擅改、漏虚词、情境误判五类记入错字本，按第1、2、4、7、15天间隔复测，连错两次进每日首测红卡。</div>
+
+      <div class="warn"><b>最容易丢分的坑（避开就少丢分）：</b><ul class="list"><li>只会按原文顺序顺背，看不懂理解性情境题干：高考和期末考情境默写，必须圈出题干里的修辞、意象、情感或位置提示词再写句，避免写出本诗名句却文不对题。</li><li>通假字擅自改成现代通用字：如《劝学》“生非异也”写“生”、《师说》“传道受业”写“受”，必须按课本原字书写，不能写自己以为对的同音字。</li><li>同音字、形近字凭感觉混写：如“唯/惟”“萧萧/潇潇”“沧海/苍海”“锱铢”偏旁写错，必须在错字本里组词辨形并正楷写3遍，隔天闭卷重默。</li><li>长篇古诗文每天强求逐字全默导致崩溃：《蜀道难》《琵琶行》《过秦论》等第一轮先抓标星高频句群并切块默写，第二轮再扩成全篇，避免因完不成而断档。</li></ul></div>
+
+      <div class="plan-box"><b>第一周落地执行清单（做完一项勾一项，本机自动保存）：</b><label class="chk"><input type="checkbox" data-kpchk="mod-chinese-1_c0"><span>第1天：【第一梯队】《论语》十二章全章＋苏轼《念奴娇·赤壁怀古》全词，在目录标D+1/2/4/7/15复测日。易错字复盘：“篑”（未成一篑）、“弘毅”“迩之事父”、“喻于义”；词中“羽扇纶巾”（纶）、“樯橹”（樯橹）、“一尊还酹江月”（尊按课本、酹），错字正楷写3遍。</span></label><label class="chk"><input type="checkbox" data-kpchk="mod-chinese-1_c1"><span>第2天：【第一梯队】《劝学》高频比喻论证句群＋李白《梦游天姥吟留别》全诗；重默第1天错句。易错字复盘：劝学“学不可以已”（已）、“輮使之然也”（輮按课本）、“生非异也”（生通性按原文）、“跬步”“锲而不舍，金石可镂”（锲、镂）；梦游天姥吟留别“脚著谢公屐”（屐）、“渌水荡漾清猿啼”（渌）、“熊咆龙吟殷岩泉”（殷）、“訇然中开”（訇）、“长嗟”（嗟），易错字复盘入本。</span></label><label class="chk"><input type="checkbox" data-kpchk="mod-chinese-1_c2"><span>第3天：【第一梯队】《师说》第1–3段核心句群＋李煜《虞美人》全词；复习第1天D+2卡。易错字复盘：“传道受业”的“受”（通授按原文）与“授之书”的“授”区分、“句读”、“官盛则近谀”（谀）、“君子不齿”；虞美人“雕栏玉砌应犹在”（栏、砌）、“恰似一江春水向东流”（恰）。</span></label><label class="chk"><input type="checkbox" data-kpchk="mod-chinese-1_c3"><span>第4天：【第一梯队】《赤壁赋》高频写景哲理句群（清风徐来、寄蜉蝣、惟江上之清风段）＋曹操《短歌行》全诗；复习第2天D+2卡。易错字复盘：“寄蜉蝣于天地，渺沧海之一粟”（蜉蝣、粟非栗）、“舞幽壑之潜蛟”（壑）、“横槊赋诗”（槊）；短歌行“周公吐哺”（哺）、“青青子衿”（衿）、“食野之苹”（苹非萍）、“慨当以慷”（慷）。</span></label><label class="chk"><input type="checkbox" data-kpchk="mod-chinese-1_c4"><span>第5天：【第一梯队】《阿房宫赋》标星描写与议论句群＋王安石《桂枝香·金陵怀古》全词；复习第3、4天到期卡。易错字复盘：“廊腰缦回”（缦）、“檐牙高啄”（啄）、“鼎铛玉石，金块珠砾”（铛、砾）、“戍卒叫”（戍非戌）；桂枝香“千里澄江似练”（澄、练）、“征帆去棹残阳里”（棹）、“后庭遗曲”（遗）。</span></label><label class="chk"><input type="checkbox" data-kpchk="mod-chinese-1_c5"><span>第6天：【第一梯队】白居易《琵琶行》高考标星句群（描写音乐与同是天涯沦落人段，全篇分两轮背）＋《诗经·无衣》全诗；复习第4、5天到期卡。易错字复盘：“千呼万唤始出来”（始非使）、“间关莺语花底滑”（莺）、“东船西舫”（舫）、“唯见江心秋月白”；无衣“与子同袍”“与子偕行”（袍、偕）。</span></label><label class="chk"><input type="checkbox" data-kpchk="mod-chinese-1_c6"><span>第7天：【第一梯队+周清1】杜甫《登高》《蜀相》两首全诗＋10分钟混抽第1–6天20个情境题干周清。易错字复盘：“无边落木萧萧下”（萧萧）、“万里悲秋常作客”（常非长）、“繁霜鬓”“潦倒新停”（鬓、潦）；“锦官城外柏森森”（祠、森）、“映阶碧草”“隔叶黄鹂”（隔叶非隔帘、鹂）、“三顾频烦”（频烦）、“出师未捷”（捷）。</span></label><label class="chk"><input type="checkbox" data-kpchk="mod-chinese-1_c7"><span>第8天：【第一梯队】李白《蜀道难》标星句群（连峰、剑阁与惊叹句）＋《逍遥游》高频衔接句（如抟扶摇而上者九万里，按本省要求和学校清单选背；《五石之瓠》另列第25天）；复习第5、6天到期卡。易错字复盘：“连峰去天不盈尺”（盈）、“倚绝壁”（倚）、“扪参历井仰胁息”（参、胁）、“磨牙吮血”（吮）；逍遥游“抟扶摇”（抟）。</span></label><label class="chk"><input type="checkbox" data-kpchk="mod-chinese-1_c8"><span>第9天：【第一梯队】《蜀道难》剩余名段补齐＋陶渊明《归园田居（其一）》全诗；复习第7天到期卡与本周红签卡。易错字复盘：“蜀道之难，难于上青天”（于）、“侧身西望长咨嗟”（咨嗟）；归园田居“羁鸟恋旧林”（羁）、“暧暧远人村”（暧暧）、“依依墟里烟”（墟）、“久在樊笼里”（樊）。</span></label><label class="chk"><input type="checkbox" data-kpchk="mod-chinese-1_c9"><span>第10天：【第一梯队+周清2】李清照《声声慢》、辛弃疾《永遇乐·京口北固亭怀古》、李商隐《锦瑟》三首全篇＋混抽20句周清。易错字复盘：“乍暖还寒”（乍）、“怎一个愁字了得”（次第）；“金戈铁马”（戈）、“封狼居胥”（胥）、“赢得仓皇北顾”（仓皇非惶）、“佛狸祠下”（狸）；“庄生晓梦迷蝴蝶”（晓）、“沧海月明珠有泪”（沧非苍）、“只是当时已惘然”（惘）。</span></label><label class="chk"><input type="checkbox" data-kpchk="mod-chinese-1_c10"><span>第11天：【第二梯队】魏征《谏太宗十思疏》高频句群＋王安石《答司马谏议书》标星段；复习第9、10天到期卡。易错字复盘：“求木之长者，必固其根本”（固）、“载舟覆舟，所宜深慎”（惟、慎）、“简能而任之”（简）、“鸣琴垂拱”（拱）；“辟邪说，难壬人”（辟、壬）、“度义而后动”（度）、“人习于苟且”（苟）。</span></label><label class="chk"><input type="checkbox" data-kpchk="mod-chinese-1_c11"><span>第12天：【第二梯队】李密《陈情表》高频抒情段＋司马迁《屈原列传（节选）》标星句群（其志洁故其称物芳段）；复习第10、11天到期卡。易错字复盘：“外无期功强近之亲”（期功）、“内无应门五尺之僮”（僮）、“茕茕孑立，形影相吊”（茕、孑）、“日薄西山”“生当陨首”（薄、陨）；屈原列传“其志洁”“濯淖污泥”（濯淖）、“蝉蜕于浊秽”（蜕）。</span></label><label class="chk"><input type="checkbox" data-kpchk="mod-chinese-1_c12"><span>第13天：【第二梯队】王羲之《兰亭集序》高频句群＋陶渊明《归去来兮辞》标星句（写景与归隐名句）；复习第11、12天到期卡。易错字复盘：“崇山峻岭”“茂林修竹”（崇、修）、“清流激湍”（湍）、“惠风和畅”（惠非慧）、“一死生为虚诞”（诞）；“舟遥遥以轻飏”（飏）、“泉涓涓而始流”（涓）、“云无心以出岫”（岫）、“登东皋以舒啸”（皋）。</span></label><label class="chk"><input type="checkbox" data-kpchk="mod-chinese-1_c13"><span>第14天：【第二梯队+周清3】归有光《项脊轩志》高频句群＋欧阳修《五代史伶官传序》名句群＋混抽20句周清。易错字复盘：“庭有枇杷树”（枇杷）、“迨诸父异爨”（迨、爨）、“冥然兀坐，万籁有声”（冥、籁）；“忧劳可以兴国，逸豫可以亡身”（逸豫）、“祸患常积于忽微”（祸患）、“智勇多困于所溺”（溺）。</span></label><label class="chk"><input type="checkbox" data-kpchk="mod-chinese-1_c14"><span>第15天：【第二梯队】贾谊《过秦论（上）》标星议论句＋苏洵《六国论》高频论点句＋李斯《谏逐客书》标星句（泰山不让土壤段）；复习第12、13天到期卡。易错字复盘：“振长策而御宇内”（策）、“销锋镝”（镝）、“七庙隳”（隳）；“弊在赂秦”（赂）、“抱薪救火”（薪）；谏逐客书“泰山不让土壤”（让）、“河海不择细流”（择）、“却客而不内”的“内”（通纳按原文）。</span></label><label class="chk"><input type="checkbox" data-kpchk="mod-chinese-1_c15"><span>第16天：【第二梯队】屈原《离骚（节选）》课本背诵段＋《诗经·静女》全文＋《涉江采芙蓉》全诗；复习第14、15天到期卡。易错字复盘：“长太息以掩涕兮”（涕）、“虽九死其犹未悔”（犹）、“虽体解吾犹未变兮”（体解）、“余独好修以为常”（修）；静女“静女其姝，俟我于城隅”（姝、俟、隅）、“爱而不见，搔首踟蹰”（爱按课本、踟蹰）、“贻我彤管”“洵美且异”（贻、洵）；涉江“采之欲遗谁”（遗）。</span></label><label class="chk"><input type="checkbox" data-kpchk="mod-chinese-1_c16"><span>第17天：【第二梯队】《诗经·氓》标星段＋王维《山居秋暝》全诗＋杜甫《客至》全诗；复习第15、16天到期卡。易错字复盘：“氓之蚩蚩，抱布贸丝”（蚩、贸）、“淇水汤汤，渐车帷裳”（汤、帷）、“夙兴夜寐，靡有朝矣”（夙、靡）、“隰则有泮”（隰、泮）；山居秋暝“竹喧归浣女”（喧、浣）、“随意春芳歇”（歇）；客至“花径不曾缘客扫”（缘）、“盘飧市远无兼味”（飧）、“隔篱呼取尽余杯”（篱）。</span></label><label class="chk"><input type="checkbox" data-kpchk="mod-chinese-1_c17"><span>第18天：【第二梯队】杜甫《登岳阳楼》、陆游《书愤》与《临安春雨初霁》三首全诗；复习第16、17天到期卡。易错字复盘：“吴楚东南坼”（坼）、“乾坤日夜浮”（坤）、“戎马关山北，凭轩涕泗流”（戎、涕泗）；“楼船夜雪瓜洲渡”（洲）、“铁马秋风大散关”、“塞上长城空自许”、“出师一表真名世”（名非明）；“深巷明朝卖杏花”（巷）、“矮纸斜行闲作草”（矮）、“素衣莫起风尘叹”（素）。</span></label><label class="chk"><input type="checkbox" data-kpchk="mod-chinese-1_c18"><span>第19天：【第二梯队】柳永《望海潮》、姜夔《扬州慢》名段与汤显祖《游园·皂罗袍》曲段；复习第17、18天到期卡。易错字复盘：“东南形胜”“三吴都会”（形胜）、“烟柳画桥，风帘翠幕”（帘）、“市列珠玑，户盈罗绮”（玑、绮）、“羌管弄晴”（羌）；“淮左名都”“黍离之悲”（淮、黍）、“荠麦青青”（荠）、“波心荡、冷月无声”（荡）；游园“姹紫嫣红”（姹嫣）、“良辰美景奈何天”（奈）、“赏心乐事谁家院”（顺序别颠倒）、“锦屏人忒看的这韶光贱”（忒、韶）。</span></label><label class="chk"><input type="checkbox" data-kpchk="mod-chinese-1_c19"><span>第20天：【第二梯队】柳宗元《种树郭橐驼传》高频寓意句＋苏轼《石钟山记》理趣写景句群；复习第18、19天到期卡。易错字复盘：种树郭橐驼传“橐驼”（橐）、“其本欲舒，其培欲平”（培）、“其莳也若子”（莳）、“早缫而绪”（缫、而按课本）；石钟山记“彭蠡之口”（蠡）、“郦元”（郦）、“扣而聆之”（聆）、“桴止响腾”（桴）、“事不目见耳闻，而臆断其有无”（臆）。</span></label><label class="chk"><input type="checkbox" data-kpchk="mod-chinese-1_c20"><span>第21天：【第二梯队】《苏武传》标星句群（杖汉节牧羊、不屈节辱命段）＋张孝祥《念奴娇·过洞庭》全词；复习第19、20天到期卡，先默昨日错句再背新句。易错字复盘：苏武传“杖汉节牧羊，卧起操持”（杖、操持）、“节旄尽落”（旄）、“屈节辱命”（屈）、“武留匈奴凡十九岁”（凡）；过洞庭“玉鉴琼田三万顷”（鉴、顷）、“素月分辉，明河共影”（辉、影）、“表里俱澄澈”（澄澈）、“短发萧骚襟袖冷”（萧骚）。</span></label><label class="chk"><input type="checkbox" data-kpchk="mod-chinese-1_c21"><span>第22天：【第二梯队收尾+周清4】孟子《齐桓晋文之事》标星句群＋《庄子·庖丁解牛》标星句群＋混抽20句周清（至此第二梯队主体过完，第三梯队短篇词曲在第26—29天完成；诗词曲以学校《古诗文72篇》清单核对）。易错字复盘：“保民而王，莫之能御也”（御）、“吾不忍其觳觫”（觳觫）、“缘木求鱼”（缘）、“老吾老，以及人之老”（及）；庖丁解牛“庖丁”（庖）、“砉然向然”（砉、向按课本）、“批大郤”（郤）、“踌躇满志”。</span></label><label class="chk"><input type="checkbox" data-kpchk="mod-chinese-1_c22"><span>第23天：【第三梯队】《大学之道》全文＋《人皆有不忍人之心》全文；复习第21、22天到期卡。易错字复盘：“在明明德”“在亲民”“在止于至善”（德、善）、“物有本末，事有终始”（末）、“先诚其意”（诚）、“自天子以至于庶人”（庶）；人皆有不忍人之心“今人乍见孺子”（乍、孺）、“恻隐之心，仁之端也”（恻隐、端）、“无辞让之心”（辞让）、“苟能充之”（苟、充）。</span></label><label class="chk"><input type="checkbox" data-kpchk="mod-chinese-1_c23"><span>第24天：【第三梯队】《老子》四章（老子四章）全文＋墨子《兼爱》核心段；复习第22、23天到期卡。易错字复盘：老子四章“埴以为器”（埴）、“凿户牖以为室”（户牖）、“自矜者不长”（矜）、“自胜者强”（胜）、“慎终如始，则无败事”（慎）；兼爱“视父兄与君若其身”（若）、“察此何自起”（察）、“皆起不相爱”（虚词皆）。</span></label><label class="chk"><input type="checkbox" data-kpchk="mod-chinese-1_c24"><span>第25天：【第三梯队】《礼运》大道之行也（礼运大同篇）全文＋《五石之瓠》（《庄子·逍遥游》）全文；复习第23、24天到期卡。易错字复盘：礼运大同篇“天下为公”（公）、“选贤与能”的“与”（通举按原文）、“讲信修睦”（睦）、“矜寡孤独废疾者”（矜按课本）、“盗窃乱贼而不作”（盗、作）；五石之瓠“五石之瓠”（瓠）、“剖之以为瓢”（瓢）、“不龟手之药”的“龟”（按课本）、“浮乎江湖”（江湖）。</span></label><label class="chk"><input type="checkbox" data-kpchk="mod-chinese-1_c25"><span>第26天：【第三梯队】《子路、曾皙、冉有、公西华侍坐》（侍坐）名句段＋姚鼐《登泰山记》写景名句段＋司马迁《报任安书》名段衔接；复习第24、25天到期卡。易错字复盘：“莫春者，春服既成”的“莫”（通暮按原文）、“冠者五六人”（冠）、“浴沂风雩”（沂、雩）、“咏而归”“夫子哂之”（咏、哂）；登泰山记“苍山负雪，明烛天南”（负）、“须臾成五采”的“采”（按课本）、“绛皓驳色”（绛皓）；报任安书“或重于泰山，或轻于鸿毛”（鸿）、“究天人之际”（究）。</span></label><label class="chk"><input type="checkbox" data-kpchk="mod-chinese-1_c26"><span>第27天：【第三梯队】张若虚《春江花月夜》标星名句段＋李白《将进酒》全诗＋黄庭坚《登快阁》全诗；复习第25、26天到期卡。易错字复盘：“江流宛转绕芳甸”（宛、甸）、“玉户帘中卷不去”（卷）、“江畔何人初见月”（畔）；将进酒“天生我材必有用”（材非才）、“千金散尽还复来”（散）、“钟鼓馔玉不足贵”（馔）、“古来圣贤皆寂寞”（寂）；登快阁“痴儿了却公家事”（痴）、“落木千山天远大，澄江一道月分明”（澄）、“朱弦已为佳人绝”（弦）、“青眼聊因美酒横”（聊、横）。</span></label><label class="chk"><input type="checkbox" data-kpchk="mod-chinese-1_c27"><span>第28天：【第三梯队】高适《燕歌行》标星段＋鲍照《拟行路难（其四）》全诗＋李贺《李凭箜篌引》标星段＋温庭筠《菩萨蛮》全词＋苏轼《江城子·乙卯正月二十日夜记梦》全词（早读背前两首，晚自习默后三首）；复习第26、27天到期卡。易错字复盘：“校尉羽书飞瀚海”（瀚）、“美人帐下犹歌舞”（帐下）、“铁衣远戍辛勤久，玉箸应啼别离后”（戍、箸）；拟行路难“泻水置平地”（泻）、“举杯断绝歌路难”（酌、绝）、“吞声踯躅”（踯躅）；李凭箜篌引“吴丝蜀桐张高秋”（桐）、“昆山玉碎凤凰叫”（凰）、“女娲炼石”（娲）、“二十三丝动紫皇”、“老鱼跳波瘦蛟舞”（蛟）；菩萨蛮“鬓云欲度香腮雪”（鬓、腮）、“懒起画蛾眉”（蛾非娥）、“新帖绣罗襦”（帖、襦、鹧鸪）；江城子“十年生死两茫茫”（茫）、“尘满面，鬓如霜”（鬓）、“夜来幽梦忽还乡”（幽）、“惟有泪千行”（惟按课本）、“明月夜，短松冈”（冈非岗）。</span></label><label class="chk"><input type="checkbox" data-kpchk="mod-chinese-1_c28"><span>第29天：【第三梯队清库】周邦彦《苏幕遮》（燎沉香）、秦观《鹊桥仙》（纤云弄巧）、辛弃疾《菩萨蛮·书江西造口壁》《青玉案·元夕》、刘克庄《贺新郎》（国脉微如缕）五首词（早读前两首、晚自习后三首默写）＋40首诗词曲目录全勾选核对；复习第27、28天到期卡。易错字复盘：“燎沉香，消溽暑”（燎、溽）、“叶上初阳干宿雨”（宿雨）、“水面清圆”（圆非园）；“纤云弄巧”“银汉迢迢暗度”（纤、迢）、“又岂在朝朝暮暮”（岂、暮）；“郁孤台下清江水”（郁孤）、“青山遮不住，毕竟东流去”（毕竟）；“蛾儿雪柳黄金缕”（蛾）、“众里寻他千百度”“灯火阑珊处”（蓦、阑珊）；“国脉微如缕”（缕）、“问长缨何时入手，缚将戎主”（缨、缚）。</span></label><label class="chk"><input type="checkbox" data-kpchk="mod-chinese-1_c29"><span>第30天：【第一轮总验收】按学校发的《古诗文72篇》清单逐篇勾选核对（必修+选必教材必背篇目共72篇，以学校清单为准；本表每天篇目按教材必背编排，清单内未列到的以学校清单补齐；选修12篇若本省统考不考则降为熟读核心句）＋随机抽30个情境题干限时闭卷默写（文言12句、诗词曲18句）。易错字复盘：把本次卷面所有错字按错题五问归因分为“想不起句、同音偏旁错、通假擅改、漏虚词”四类写进顽固错字表，连错2次的字组词辨形正楷写3遍，未过关篇目排入第31—60天第二轮表并按第1、2、4、7、15天继续复测。</span></label></div>
+
+    </article>
+
+    <article class="card mod" id="mod-chinese-2">
+
+      <h3><span class="num">2</span>文言文阅读</h3>
+
+      <div class="goal"><b>目标与见效周期：</b>用每天晚自习语文轮换块7–10分钟（每周3–4次）加周末一次限时验收，4周过完120个常见文言实词与18个虚词的核心高频义（每周约30个实词、4–5个虚词）；第2周起每两天精练1篇高考文言片段或精翻3句真题。目标4周后能主动找出并译准实词、句式采分点，文言文翻译与文意选择题合计多拿4–6分。</div>
+
+      <h4>最优执行方法（照着做）</h4>
+
+      <div class="pre">①120个实词分4批每周30个，只背1–2个高频义加1句课文例，联想串多义（兵：兵器→士兵→战争）；18个虚词（之、其、而、以、于、为、则、者、也、焉、乎、乃、且、所、因、若、与、何）每周4–5个。②断句三刀法：一刀找谓语动词与“曰、云”对话标志定主谓宾切大句；二刀抓句首句末虚词（夫、盖、者、也、矣）断句；三刀按对称排比与事理微调，先断最有把握处。③翻译用“留、删、调、换、补、贯”六字诀（留专名、删虚词、调倒装、换古义通假、补省略、贯通意），核对得分点：关键实词、虚词活用、特殊句式（判断/被动/倒装/省略）必译。④文意概括拆选项“谁、何时、何事、何因”回原文比对，防张冠李戴、时序颠倒、因果强加。⑤每日三行主动回想（实词/虚词/漏点），错题用错题五问归因并按第1、2、4、7、15天重译。</div>
+
+      <div class="warn"><b>最容易丢分的坑（避开就少丢分）：</b><ul class="list"><li>拿现代双音节词义硬套古汉语单音节词：如“妻子”指妻子和儿女、“地方”指土地方圆、“交通”指交错相通，翻译漏译一个实词就丢一个采分点。</li><li>断句凭感觉一路顺读：不分清谓语动词属于哪个人物、主语在哪里转换，导致把下一分句的主语并到上一句；要先用动词和虚词标志切大段再细分。</li><li>翻译漏掉词类活用与特殊句式：名词作动词、使动意动（如“耻学于师”的“耻”要译成“以……为耻”）、被动句和宾语前置没还原，句意大意对了也扣分。</li><li>文意理解题只看选项讲得通就勾：不回原文核对人物、时间与因果词，掉进张冠李戴（把甲的事安给乙）、时序颠倒（把后来发生的说成先前）、因果强加（原文两件事并列却说成因果）。</li></ul></div>
+
+      <div class="plan-box"><b>第一周落地执行清单（做完一项勾一项，本机自动保存）：</b><label class="chk"><input type="checkbox" data-kpchk="mod-chinese-2_c0"><span>第1天：背第一批实词前15个（如爱、安、被、倍、本、鄙、兵、病、察、朝、曾、乘、诚、除、辞，按手头实词表顺序勾15个）与虚词“之、其”的3种核心用法；每个写1句课文例句并合书做三行回想。</span></label><label class="chk"><input type="checkbox" data-kpchk="mod-chinese-2_c1"><span>第2天：背第一批实词第16–30个与虚词“而、以”的连词/介词用法；用“断句三刀法”做3道高考文言断句选择题，每题用斜线画出你切的三刀并写明依据。</span></label><label class="chk"><input type="checkbox" data-kpchk="mod-chinese-2_c2"><span>第3天：复习第1天实虚词卡（D+1复测）并学新30个实词中的后15个；精翻2句含被动句和省略句的真题，用蓝笔在译句中标出补出的主语和被动标志。</span></label><label class="chk"><input type="checkbox" data-kpchk="mod-chinese-2_c3"><span>第4天：背虚词“于、为、则”各2个高频义；做1篇300字左右高考文言节选（限时12分钟），先独立断句再对答案，错题用错题五问写清错在谓语判断还是虚词。</span></label><label class="chk"><input type="checkbox" data-kpchk="mod-chinese-2_c4"><span>第5天：复习第2、3天到期实词卡（D+2/D+1节点）并学第二批实词15个；专练“留、删、调、换、补、贯”六字诀，找2句宾语前置句（如“句读之不知，惑之不解”）改写成现代汉语语序再翻译。</span></label><label class="chk"><input type="checkbox" data-kpchk="mod-chinese-2_c5"><span>第6天：背虚词“者、也、焉、乎”核心用法；精做1道文意概括选择题，把四个选项各拆成“谁、何时、何事、何因”四栏回原文画线，找出张冠李戴或时序颠倒的干扰点。</span></label><label class="chk"><input type="checkbox" data-kpchk="mod-chinese-2_c6"><span>第7天：周检（25分钟）：闭卷快答本周学过的30个实词高频义与6个虚词用法，限时做1篇完整文言真题片段（约15分钟），对答案后统计漏译实词数，并把未过关词条排入第8、9、11、14、22天复测。</span></label></div>
+
+    </article>
+
+    <article class="card mod" id="mod-chinese-3">
+
+      <h3><span class="num">3</span>古代诗歌鉴赏</h3>
+
+      <div class="goal"><b>目标与见效周期：</b>针对诗歌鉴赏看不懂、答不到采分点的现状，用每周3–4次晚自习微练（每次10–12分钟）配周末1首精练，4周掌握读诗四看、八类情感词库与三段式答题模板；目标主观题6分从常得1–2分提升到稳定拿4分左右，客观选择题能排除明显情感与手法错项。</div>
+
+      <h4>最优执行方法（照着做）</h4>
+
+      <div class="pre">①读诗四看：标题抓题材（送别、咏史、登临），作者联生平背景，注释找时代典故与写作缘起（常含答题提示），意象组合定画面基调（枯藤瘦马萧瑟、明月松间清幽）。②情感词库配意象分八类：羁旅思乡、送别惜别、壮志难酬、忧国伤时、归隐闲适、咏史怀古、边塞征战、咏物言志，每类背4个规范术语，禁写空泛“有感情”。③炼字炼句模板：释字义或点活用→代入原句描画面（译该句）→说效果（动静/虚实/表现力）与情感。④表现手法按“点手法—引诗句分析怎么用—写景物人物特点与情感”三步：借景抒情看情景关系，托物言志抓物我共性，用典写出处原意与今意对比，对比衬托写明谁衬谁、突出什么。⑤名句赏析做到“证据句+情感”对应；错题用错题五问归因（意象/手法/术语/贴诗句），合书三行主动回想，按第1、2、4、7、15天重做。</div>
+
+      <div class="warn"><b>最容易丢分的坑（避开就少丢分）：</b><ul class="list"><li>不读注释和标题直接套“热爱祖国、向往自然”：注释若提示贬谪、战乱或友人离世，情感方向完全判反；读诗必须先看注释再读正文。</li><li>表现手法只写术语名不分析诗句：只写“借景抒情”“托物言志”四个字拿不到满分，必须引原句写清“借了什么景/托了什么物，抒了什么情/言了什么志”。</li><li>炼字题把整句翻译一遍就结束：漏掉解释该字本义、词性活用（如形容词作动词）以及表达效果的专门分析，步骤不全扣分。</li><li>混淆修辞手法与表现手法、分不清对比与衬托：题干问“表现手法”却只答比喻、拟人；写对比衬托时不说清谁衬谁、突出谁的特点，分析落空。</li></ul></div>
+
+      <div class="plan-box"><b>第一周落地执行清单（做完一项勾一项，本机自动保存）：</b><label class="chk"><input type="checkbox" data-kpchk="mod-chinese-3_c0"><span>第1天：背情感词库前4类（羁旅思乡、送别惜别、壮志难酬、忧国伤时）各4个术语；读3首带注释的高考绝句标题与意象，只看标题注释说出可能的情感方向，再对答案。</span></label><label class="chk"><input type="checkbox" data-kpchk="mod-chinese-3_c1"><span>第2天：背情感词库后4类（归隐闲适、咏史怀古、边塞征战、咏物言志）各4个术语；做1首羁旅诗，按“读诗四看”在试卷边角写下标题、注释、意象三个关键词后再做题。</span></label><label class="chk"><input type="checkbox" data-kpchk="mod-chinese-3_c2"><span>第3天：练炼字题模板，找2道真题炼字题（如赏析“弄”“闹”“低”等字），严格按“释字义/活用—描画面—说效果与情感”三行写答案，对照标准答案用蓝笔补漏点。</span></label><label class="chk"><input type="checkbox" data-kpchk="mod-chinese-3_c3"><span>第4天：复习第1天情感词卡（D+2节点）＋专练借景抒情与情景交融（乐景哀情/哀景哀情）：做1首写景诗主观题，答案必须引用至少一句原诗写景句。</span></label><label class="chk"><input type="checkbox" data-kpchk="mod-chinese-3_c4"><span>第5天：专练托物言志与用典：读1首咏物诗（如咏梅、咏蝉类）和1首咏史诗，分别写出“物的特点→人的品质”和“典故原意→作者今意”的对应箭头图。</span></label><label class="chk"><input type="checkbox" data-kpchk="mod-chinese-3_c5"><span>第6天：专练对比衬托与炼句：限时10分钟完整做1道高考诗歌主观题（问手法或尾联妙处），写完后用错题五问对照答案逐点自查（是否点手法、是否贴诗句、是否写情感）。</span></label><label class="chk"><input type="checkbox" data-kpchk="mod-chinese-3_c6"><span>第7天：周检与重做：重默八类情感术语（每类默出3个）并闭卷重答第3、4、6天做错的诗歌题，按第1、2、4、7、15天把本周错题卡排入下周及第15天复测，合书写一张本诗鉴赏三行主动回想卡。</span></label></div>
+
+    </article>
+
+    <article class="card mod" id="mod-chinese-4">
+
+      <h3><span class="num">4</span>现代文阅读</h3>
+
+      <div class="goal"><b>目标与见效周期：</b>语文阅读从凭感觉写长句转为按题型步骤定位、按采分点分点作答：信息类选择题找准原文依据、识破常见设错陷阱，文学类简答题每题稳定写出2—4个带文本证据的得分点，把该模块失分压缩到可控范围。</div>
+
+      <h4>最优执行方法（照着做）</h4>
+
+      <div class="pre">信息类文本执行“先题后文”：先用2分钟读题干与选项，圈出主体、范围、时态、因果和程度限定词（全部、必然、唯一、已经等），再带题回原文定位并画横线。选项比对逐项查四类硬伤：偷换概念或主语、以偏概全或绝对化、因果倒置与强加条件、把未然说成已然，并在题旁标原文依据。文学类文本先花3分钟梳理人物关系与情节起伏，再按“人物—情节—环境—主题”四要素调用作用题模板：人物上塑造/衬托……形象或心理，情节上推动……、铺垫/照应……，环境上交代背景/渲染……氛围，主题上暗示/深化……；结合原文实据每题分点作答2—4点。每晚合书做三行主动回想：①今天用了哪条步骤；②漏了哪个限定词或要素；③明天重做哪一题。错题按错题五问复盘：错因、原文依据、漏的术语、改写后的分点、重做日期。</div>
+
+      <div class="warn"><b>最容易丢分的坑（避开就少丢分）：</b><ul class="list"><li>信息类选项只看大意差不多就选，忽略“部分变全部”“可能变必然”“已然变未然”等绝对化或时态词。</li><li>不先读题而逐字通读全文，导致读得慢且读完忘记论点句、论据与结论的位置。</li><li>文学类作用题只背“承上启下、深化主题”等空话，不写本文哪个人物、哪段情节或什么情感。</li><li>一个要点反复换说法写一大段，或超过4点堆砌零散词语，阅卷老师抓不到有效采分点。</li><li>订正时直接把参考答案抄一遍，没有标出自己漏掉的关键词，重做时依然不会定位。</li></ul></div>
+
+      <div class="plan-box"><b>第一周落地执行清单（做完一项勾一项，本机自动保存）：</b><label class="chk"><input type="checkbox" data-kpchk="mod-chinese-4_c0"><span>第1天整理一张信息类选项设错对照卡，列出偷换概念、绝对化、范围扩大缩小、因果混乱、时态偷换5类各1个例子。</span></label><label class="chk"><input type="checkbox" data-kpchk="mod-chinese-4_c1"><span>第2天限时12分钟做1道信息类文本阅读选择题组，圈出每题题干与选项中的概念限定词并在原文画定位句。</span></label><label class="chk"><input type="checkbox" data-kpchk="mod-chinese-4_c2"><span>第3天精做1篇小说简答题，按“人物—情节—环境—主题”四要素列草稿提纲后写成3个分点答案。</span></label><label class="chk"><input type="checkbox" data-kpchk="mod-chinese-4_c3"><span>第4天精做1道散文句子或段落作用题，严格套用“内容/人物＋情节结构＋环境氛围＋主题情感”框架并控制在4点以内。</span></label><label class="chk"><input type="checkbox" data-kpchk="mod-chinese-4_c4"><span>第5天把本周3道错题遮住答案重做一遍，用红笔核对分点数量与关键词，执行错题五问检查是否真会。</span></label><label class="chk"><input type="checkbox" data-kpchk="mod-chinese-4_c5"><span>第6—7天在周末25分钟阅读专项中再练1道信息类比对题和1道文学类作用题，统计每题踩中参考答案的要点比例。</span></label></div>
+
+    </article>
+
+    <article class="card mod" id="mod-chinese-5">
+
+      <h3><span class="num">5</span>语言文字运用</h3>
+
+      <div class="goal"><b>目标与见效周期：</b>掌握成语病句、补写句子、压缩语段和修辞效果题的可查步骤与答题公式，把语用基础题变成稳定得分项，减少凭语感蒙题造成的波动。</div>
+
+      <h4>最优执行方法（照着做）</h4>
+
+      <div class="pre">成语题先审语境褒贬、适用对象与程度，标出望文生义、张冠李戴、重复矛盾三类陷阱。病句按六类查标志词：①语序不当看关联词和并列项位置；②搭配不当看“是否、能否”两面词与动宾搭配；③成分残缺或赘余看句首介词（通过、使）与重复词；④结构混乱看句式杂糅和中途换主语；⑤表意不明看代词指代与多义词；⑥不合逻辑看否定失当、并列包含与强加因果；每句先缩主干再查枝叶。补写句子先圈前后逻辑词（但、因此、不仅），确定因果、转折或并列关系，再保持主语话题与句式一致。压缩语段用“对象＋核心事件/特征＋条件或结果”提主干；修辞效果题按“点明修辞与构成＋解释原句内容＋突出特点情感＋表达效果”作答。每日三行主动回想默写六类标志词与两个公式，错题按错题五问记录触发词、漏查处、改后句与重做日。</div>
+
+      <div class="warn"><b>最容易丢分的坑（避开就少丢分）：</b><ul class="list"><li>病句只凭读起来顺不顺判断，不看句首介词导致主语残缺、不看关联词位置导致语序不当。</li><li>看到“通过……使……”就机械删词，不核对删后是否造成新的搭配不当或语义缺失。</li><li>补写句子只补大意，不照应上下文的关联词与句式，或主语中途偷换导致前后脱节。</li><li>压缩语段大段摘抄原文细节与数字例子，超出字数且丢掉“对象＋核心特征/结果”主干。</li><li>修辞效果题只写“生动形象”，不解释把什么比作什么、突出对象什么特点及作者情感。</li></ul></div>
+
+      <div class="plan-box"><b>第一周落地执行清单（做完一项勾一项，本机自动保存）：</b><label class="chk"><input type="checkbox" data-kpchk="mod-chinese-5_c0"><span>第1天抄画六大病句类型与对应标志词表，每类默写1个典型例句，用斜线标出句子主谓宾主干。</span></label><label class="chk"><input type="checkbox" data-kpchk="mod-chinese-5_c1"><span>第2天限时做10道病句辨析题，要求每题先写判断出的类型名称再作答，红笔统计哪两类错得最多。</span></label><label class="chk"><input type="checkbox" data-kpchk="mod-chinese-5_c2"><span>第3天整理10个高频易错成语的“正确对象＋感情色彩＋常见误用句”，早读自测一遍。</span></label><label class="chk"><input type="checkbox" data-kpchk="mod-chinese-5_c3"><span>第4天精练2道补写句子题，圈出横线前后的因果、转折、递进逻辑词，写出补句后检查主语是否一致。</span></label><label class="chk"><input type="checkbox" data-kpchk="mod-chinese-5_c4"><span>第5天练2道压缩语段题与2道修辞效果题，分别严格套用主干公式和四步公式并核对字数限制。</span></label><label class="chk"><input type="checkbox" data-kpchk="mod-chinese-5_c5"><span>第6—7天用周末20分钟语用专项限时完成1组语用题，把错题按五问写进语文错题本并3天后重做。</span></label></div>
+
+    </article>
+
+    <article class="card mod" id="mod-chinese-6">
+
+      <h3><span class="num">6</span>高考作文</h3>
+
+      <div class="goal"><b>目标与见效周期：</b>针对高考作文60分，建立不跑题、结构稳、有素材、卷面干净的议论文保底体系，做到快速拟出中心论点与三个分论点，熟练迁移四类人物素材，稳定完成每周仿写与每两周限时整篇作文。</div>
+
+      <h4>最优执行方法（照着做）</h4>
+
+      <div class="pre">按“引—议—联—结”五段式写：①引，首段概括材料矛盾、亮中心论点（约100字）；②议，次段解释核心概念并亮分论点一；③联，第三、四段分论点二三由个人到社会层进，举例分析后回扣材料；④结，末段回扣标题论点并提出行动方向。分论点用“以……，方能……”公式（前填品质行动，后填结果价值），角度不交叉。素材按人物、科技、家国、青年奋斗四类各背3例，做成“身份＋行动＋结果＋品质”卡片；一材多用时事实不变，只换分析角度与回扣句。标题用“以……为笔，绘……画卷”式，开头排比用“是……，是……，更是……”三句后点题。卷面工整少涂改、标题居中、段首空两格。每周仿写1个200字片段，每两周在练字纸上限时50分钟写1篇完整作文。写后三行主动回想结构、扣题与佳句，按错题五问复盘偏题、空泛、字数与卷面。</div>
+
+      <div class="warn"><b>最容易丢分的坑（避开就少丢分）：</b><ul class="list"><li>只抄材料开头却不提炼观点，中心论点拖到第二段末尾或始终含糊不清，造成偏题风险。</li><li>三个分论点语义重复或交叉（如都写“坚持很重要”），段落之间没有层进或并列逻辑。</li><li>主体段大半篇幅复述人物生平，事例讲完没有分析因果、没有回扣分论点与题目关键词。</li><li>生硬套用名言和排比开头，文辞华丽但与材料话题无关，或结尾喊口号突然拔高。</li><li>平时写作文不限时、不打草稿，考场上前松后紧写不够800字，涂改液和乱划线过多影响卷面。</li></ul></div>
+
+      <div class="plan-box"><b>第一周落地执行清单（做完一项勾一项，本机自动保存）：</b><label class="chk"><input type="checkbox" data-kpchk="mod-chinese-6_c0"><span>第1天用一张A4纸画出“引—议—联—结”五段式结构图，标明每段功能、建议字数与必须出现的回扣句。</span></label><label class="chk"><input type="checkbox" data-kpchk="mod-chinese-6_c1"><span>第2天找2道高考材料作文题，只练审题：各用一句话写中心论点，再用规定句式写3个互不重复的分论点。</span></label><label class="chk"><input type="checkbox" data-kpchk="mod-chinese-6_c2"><span>第3天建立四类素材卡目录（人物、科技、家国、青年奋斗），每类先精写1个“身份＋行动＋结果＋品质”素材卡。</span></label><label class="chk"><input type="checkbox" data-kpchk="mod-chinese-6_c3"><span>第4天选其中1个素材练一材多用：分别套进“奋斗”与“家国/创新”两个主题各写100字议论分析段，只换角度与回扣句。</span></label><label class="chk"><input type="checkbox" data-kpchk="mod-chinese-6_c4"><span>第5天按模板各写3个比喻/对仗标题和2段“是……，是……，更是……”开头排比句，删掉空泛套话保留点题句。</span></label><label class="chk"><input type="checkbox" data-kpchk="mod-chinese-6_c5"><span>第6—7天在周末专项完成第1次200字议论片段限时仿写（15分钟），写在练字纸上练工整字迹，并用错题五问自评修改1遍。</span></label></div>
+
+    </article>
+
+  <section class="card" id="quiz-zh"><h2>三·同步练习：语文高考真题随堂自测（配合上面方法用）</h2><p class="qtip">共 10 道高考真题原题（选自全国卷，含官方答案与解析）。先独立选出答案，点一下立刻判对错并看解析；作答记录保存在本机，可反复重练。</p><div class="qscore" data-qscore="zh">已作答统计加载中…</div><div class="quiz-item" data-quizbox="zh_0" data-right="A"><div class="qmeta">语文真题 · 2017年全国卷 · 第 1 题</div><div class="qstem">8．（3 分）下列各句中，没有语病的一句是（ ）</div><div class="qopts"><button type="button" class="qopt" data-qid="zh_0" data-ans="A" data-pick="A">A. 今天参观的石窟造像群气势宏伟，内容丰富，堪称当时的石刻艺术之冠， 被誉为中国古代雕刻艺术的宝库。</button><button type="button" class="qopt" data-qid="zh_0" data-ans="B" data-pick="B">B. 传统文化中的餐桌礼仪是很受重视的。老人常说，看一个人的吃相，往往 会暴露他的性格特点和教养情况。</button><button type="button" class="qopt" data-qid="zh_0" data-ans="C" data-pick="C">C. 在那些父母性格温和、情绪平和的孩子身上，往往笑容更多，幸福感更强，抗挫折能力更突出，看待世界也更加宽容。</button><button type="button" class="qopt" data-qid="zh_0" data-ans="D" data-pick="D">D. 经过几代航天人的艰苦奋斗，中国的航天事业开创了以“两弹一星”、载人 航天、月球探测为代表的辉煌成就。</button></div><div class="qexp" id="exp-zh_0" hidden><b>正确答案：A</b><div class="pre">【解答】A．表述正确； B．搭配不当，“看…吃相”与“暴露”搭配不当，删去“看”； C．成分残缺，缺少主语，删去“在…身上”； D．搭配不当，“开创”与“成就”搭配不当，将“开创”改为“取得”。 故选：A</div></div></div><div class="quiz-item" data-quizbox="zh_1" data-right="C"><div class="qmeta">语文真题 · 2017年全国卷 · 第 2 题</div><div class="qstem">9．（3 分）下列各句中，表达得体的一句是〔3 分〕（ ）</div><div class="qopts"><button type="button" class="qopt" data-qid="zh_1" data-ans="A" data-pick="A">A. 他是个可怜的孤儿，小时候承蒙我父母照顾，所以现在经常来看望他 们．</button><button type="button" class="qopt" data-qid="zh_1" data-ans="B" data-pick="B">B. 杨老师年过七旬仍然笔耕不辍，作为他的高足，我们感到既自豪又惭愧．</button><button type="button" class="qopt" data-qid="zh_1" data-ans="C" data-pick="C">C. 这篇文章是我刚完成的，无论观点还是文字都不够成熟，请您不吝赐 教．</button><button type="button" class="qopt" data-qid="zh_1" data-ans="D" data-pick="D">D. 由于路上堵车非常严重，我赶到约定地点的时候，对方早已恭候多 时．</button></div><div class="qexp" id="exp-zh_1" hidden><b>正确答案：C</b><div class="pre">【解答】A、“承蒙”敬辞，表示心怀感激地接受。“承蒙”用于自己，使用错误； B、“高足”是指良马； 骏马。犹言高才。句子说的是作为杨老师的学生，用“高 足”不准确，应该使用一个谦辞； C、得体； D、“恭候”敬辞，恭敬地等候，句子说的是等自己，使用错误。 故选：C。</div></div></div><div class="quiz-item" data-quizbox="zh_2" data-right="A"><div class="qmeta">语文真题 · 2017年全国卷 · 第 3 题</div><div class="qstem">9．（ 3分）下列各句中，表达得体的一句是（ ）</div><div class="qopts"><button type="button" class="qopt" data-qid="zh_2" data-ans="A" data-pick="A">A. 真是事出意外！舍弟太过顽皮，碰碎了您家这么贵重的花瓶，敬请原谅 ， 我们一定照价赔偿。</button><button type="button" class="qopt" data-qid="zh_2" data-ans="B" data-pick="B">B. 他的书法龙飞凤舞 ，引来一片赞叹 ，但落款却出了差错 ，一时又无法弥补 ，只好连声道歉： “献丑，献丑！ ”</button><button type="button" class="qopt" data-qid="zh_2" data-ans="C" data-pick="C">C. 他是我最信任的朋友，头脑灵活，处事周到，每次我遇到难题写信垂询 ， 都能得到很有启发的回复。</button><button type="button" class="qopt" data-qid="zh_2" data-ans="D" data-pick="D">D. 我妻子和郭教授的内人是多年的闺蜜 ，她俩经常一起逛街 、一起旅游 ，话 多得似乎永远都说不完。</button></div><div class="qexp" id="exp-zh_2" hidden><b>正确答案：A</b><div class="pre">B、“献丑 ”谦辞，在展示自己作品或表现自己技能时，表示自己谦虚， 称自己水平不高，这里明明有了差错，所以用 “献丑 ”不当； C、“垂询 ”敬词，称别人对自己的询问，这里应用 “请教 ”； D、“内人 ”应是对自己妻子的谦称，这里应改为 “爱人 ”；</div></div></div><div class="quiz-item" data-quizbox="zh_3" data-right="C"><div class="qmeta">语文真题 · 2017年全国卷 · 第 4 题</div><div class="qstem">8．（ 3分）下列各句中，没有语病的一句是〔 3分〕（ ）</div><div class="qopts"><button type="button" class="qopt" data-qid="zh_3" data-ans="A" data-pick="A">A. 截至 12月底，我院已经推出了 40多次以声光电技术打造的主题鲜明的展 览，是建院 90年来展览次数最多的一年。</button><button type="button" class="qopt" data-qid="zh_3" data-ans="B" data-pick="B">B. 书法是我国优秀的传统文化 ，近年来在教育部门大力扶持下 ，使得中小学 书法教育蓬勃发展，学生水平大幅提高。</button><button type="button" class="qopt" data-qid="zh_3" data-ans="C" data-pick="C">C. 我国传统的 “二十四节气 ”被列入《人类非物质文化遗产代表作名录 》，使 得这一古老的文明再次吸引了世人的目光。</button><button type="button" class="qopt" data-qid="zh_3" data-ans="D" data-pick="D">D. 这家公司虽然待遇一般 ，发展前景却非常好 ，很多同学都投了简历 ，但最 后公司只录取了我们学校推荐的两个名额。</button></div><div class="qexp" id="exp-zh_3" hidden><b>正确答案：C</b><div class="pre">A．搭配不当或偷换主语， “我院 ”不是 “一年 ”，在 “是”前面加上 “这”； B．成分残缺，第三小句缺少主语，删去 “使得 ”； C．表述正确； D．搭配不当 ，“录取 ”与“名额 ”搭配不当 ，改为 “但最后公司只录取了我们学校推 荐的两位同学 ”。</div></div></div><div class="quiz-item" data-quizbox="zh_4" data-right="A"><div class="qmeta">语文真题 · 2016年全国卷 · 第 5 题</div><div class="qstem">9．（ 3分）填入下面文段空白处的词语，最恰当的一组是（ ） 我们曾说，中学生初学文言文时 ①不要依赖译文。 ②并不是说在整个学习 过程中绝对不去参看译文 。其实，③肯动脑筋 ，④不盲目机械地看待译文 ，⑤ ，只要译文不是太差，看着译文也无妨。有时候把译文跟注释对照起来揣摩 学习，⑥不失为一种可行的方法。 ① ② ③ ④ ⑤ ⑥ A / 这 如果 而且 那么 也 B 最好 当然 一旦 / 而且 就 C 一定 也 如果 并且 因此 / D 尽量 / 因为 进而 所以 仍</div><div class="qopts"><button type="button" class="qopt" data-qid="zh_4" data-ans="A" data-pick="A">A. A</button><button type="button" class="qopt" data-qid="zh_4" data-ans="B" data-pick="B">B. B</button><button type="button" class="qopt" data-qid="zh_4" data-ans="C" data-pick="C">C. C</button><button type="button" class="qopt" data-qid="zh_4" data-ans="D" data-pick="D">D. D</button></div><div class="qexp" id="exp-zh_4" hidden><b>正确答案：A</b><div class="pre">第①组为程度副词的辨析。 最好：表示最理想的选择 ；最大的希望 ；一 定：表示坚决、必然、 确切无疑 ；尽量：表示尽最大的努力达到最大的可能 。 第②组 “这”为代词， 可代指前面提到的内容 ；当然，应当这样 ；表示肯定，强调 合于事理或情理，没有疑问；也，表示两个事物中并列的关系。 第③④⑤⑥组为关联词： “如果 ”表示假设条件，与 “那么 ”连用， “一旦 ”表示某事 在一个不确定的时间点发生导致一定的结果，常与 “就”连用；“因为 ”和“所以 ” 连用，表示因果。 “而且 ”表示并列关系，强调 “而且 ”句子中提到的事物 ；“并且 ”表示并列关系 ；“进 而”表示递进关系。 本题可采用排除法。 结合原句，这一段话作者是在表达自己对 “初学文言文时不要依赖原文 ”的看法。 结合全文，可知是对 “不依赖译文 ”这种观点进行肯定的阐述，对这种观点进 行补充说明 ﹣﹣并不是说不能看译文，可以看看，有时候可以对照起来揣摩 学习。 第③处如果用 “一旦 ”，后面应有结果，而原文并没有 “结果 ”，故排除③ ；如果用 “因为 ”，则变成了必然的条件 ，后面也要有 “结果 ”，原句没有表示 “结果 ”的句 子，因而排除 D。 关联词 “如果 ”与“那么 ”连用，不与 “因此 ”连用，因此排除 C。</div></div></div><div class="quiz-item" data-quizbox="zh_5" data-right="C"><div class="qmeta">语文真题 · 2015年全国卷 · 第 6 题</div><div class="qstem">7．（ 3分）依次填入下列各句横线处的成语，最恰当的一组是（ ） ①这正是经验丰富的主教练在战术安排上的 之处：下半场比赛中想方设法 消耗对方主力队员的体力，终于扭转劣势，赢得比赛。 ②经过几天的 ，又和病人家属作了充分沟通，吴医生最终否定了治疗小组 提出的保守治疗方案，决定尽快为病人进行肺部手术。 ③早在上个世纪末，当地决策者就 ，提出了从单一的小农业向大农业转移 的战略措施，于是一个个生态经济园区应运而生。</div><div class="qopts"><button type="button" class="qopt" data-qid="zh_5" data-ans="A" data-pick="A">A. 老谋深算 深谋远虑 深思熟虑</button><button type="button" class="qopt" data-qid="zh_5" data-ans="B" data-pick="B">B. 深思熟虑 老谋深算 深谋远虑</button><button type="button" class="qopt" data-qid="zh_5" data-ans="C" data-pick="C">C. 老谋深算 深思熟虑 深谋远虑</button><button type="button" class="qopt" data-qid="zh_5" data-ans="D" data-pick="D">D. 深谋远虑 深思熟虑 老谋深算</button></div><div class="qexp" id="exp-zh_5" hidden><b>正确答案：C</b><div class="pre">老谋深算：指周密地筹划；深远地打算。形容人老练精细；很有谋略 。 重在突出周密或人的老练； 深谋远虑：指计划得很周密；考虑得很长远。重在突出长远； 深思熟虑：反复深入地考虑。重在突出思考反复、深入。 根据句意 ，第一句重在强调在思考问题上的 ”经验 “，选用 “老谋深算 ”，第二句强 调筹划的周密 ，选用 “深思熟虑 ”，第三句强调考虑得长远 ，有预见性 ，选用 “ 深谋远略 ”。</div></div></div><div class="quiz-item" data-quizbox="zh_6" data-right="A"><div class="qmeta">语文真题 · 2015年全国卷 · 第 7 题</div><div class="qstem">9．（ 3分）填入下面一段文字横线处的语句，最恰当的一句是（ ） 随着雾霾频发，油品质量对环境的影响引起了人们越来越多的关注。有测试 表明。一些城市空气中 PM2. 5的20%左右来自机动车尾气，而只要使用符合 新标准的汽油和柴油， 。有鉴于此，我国将加快推进成品油质量升级 国家专项行动。</div><div class="qopts"><button type="button" class="qopt" data-qid="zh_6" data-ans="A" data-pick="A">A. 即使现有汽车不作任何改造， 其尾气中相关污染物的排放也能减少 10%</button><button type="button" class="qopt" data-qid="zh_6" data-ans="B" data-pick="B">B. 汽车尾气中相关污染物的排放就可减少 10%，现有汽车的改造并不是必须 的</button><button type="button" class="qopt" data-qid="zh_6" data-ans="C" data-pick="C">C. 再加上对现有汽车进行改造 ，其尾气中相关污染物的排放就将减少 10%以 上</button><button type="button" class="qopt" data-qid="zh_6" data-ans="D" data-pick="D">D. 不管是否改造现有汽车， 其尾气中的相关污染物排放都将减少 10%</button></div><div class="qexp" id="exp-zh_6" hidden><b>正确答案：A</b><div class="pre">从横线前后的句子来看 ，横线前是因 ，横线后是果 ，是结论。也就是说 “我国将加快推行成品油质量升级国家专项行动 ”，是因为 “使用符合新标准的 汽油和柴油 ”带来的好处，可排除 B选项。另外，特别是要把握关联词 “只要 ” ，“只要 ”表限定，后面接的内容限定这一种，一般用来叙述比较确定的事， 再联系 “只要使用符合新标准的汽油和柴油 ”，</div></div></div><div class="quiz-item" data-quizbox="zh_7" data-right="B"><div class="qmeta">语文真题 · 2015年全国卷 · 第 8 题</div><div class="qstem">7．（ 3分）依次填入下列各句横线处的成语，最恰当的一组是（ ） ①他是一个心地善良的人，但性格懦弱、谨小慎微，做起事来总是 ，从 来不敢越雷池一步。 ②当今世界科技突飞猛进，我们更要勇于开拓，不断进取，如果 ，就会 落后甚至被时代潮流所淘汰。 ③想让中国传统戏曲焕发出新的生命力，决不能满足于现状， ，唯有创 新才是弘扬戏曲文化的康庄大道。</div><div class="qopts"><button type="button" class="qopt" data-qid="zh_7" data-ans="A" data-pick="A">A. 故步自封 墨守成规 抱残守缺</button><button type="button" class="qopt" data-qid="zh_7" data-ans="B" data-pick="B">B. 墨守成规 故步自封 抱残守缺</button><button type="button" class="qopt" data-qid="zh_7" data-ans="C" data-pick="C">C. 抱残守缺 故步自封 墨守成规</button><button type="button" class="qopt" data-qid="zh_7" data-ans="D" data-pick="D">D. 墨守成规 抱残守缺 故步自封</button></div><div class="qexp" id="exp-zh_7" hidden><b>正确答案：B</b><div class="pre">墨守成规：是指思想保守，守着老规矩不肯改变。与第一句中 “不敢越 雷池一步 ”呼应； 抱残守缺：形容思想保守，不求改进。与第三句中 “创新 ”呼应； 故步自封：比喻守着老一套，不求进步。与第二句中 “落后 ”呼应。</div></div></div><div class="quiz-item" data-quizbox="zh_8" data-right="B"><div class="qmeta">语文真题 · 2015年全国卷 · 第 9 题</div><div class="qstem">8．（ 3分）下列各句中。没有语病的一句是（ ）</div><div class="qopts"><button type="button" class="qopt" data-qid="zh_8" data-ans="A" data-pick="A">A. “地坛书市 ”曾经是北京市民非常喜爱的一个文化品牌，去年更名为 “北京 书市 ”并落户朝阳公园后，依旧热情不减．</button><button type="button" class="qopt" data-qid="zh_8" data-ans="B" data-pick="B">B. “丝绸之路经济带 ”横跨亚、非、欧三大洲 ，其形成与繁荣必将深刻影响世 界政治、经济格局，促进全球的和平与发展．</button><button type="button" class="qopt" data-qid="zh_8" data-ans="C" data-pick="C">C. 在那个民族独立和民族解放斗争风起云涌的时代 ，能激发人们的爱国热情 是评判一部文学作品好坏的非常重要的标准．</button><button type="button" class="qopt" data-qid="zh_8" data-ans="D" data-pick="D">D. 父亲住院期间 ，梅兰每天晚上都陪伴在他身旁 ，听他讲述一生中经历的种 种苦难和幸福，她就算再忙再累，也不例外．</button></div><div class="qexp" id="exp-zh_8" hidden><b>正确答案：B</b><div class="pre">A．结构混乱， “依旧热情不减 ”前面省略主语，前句的主语 “地坛书市 ” 不能作该句主语，因暗换主语造成结构混乱，在 “依旧 ”前加 “北京市民 ”； B．表述正确； C．搭配不当 ，一面对两面 ，“能激发人们的爱国热情 ”一面，“评判一部文学作品 好坏 ”两面，搭配不当，在 “能”后面加 “否”； D．表意不明， “也不例外 ”前面指 “梅兰 ”还是 “父亲 ”不明。</div></div></div><div class="quiz-item" data-quizbox="zh_9" data-right="C"><div class="qmeta">语文真题 · 2015年全国卷 · 第 10 题</div><div class="qstem">9．（ 3分）填入下面一段文字横线处的语句，最恰当的一句是（ ） 辣，我们都不陌生，很多人无辣不欢甚至吃辣上瘾，这是因为辣椒素等辣味 物质刺激舌头、口腔的神经末梢时，会在大脑中形成类似灼烧的感觉，机体 就反射性地出现心跳加速、唾液及汗液分泌增多等现象， ， 内啡肽又促进多巴胺的分泌 ，多巴胺能在短时间内令人高度兴奋 ，带来 “辣椒 素快感 ”，慢慢地我们吃辣就上瘾了。</div><div class="qopts"><button type="button" class="qopt" data-qid="zh_9" data-ans="A" data-pick="A">A. 大脑在这些兴奋性的刺激下把内啡肽释放出来</button><button type="button" class="qopt" data-qid="zh_9" data-ans="B" data-pick="B">B. 内啡肽因这些兴奋性的刺激而被大脑释放出来</button><button type="button" class="qopt" data-qid="zh_9" data-ans="C" data-pick="C">C. 这些兴奋性的刺激使大脑释放出内啡肽</button><button type="button" class="qopt" data-qid="zh_9" data-ans="D" data-pick="D">D. 这些兴奋性的刺激使大脑把内啡肽释放出来</button></div><div class="qexp" id="exp-zh_9" hidden><b>正确答案：C</b><div class="pre">从本题的选项来看， “这些兴奋性的刺激 ”和“大脑 ”在前文都已经出现过 ，是旧信息，而 “内啡肽 ”在前文中未见，是新信息，这样 “内啡肽 ”在前面做主 语的 B项可以首先排除，剩下 A、C、D三个选项。 A、D两项虽然主语不同， 但都是 “把”字句。 “内啡肽 ”原来是动词 “释放 ”的宾语，这里 “把”把宾语 “内啡肽 ”提到动词 “释放出 ”的前面，这样它就与下一句句头的旧信息 “内啡肽 ”的距离 就远了，在衔接上就不是很顺。而 C句，符合从旧信息到新信息的语言表达 方式， C句的最后是 “释放出内啡肽 ”，下一句马上接 “内啡肽如何 ”就很顺，比 起A、D两句当然更恰当；另外 “使”字句的使用说明了大脑释放内啡肽的原因 ，符合上下文语义。因此，</div></div></div><div style="margin-top:10px"><button type="button" class="btn sec" data-qreset="zh">清空本组作答，重新练一遍</button></div></section>
+
+
+
+  <div class="sec-title" id="sec-english"><h2 style="border:none;padding:0;margin:0">四、英语专项最优方法（目标先冲 90 保 105）</h2></div>
+
+  <section class="card">
+
+    <h3 style="font-size:16px;color:var(--brand)">现状诊断与提分抓手</h3>
+
+    <div class="pre">英语基础薄弱的核心原因往往是词汇量缺口大（高频词尚未掌握扎实），引起阅读长难句卡壳、完形和语法填空靠蒙、作文只会简单句，且做题不回原文找证据。在选考科目是主攻、每天语英合计只有40—50分钟（平时英语约20—25分钟、语文约20分钟；12/30与1/17减量到语英合计30分钟，12/31—1/2休息日不刷新题只轻复习或顺延，22:30停笔熄灯）的条件下，提分性价比排序：①高频1500词+真题语境词（阅读完形同步涨分，40天可到85分左右）；②应用文三段式+卷面工整+读后续写动作情绪扩句（作文拉到26分以上见效最快）；③阅读A/B细节题先题后文定位+七选五逻辑词（错因多是找不到证据句）；④语法填空先判谓语、无提示词只填虚词的套路；⑤听力先确认学校期末是否考及计分方式，考则每周2—3次10—12分钟简化精听。先抓词、作文和细节题，不死刷偏难阅读。</div>
+
+    <h3 style="font-size:16px;color:var(--brand);margin-top:16px">每天怎么排 &amp; 周末怎么安排</h3>
+
+    <ul class="list"><li>平时每天英语20—25分钟（语英每天合计40—50分钟：平时英语约20—25分钟＋语文约20分钟；执行板为英语早读8′＋语文15′＋练字5′≈40—45′；12/30与1/17减量到语英合计30分钟，12/31—1/2休息日不刷新题只轻复习或顺延，1/17不刷新题，22:30停笔熄灯）：①早读/碎片8—10分钟背词——0—5分钟只回滚到期旧词（看英文3秒反应考频义，手机只开复习卡功能，不边背边刷消息）；5—10分钟按当前阶段执行：期末保温期不学新词、只查漏补缺课内生词，寒假提速期再每天30—35个新词（只看考频义＋1个真题例句），每批只挑8—10个高频写作词加练看中文拼英文，其余词只要求阅读认知。②晚自习12—15分钟只做一项主线（自选阅读材料1篇与真题专项二选一替代，不叠加）：周一/三阅读A或B篇1篇（限时6—7分钟）；周二语法填空真题1篇（8—10分钟，复盘同步精简）；周四阅读C/D篇1篇（7—8分钟）；周五七选五1篇（8分钟）；完形整篇放周末做，周中不切半篇。做完立刻对答案、回原文划证据句、查3—5个高频生词。③作文/听力隔日轮换5分钟：周一/四描红衡水体或背默2句高分句型；周二/五写1组动作情绪扩句；周三剩余时间练作文。听力先确认学校期末是否考及计分方式，每周另排2—3次整块10—12分钟简化精听（盲听做题→跟读2—3句最难句→再盲听），不挤进当天做题时段。</li><li>周末语英合计90分钟、各45分钟左右（单英语90分钟流程仅限额外加练日或假期）：英语45分钟——0—10分钟回滚本周画星旧词与顽固词卡（看英文3秒说义，错词重新排进下周）；10—30分钟限时做一组真题（阅读B+C篇或阅读A/B+七选五，做完核对并给每个错题标干扰项错因）；30—40分钟只精翻本周错得最多的1篇阅读中的错题定位段与2句长难句（用口述中文代替整篇笔译），把高频生词原句抄进活页生词区；40—45分钟作文或简化精听二选一：15分钟写1篇应用文（第1—2周只练应用文三段＋称呼落款）或列读后续写提纲并写一段3—5句，或10—12分钟真题精听（盲听做题→跟读2—3句最难句→再盲听）。周六或周日连续一段完成，普通周末英语不加练到90分钟；遇12/31—1/2休息日则顺延，12/30与1/17减量只回滚旧词和默写错句、不刷新题。</li></ul>
+
+  </section>
+
+  
+
+    <article class="card mod" id="mod-english-1">
+
+      <h3><span class="num">1</span>高考词汇（3500–3600词）</h3>
+
+      <div class="goal"><b>目标与见效周期：</b>分两阶段：期末保温期（现在到期末）每天8—10分钟先回滚Welcome—Unit3上半等已学旧词，看到英文3秒反应考频义；寒假提速期再每天30—35个新词＋按到期卡复习旧词，用约8周优先拿下高频1500词，再用2—3个月过完3500—3600词考纲词。所有词第一关统一为看英文3秒反应考频义，每批只挑8—10个高频写作词加练拼写，其余只要求阅读认知；旧词按到期卡实际数量复习、超过90个时先减新词不加时；目标2个月内单词自测正确率稳定在85%以上、自选阅读材料每篇生词数明显减少。</div>
+
+      <h4>最优执行方法（照着做）</h4>
+
+      <div class="pre">①不按字母表从abandon死背，先用课本必修1—3标星词表和真题高频词表筛出1500高频词；期末保温期先回滚已学旧词，寒假提速期再每天新学30—35个。②所有词第一关统一为看英文3秒反应考频义（阅读认知词），每批新词里只挑8—10个高频写作词加练看中文拼英文，其余词不要求默写，避免时间翻倍和挫败。③真题语境三步背：在当天阅读或自选阅读材料句子里圈出目标词，猜义后核对考频义；做成正面英文、背面中文义加真题短句的词卡；遮住中文看英文说义，再遮英文看中文检查拼写（仅限写作词）。④按20分钟、1天、2天、4天、7天、15天复习到期旧词，旧词按到期卡实际数量复习、超上限（如90个）时先减新词不加时，连对3次移出，旧词复习优先于新词。⑤熟词生义只记真题义项（book预订、address处理、plant工厂、spring弹簧）；词根词缀辅助猜词；80组核心短语（take up、put off等）按动词归类配例句。⑥自选阅读材料每天限时6—8分钟做1篇（与真题专项二选一不叠加），把已背高频词划线打勾，让背过的词在文中重逢。</div>
+
+      <div class="warn"><b>最容易丢分的坑（避开就少丢分）：</b><ul class="list"><li>按字母表从abandon开始抄单词十遍中文：费时枯燥且脱离语境，做题时反应慢，必须绑定真题例句背。</li><li>只背熟词本义忽略熟词生义：如address只背‘地址’不知常考‘处理/演讲’，细节题直接误选。</li><li>一天贪多背150个新词却不复习旧词：遗忘率极高，宁可新词降到30个也要先完成当天到期旧词复习；期末保温期不启动新词只回滚旧词。</li><li>用手机软件背单词顺手刷消息：手机必须定时15分钟且只开查词和复习卡功能，优先用纸质词卡防分心。</li></ul></div>
+
+      <div class="plan-box"><b>第一周落地执行清单（做完一项勾一项，本机自动保存）：</b><label class="chk"><input type="checkbox" data-kpchk="mod-english-1_c0"><span>第1天：从Welcome—Unit3上半已学旧词中整理第一批到期词卡（约80个），用看英文3秒说考频义自测，没秒答的画星；本阶段不启动新词。</span></label><label class="chk"><input type="checkbox" data-kpchk="mod-english-1_c1"><span>第2天：复习第1天画星旧词（先遮英文说义，再看中文检查），限时7分钟做1篇自选阅读材料基础篇，在文中找出并划线至少5个本周回滚词。</span></label><label class="chk"><input type="checkbox" data-kpchk="mod-english-1_c2"><span>第3天：回滚下一批到期旧词约80个并复习前两天画星词；从课内生词中挑8个高频写作词加练看中文拼英文，各写1句。</span></label><label class="chk"><input type="checkbox" data-kpchk="mod-english-1_c3"><span>第4天：回滚旧词约80个；背10组核心动词短语（take up、put off、account for、look forward to等）并各口头造1句。</span></label><label class="chk"><input type="checkbox" data-kpchk="mod-english-1_c4"><span>第5天：回滚旧词约80个＋到期画星词；限时8分钟做1篇自选阅读材料中档篇，摘抄3个熟词生义写进活页生词区。</span></label><label class="chk"><input type="checkbox" data-kpchk="mod-english-1_c5"><span>第6天：回滚旧词约80个；从本周遇到的课内生词中挑8—10个高频写作词做看中文拼英文自测，错词做成顽固词卡，其余只要求看英文说义。</span></label><label class="chk"><input type="checkbox" data-kpchk="mod-english-1_c6"><span>第7天：不学新词，集中重测本周全部画星旧词和顽固写作词卡，仍不认识的词排进下周前两天复习队列；寒假再按每天30—35个新词启动提速。</span></label></div>
+
+    </article>
+
+    <article class="card mod" id="mod-english-2">
+
+      <h3><span class="num">2</span>阅读理解与七选五</h3>
+
+      <div class="goal"><b>目标与见效周期：</b>阅读四篇与七选五共50分，目标从错一半提升到只错4–6个（拿到32–38分以上）；阅读A、B篇每篇压到6分钟以内，C、D篇每篇7–8分钟，七选五8分钟以内完成。</div>
+
+      <h4>最优执行方法（照着做）</h4>
+
+      <div class="pre">①先题后文定位：先读题干不读选项，划出人名、数字或核心名词动词，带关键词回原文找定位段，精读定位句前后两句，按同义替换选答案（如reduce对应cut down）；照抄原词却偷换主语、范围的常是坑。②四类题型分治：细节题（占六成）死抠定位句比对；主旨题看首尾段与各段首句，警惕以偏概全；推理题（infer/imply）只推一步、原词照搬不选；猜词题代入选项看前后转折、因果或解释。③长难句三步拆：先找谓语定主谓宾，再括出从句和介词短语修饰，最后按中文语序翻译，每天精拆5句。④七选五看空前句末与空后句首，抓代词指代（it/they）、逻辑词（however转折、also并列、so因果）和同词复现，先做有铁证的空再排除。</div>
+
+      <div class="warn"><b>最容易丢分的坑（避开就少丢分）：</b><ul class="list"><li>文章从头逐字翻译完再看题：速度慢且抓不住考点，词汇不足时更要先读题干回原文定位。</li><li>看到选项出现原文原词就选：干扰项常原词照搬但偷换主语或条件，必须比对整句含义。</li><li>推理判断题凭生活常识脑补：只能根据原文推一步，选‘最符合原文逻辑’而非‘听起来最正确’的选项。</li><li>七选五只凭读起来顺口：不标注代词、转折连词或复现词线索，容易连环错。</li></ul></div>
+
+      <div class="plan-box"><b>第一周落地执行清单（做完一项勾一项，本机自动保存）：</b><label class="chk"><input type="checkbox" data-kpchk="mod-english-2_c0"><span>第1天：限时6分钟做1篇真题阅读A篇，每题在原文划出证据句并标段落号，写出每个错选项的设错原因。</span></label><label class="chk"><input type="checkbox" data-kpchk="mod-english-2_c1"><span>第2天：限时6分钟做1篇真题阅读B篇，练先划题干关键词再读文，找出3组‘原文词→正确选项同义词’对应写进笔记本。</span></label><label class="chk"><input type="checkbox" data-kpchk="mod-english-2_c2"><span>第3天：从做过的A、B篇中挑10个长难句，按‘找谓语—括从句介词短语—调语序’三步拆分并口头翻译。</span></label><label class="chk"><input type="checkbox" data-kpchk="mod-english-2_c3"><span>第4天：限时8分钟做1篇阅读C篇，专练词义猜测和推理判断题，把每道推理题‘原文依据句→推一步结论’写在草稿纸上。</span></label><label class="chk"><input type="checkbox" data-kpchk="mod-english-2_c4"><span>第5天：限时8分钟做1篇七选五，每个空必须写出至少1条线索（代词指代/逻辑词/同义复现），写不出线索不算完成。</span></label><label class="chk"><input type="checkbox" data-kpchk="mod-english-2_c5"><span>第6天：限时8分钟做1篇阅读D篇，翻译各段首句，对比主旨正确项与‘以偏概全’干扰项的覆盖范围差别。</span></label><label class="chk"><input type="checkbox" data-kpchk="mod-english-2_c6"><span>第7天：重测本周所有错题（遮住答案口头说证据句与排除理由），统计A、B篇平均用时是否压进6分钟。</span></label></div>
+
+    </article>
+
+    <article class="card mod" id="mod-english-3">
+
+      <h3><span class="num">3</span>完形填空与语法填空</h3>
+
+      <div class="goal"><b>目标与见效周期：</b>完形填空15分（15空，每题1分）从3—5分提升到8—11分（限时10—12分钟内做完），语法填空15分从3—5分提升到10—12分（8—10分钟内做完）；做到完形每道错题有原文线索句支撑、语法填空每个空先判类型再下笔。若学校期末明确用旧卷20空30分，再单独按旧卷训练。</div>
+
+      <h4>最优执行方法（照着做）</h4>
+
+      <div class="pre">完形抓褒贬一致与线索复现：先读首尾段首尾句抓主线、定情感正负（结尾多正能量），形容词副词与褒贬一致；动词看动作顺序和搭配，名词找上下文原词或同义复现，固定搭配优先，15空限时10—12分钟；错题回原文抄线索句写明哪个词推出答案，不写凭感觉。语法填空两套流程：有提示词——若是动词先数本句有无谓语，无谓语考谓语动词（按时态→语态→主谓一致写，如is done），已有谓语无并列连词考非谓语（to do表目的、doing主动、done被动）；形副考比较级或词性转换，名词考单复数所有格。无提示词只填一个虚词：冠词（a/an/the）、介词（搭配或时间地点）、连词（判两分句是否完整，并列用and/but/so，从句用that/which/who）、代词（it/them/their），填完通读检查。</div>
+
+      <div class="warn"><b>最容易丢分的坑（避开就少丢分）：</b><ul class="list"><li>完形首空不会就卡住不动：首空线索常在第二、三段复现，先跳过做有把握的题再回头补。</li><li>只看四个选项中文意思选：不判断全文褒贬情感和上下文复现，容易主观臆断人物情绪。</li><li>语法填空见动词提示词直接填to do或doing：不先判断句中是否已有谓语，谓语与非谓语混淆最致命。</li><li>无提示词填两个词或填名词动词原形：无提示词只能填一个虚词（冠/介/连/代），写多写错直接零分。</li></ul></div>
+
+      <div class="plan-box"><b>第一周落地执行清单（做完一项勾一项，本机自动保存）：</b><label class="chk"><input type="checkbox" data-kpchk="mod-english-3_c0"><span>第1天：限时10—12分钟做1篇真题完形15空，每题用箭头在原文标出线索位置，摘抄3组‘原词或同义词复现’例子。</span></label><label class="chk"><input type="checkbox" data-kpchk="mod-english-3_c1"><span>第2天：朗读昨天完形全文2遍理清褒贬情感线，整理10组完形高频动词短语搭配（take/put/make系列）并造句。</span></label><label class="chk"><input type="checkbox" data-kpchk="mod-english-3_c2"><span>第3天：限时10分钟做1篇语法填空，有提示词的空先标‘谓语/非谓语/形副/名词’类型再填，谓语题写明时态、语态、主谓一致三步依据。</span></label><label class="chk"><input type="checkbox" data-kpchk="mod-english-3_c3"><span>第4天：做2篇真题语法填空，把每篇10个空按有提示词/无提示词分类标注；无提示词空每空标冠/介/连/代，连词错题画出前后分句主谓宾判断是否完整（若另做专练虚词的自编语段需注明不是真题结构）。</span></label><label class="chk"><input type="checkbox" data-kpchk="mod-english-3_c4"><span>第5天：限时10—12分钟再做1篇真题完形15空，统计因‘褒贬判错’与‘漏看复现线索’各错几题，写出1条针对性规则。</span></label><label class="chk"><input type="checkbox" data-kpchk="mod-english-3_c5"><span>第6天：限时10分钟做1篇真题语法填空，把10个非谓语真题句子按to do/doing/done分类，圈出判断主动被动的信号词。</span></label><label class="chk"><input type="checkbox" data-kpchk="mod-english-3_c6"><span>第7天：遮住答案重做本周完形与语法填空全部错题，每题口头说清原文线索或谓语/非谓语判定理由，说不出的抄进错题本。</span></label></div>
+
+    </article>
+
+    <article class="card mod" id="mod-english-4">
+
+      <h3><span class="num">4</span>英语作文（应用文与读后续写）</h3>
+
+      <div class="goal"><b>目标与见效周期：</b>应用文15分先稳10—12冲13（15分钟内写完、要点齐全、格式落款正确、卷面工整），读后续写25分先稳10—14再冲16（前2周只练5W1H提纲＋写一段3—5句，第3周后再35分钟写整篇；段首衔接自然、情节正能量、每段用对2—3个动作情绪词块）；彻底告别全篇I think、very good和简单句堆砌。</div>
+
+      <h4>最优执行方法（照着做）</h4>
+
+      <div class="pre">应用文三段式保底10冲13：先写称呼（Dear…,），首段2句点目的（I&#x27;m writing to…）；中段3—4句写全题目所有要点，每点补一句原因细节；尾段1句收尾并按体裁选结尾（邀请/建议/求助用Looking forward to your reply.，感谢信用Thank you again for…），落款写Yours, Li Hua或Yours sincerely, 格式不能丢。高分句型每篇只用熟2种：It is...that...强调句、Not only...but also倒装、which定语从句；每天描红衡水体10分钟，写错划一横线。读后续写前2周只练5W1H提纲＋写其中一段3—5句，第3周后再合写整篇：用段首句倒推法，先抓5W1H冲突，读第二段首句倒推第一段结尾写到哪个动作或情绪才能接上，再看第一段首句顺推；情节坚持正能量（助人、勇气、坚持、亲情友情），不离奇拐弯；每段6—8句用动作+情绪+细节扩句，词块按动词短语、介词状语、名词短语/独立主格分组，每组先套主谓齐全的完整示范句（如He jumped up with delight. / To his relief, he heard a knock. / His heart pounding, he opened the door.），每段用对2—3个即可，不硬凑数量。</div>
+
+      <div class="warn"><b>最容易丢分的坑（避开就少丢分）：</b><ul class="list"><li>应用文漏写题目要点或自行跑题：写前把题目要点用中文列成①②③，写完一个划掉一个再下笔。</li><li>硬套不熟练的倒装和强调句导致语法错：主谓不一致、时态错反而扣分，先背熟固定骨架再换关键词。</li><li>读后续写不看第二段首句就写第一段结尾：两段情节脱节硬转弯，必须先做段首句倒推衔接。</li><li>情节写成悲剧或靠奇遇外星人解决：偏离高考正能量导向，坚持助人、勇气、坚持、亲情友情并体现人物成长。</li><li>应用文漏写称呼或落款、把Best wishes当正文句：称呼Dear…,和落款Yours, Li Hua必须写，结尾按体裁选Looking forward to your reply.等，格式分不能丢。</li></ul></div>
+
+      <div class="plan-box"><b>第一周落地执行清单（做完一项勾一项，本机自动保存）：</b><label class="chk"><input type="checkbox" data-kpchk="mod-english-4_c0"><span>第1天：描红衡水体10分钟；抄写并仿写应用文三段式骨架（称呼Dear…,＋首段点目的＋中段要点＋尾段收尾＋落款Yours, Li Hua）各2遍，用学校读书节主题口头填入目的和2个要点。</span></label><label class="chk"><input type="checkbox" data-kpchk="mod-english-4_c1"><span>第2天：限时15分钟写1篇应用文真题（邀请信或感谢信），格式落款齐全，红笔核对要点无遗漏，并挑出1句升级成which非限制性定语从句。</span></label><label class="chk"><input type="checkbox" data-kpchk="mod-english-4_c2"><span>第3天：描红10分钟；用Not only...but also倒装和It is...that强调句各造3句（活动收获、感谢帮助主题），检查时态与主谓一致。</span></label><label class="chk"><input type="checkbox" data-kpchk="mod-english-4_c3"><span>第4天：描红8分钟；按动词短语组背默情感词块：with delight、jump for joy、wear a bright smile、express one&#x27;s gratitude、burst into tears、take a deep breath等，每组配1句主谓齐全的完整示范句并仿写2句（不要求一次扩5句）。</span></label><label class="chk"><input type="checkbox" data-kpchk="mod-english-4_c4"><span>第5天：描红8分钟；按介词状语与独立主格组背默：to one&#x27;s relief、in panic、heart pounding、palms sweating、unable to utter a word等，先抄完整示范句（如His heart pounding, he opened the door.）再仿写2句，每句检查是否有主谓。</span></label><label class="chk"><input type="checkbox" data-kpchk="mod-english-4_c5"><span>第6天：读1篇读后续写真题原文与两段首句，画出5W1H冲突线，用段首句倒推法列出两段各4—6句提纲，检查第一段末句与第二段首句衔接，并从提纲中挑1段写成3—5句。</span></label><label class="chk"><input type="checkbox" data-kpchk="mod-english-4_c6"><span>第7天：对照范文修改第6天所选段落的2处衔接或句式，并从词块表里给该段用对2—3个词块；本周不写整篇读后续写，第3周再开始限时35分钟整篇。</span></label></div>
+
+    </article>
+
+    <article class="card mod" id="mod-english-5">
+
+      <h3><span class="num">5</span>听力精听与语音语感</h3>
+
+      <div class="goal"><b>目标与见效周期：</b>先确认学校期末是否考听力及计分方式；若考，听力30分从错一半以上提升到只错6—8个以内（拿到21—24分以上）；每周安排2—3次整块10—12分钟简化精听，坚持4周后能主动听出常见连读、弱读和失去爆破，摆脱‘看原文都懂、一听就懵’。</div>
+
+      <h4>最优执行方法（照着做）</h4>
+
+      <div class="pre">只做题不对原文精听等于白练。每次用真题音频10—12分钟走简化三步：①盲听做题（4分钟）——不暂停不看原文听一段独白或两段对话做题，对答案圈出错题和蒙对题；②对照原文找卡壳句并跟读（4分钟）——只挑2—3句最难句，用红笔标出连读（an apple连读）、弱读（of、to弱读）、失去爆破（good morning）和生词，查清意思后每句跟读3遍；③再盲听确认（2—4分钟）——合上原文再盲听错题段和卡壳句，确认能听懂大意即可，不要求整段影子复述；隔天先用2分钟重盲听上次材料全懂才过关；碎片时间泛听只放已精听过的真题磨耳朵，不另耗时间。</div>
+
+      <div class="warn"><b>最容易丢分的坑（避开就少丢分）：</b><ul class="list"><li>每天只刷一套新听力题对完答案就扔：做题不等于练听力，连读弱读盲区永远存在。</li><li>第一遍就边听边看原文：靠眼睛认字产生‘听懂了’的假象，第一遍必须盲听做题。</li><li>逐句听写整篇材料耗40分钟：严重挤占选考科目时间，只精听错题和卡壳句，严格控制在10—12分钟。</li><li>长期只听慢速音频：习惯慢速后回原速更慌，跟读模仿与最终自测必须用高考原速音频。</li></ul></div>
+
+      <div class="plan-box"><b>第一周落地执行清单（做完一项勾一项，本机自动保存）：</b><label class="chk"><input type="checkbox" data-kpchk="mod-english-5_c0"><span>第1天：选5段高考真题短对话做10分钟三步精听，用红笔在原文标出至少8处连读或弱读并各跟读3遍。</span></label><label class="chk"><input type="checkbox" data-kpchk="mod-english-5_c1"><span>第2天：先盲听重听第1天的5段对话确认全懂，再精听5段新短对话，把听错的易混音（thirteen/thirty、can/can&#x27;t）抄成对比卡。</span></label><label class="chk"><input type="checkbox" data-kpchk="mod-english-5_c2"><span>第3天：精听2段真题长对话，第一遍盲听做题，第二遍对照原文划意群停顿并挑2—3句最难句跟读3遍，第三遍合上原文再盲听确认能听懂大意。</span></label><label class="chk"><input type="checkbox" data-kpchk="mod-english-5_c3"><span>第4天：精听1段独白（活动通知或介绍类），重点听准时间、日期、价格、地点，总结not at all、turn it off等连读。</span></label><label class="chk"><input type="checkbox" data-kpchk="mod-english-5_c4"><span>第5天：合上原文播放第1–4天标红过的所有句子，做‘听英文立刻说中文大意’测试，卡壳句再跟读5遍。</span></label><label class="chk"><input type="checkbox" data-kpchk="mod-english-5_c5"><span>第6天：限时原速听真题听力前10题，只对做错和蒙对的题做精听三步法，已全懂的题不重复耗时间。</span></label><label class="chk"><input type="checkbox" data-kpchk="mod-english-5_c6"><span>第7天：重听本周最难的一段独白，盲听一遍记录听懂比例（目标90%以上），并把本周听力易混音卡朗读2遍。</span></label></div>
+
+    </article>
+
+    <article class="card mod" id="mod-english-6">
+
+      <h3><span class="num">6</span>英语错题复盘与真题三遍法</h3>
+
+      <div class="goal"><b>目标与见效周期：</b>把近5年全国Ⅰ/Ⅱ卷英语真题刷透三遍，做到高频生词与重复考点清零、长难句会拆、每个选项说得出对错原因；用分三区的活页本替代乱抄错题，错题重做正确率达到95%以上；最新1—2年真题留作后期整套限时，不提前拆做，避免模拟失效。</div>
+
+      <h4>最优执行方法（照着做）</h4>
+
+      <div class="pre">英语复盘核心是回原文找证据。①活页本分三区：生词短语区只记真题高频词，格式为‘单词+考频义+真题原句’；长难句区每天摘2句真题难句做三步拆分写译文；作文好句区按邀请、感谢、环保、坚持等话题归类，每周背默5句。②近5年真题刷三遍：第一遍限时模拟（阅读每篇7—8分钟、完形10—12分钟），不查词找手感，错题标星；最新1—2年真题留作后期整套限时。第二遍精翻精读，只精翻错题定位段、长难句本那2句和自己没读懂的句子（用口述中文代笔译整篇，不逐句笔译全文），查光高频生词并在错题旁写正确项的同义替换与干扰项错因（偷换概念/以偏概全/原词照搬/无中生有），这遍最慢但最涨分；第三遍隔7—15天遮住答案只重做错题，口头说出选它的证据句与其他项错因，说不出回炉。③每题写清错因（生词/长难句/定位/粗心）；间隔口径统一为：错题订正当晚只写错因不重做→第2天首次重做→第4/7天回炉仍错的→第15天总抽测（或隔7—15天安排第三遍整卷错题重做）。</div>
+
+      <div class="warn"><b>最容易丢分的坑（避开就少丢分）：</b><ul class="list"><li>错题本只抄题号和答案ABCD：不写原文证据句和干扰项错因，复习时看着答案觉得懂，重做照样错。</li><li>真题做完一遍就换新模拟卷：没有第二遍精翻和第三遍错题回炉，一套真题只发挥两成价值。</li><li>生词区抄满词典全部释义和偏难怪词：量大背不完，只记真题考频义与真题原句，优先复习重复出现的词。</li><li>用铅笔做题后直接擦掉改答案：留下痕迹干扰第三遍重做，第一遍用黑笔、第二遍用蓝笔订正、红笔写证据。</li></ul></div>
+
+      <div class="plan-box"><b>第一周落地执行清单（做完一项勾一项，本机自动保存）：</b><label class="chk"><input type="checkbox" data-kpchk="mod-english-6_c0"><span>第1天：准备活页本并贴‘生词短语/长难句/作文好句’三个标签页；拿1套近5年真题（先不用最新1—2年）限时做阅读A、B篇（各6分钟）。</span></label><label class="chk"><input type="checkbox" data-kpchk="mod-english-6_c1"><span>第2天：对第1天A、B篇答案，把5个高频生词连原句抄进生词区，摘2个长难句进长难句区完成三步拆分。</span></label><label class="chk"><input type="checkbox" data-kpchk="mod-english-6_c2"><span>第3天：限时做同套真题C篇（7—8分钟），每道错题在原文划出证据句并写干扰项错因标签；完形整篇放周末整块做，不切半篇。</span></label><label class="chk"><input type="checkbox" data-kpchk="mod-english-6_c3"><span>第4天：对第3天错题篇做第二遍精翻（只精翻错题定位段和2句长难句，口述中文代笔译整篇），补抄高频生词和2个长难句入区，并在作文好句区按话题抄背3句可套用句型。</span></label><label class="chk"><input type="checkbox" data-kpchk="mod-english-6_c4"><span>第5天：限时做同套真题七选五（8分钟）+语法填空1篇（8—10分钟），语法错题旁标考点（如非谓语done表被动）。</span></label><label class="chk"><input type="checkbox" data-kpchk="mod-english-6_c5"><span>第6天：遮住所有答案重做本周标星错题（这是第2天起的日常回炉，不是第三遍整卷），每题口头说出证据句位置和其他选项错因，仍错的标双星。</span></label><label class="chk"><input type="checkbox" data-kpchk="mod-english-6_c6"><span>第7天：用15—20分钟自测本周生词区全部单词（看英文3秒说考频义，目标正确率≥85%），默写5句作文好句；双星错题排进下周第2天重做及第15天总抽测；周末另整块做1篇完形15空（10—12分钟）。</span></label></div>
+
+    </article>
+
+  <section class="card" id="quiz-en"><h2>四·同步练习：英语高考真题随堂自测（词汇/语法/情景交际）</h2><p class="qtip">共 10 道高考真题原题（选自全国卷，含官方答案与解析）。先独立选出答案，点一下立刻判对错并看解析；作答记录保存在本机，可反复重练。</p><div class="qscore" data-qscore="en">已作答统计加载中…</div><div class="quiz-item" data-quizbox="en_0" data-right="D"><div class="qmeta">英语真题 · 2013年全国卷 · 第 1 题</div><div class="qstem">21. --- I’m sorry I made a mistake! --- . Nobody is perfect.</div><div class="qopts"><button type="button" class="qopt" data-qid="en_0" data-ans="A" data-pick="A">A. Take your time</button><button type="button" class="qopt" data-qid="en_0" data-ans="B" data-pick="B">B. You’re right</button><button type="button" class="qopt" data-qid="en_0" data-ans="C" data-pick="C">C. Whatever you say</button><button type="button" class="qopt" data-qid="en_0" data-ans="D" data-pick="D">D. Take it easy</button></div><div class="qexp" id="exp-en_0" hidden><b>正确答案：D</b><div class="pre">【解答】答案 D．A项&quot;不着急 &quot;；B项&quot;你是对的 &quot;；C项&quot;你说了算，你说什么都 行&quot;；D项&quot;放松点，别紧张 &quot;；根据句意 &quot;﹣﹣很抱歉，我犯了错 &quot;可知，说话者是 在劝告对方保持平静 ，别紧张．因此 D项符合语境 ，其它选项均不符合 ，故选 D ． 【点评】</div></div></div><div class="quiz-item" data-quizbox="en_1" data-right="A"><div class="qmeta">英语真题 · 2012年新课标卷 · 第 2 题</div><div class="qstem">21. — Which one of these do you want? — . Either will do.</div><div class="qopts"><button type="button" class="qopt" data-qid="en_1" data-ans="A" data-pick="A">A. I don’t mind</button><button type="button" class="qopt" data-qid="en_1" data-ans="B" data-pick="B">B. I’m sure</button><button type="button" class="qopt" data-qid="en_1" data-ans="C" data-pick="C">C. No problem</button><button type="button" class="qopt" data-qid="en_1" data-ans="D" data-pick="D">D. Go ahead</button></div><div class="qexp" id="exp-en_1" hidden><b>正确答案：A</b><div class="pre">【解答】答案 A．B项&quot;我肯定 &quot;；C项&quot;没问题 &quot;；D项&quot;1．表示同意对方的请求 ， 根据情况可译为：说吧，做吧，开始吧，进行吧． 2．表示请对方继续说、继续 做等，通常可译为：继续 …吧． 3．表示请对方先走或先做某事，其意为：你先 走一步，你先请 &quot;．A项&quot;我不介意 &quot;；根据句意 &quot;（两个）随便哪一个都行 &quot;可知， 并不介意． 因此 A项符合语境， 故选 A． 【点评】</div></div></div><div class="quiz-item" data-quizbox="en_2" data-right="B"><div class="qmeta">英语真题 · 2011年全国二卷 · 第 3 题</div><div class="qstem">10. Mary , I John of his promise to help you.</div><div class="qopts"><button type="button" class="qopt" data-qid="en_2" data-ans="A" data-pick="A">A. told</button><button type="button" class="qopt" data-qid="en_2" data-ans="B" data-pick="B">B. reminded</button><button type="button" class="qopt" data-qid="en_2" data-ans="C" data-pick="C">C. warned</button><button type="button" class="qopt" data-qid="en_2" data-ans="D" data-pick="D">D. advised</button></div><div class="qexp" id="exp-en_2" hidden><b>正确答案：B</b><div class="pre">【解答】答案：B．A．tell告诉，常用 tell sb to do；B．remind 提醒，用法为 remind sb of sth或remind sb to do；C．warn 警告，提醒； 也有 warn sb of sth的用法， 但它侧重 &quot;警告 &quot;的意思； D．advise建议，用法： advise sb to do；所以结合句意 答案应该选 B． 【点评】</div></div></div><div class="quiz-item" data-quizbox="en_3" data-right="D"><div class="qmeta">英语真题 · 2010年新课标卷 · 第 4 题</div><div class="qstem">10. --- Have you finished the book？ --- No. I’ve read up to _____ the children discover the secret cave.</div><div class="qopts"><button type="button" class="qopt" data-qid="en_3" data-ans="A" data-pick="A">A. which</button><button type="button" class="qopt" data-qid="en_3" data-ans="B" data-pick="B">B. what</button><button type="button" class="qopt" data-qid="en_3" data-ans="C" data-pick="C">C. that</button><button type="button" class="qopt" data-qid="en_3" data-ans="D" data-pick="D">D. where</button></div><div class="qexp" id="exp-en_3" hidden><b>正确答案：D</b><div class="pre">【解答】答案 D. _____ the children discover the secret cave是介词宾语从句 ，在介 词宾语从句中不缺少任何成分，结合句意， 用where表示 …地方 . 故选 D. 【点评】</div></div></div><div class="quiz-item" data-quizbox="en_4" data-right="A"><div class="qmeta">英语真题 · 2013年全国卷 · 第 5 题</div><div class="qstem">22. Would you like to with us to the film tonight?</div><div class="qopts"><button type="button" class="qopt" data-qid="en_4" data-ans="A" data-pick="A">A. come along</button><button type="button" class="qopt" data-qid="en_4" data-ans="B" data-pick="B">B. come off</button><button type="button" class="qopt" data-qid="en_4" data-ans="C" data-pick="C">C. come across</button><button type="button" class="qopt" data-qid="en_4" data-ans="D" data-pick="D">D. come through</button></div><div class="qexp" id="exp-en_4" hidden><b>正确答案：A</b><div class="pre">【解答】 答案： A．考查动词短语辨析． A项意为 &quot;一起来，进展，前进 &quot;；B项 意为 &quot;离开，成功，（从某物上 ）脱落，掉落 &quot;；C项意为 &quot;偶遇 &quot;；D项意为 &quot;到达， 穿过，传来，恢复（健康 ）&quot;．根据题干中 &quot;with us to the film tonight&quot;可知，此处指 &quot;一起去看电影 &quot;，故选 A． 【点评】</div></div></div><div class="quiz-item" data-quizbox="en_5" data-right="A"><div class="qmeta">英语真题 · 2013年全国卷 · 第 6 题</div><div class="qstem">23. I was glad to meet Jenny again, I didn’t want to spend all day with her.</div><div class="qopts"><button type="button" class="qopt" data-qid="en_5" data-ans="A" data-pick="A">A. but</button><button type="button" class="qopt" data-qid="en_5" data-ans="B" data-pick="B">B. and</button><button type="button" class="qopt" data-qid="en_5" data-ans="C" data-pick="C">C. so</button><button type="button" class="qopt" data-qid="en_5" data-ans="D" data-pick="D">D. or</button></div><div class="qexp" id="exp-en_5" hidden><b>正确答案：A</b><div class="pre">【解答】答案： A 考查并列连词． and&quot;和&quot;，表并列和递进； but&quot;但是 &quot;，表转折 ； or&quot;或者 &quot;，表选择； so&quot;因此 &quot;，表因果．句意 &quot;非常高兴能再次见到 Jenny，但是 我不想和她呆一整天． &quot;根据句意可知，前后表示转折的含义， 故选 A． 【点评】</div></div></div><div class="quiz-item" data-quizbox="en_6" data-right="C"><div class="qmeta">英语真题 · 2013年全国卷 · 第 7 题</div><div class="qstem">24. When I arrived, Bryan took me to see the house I would be staying.</div><div class="qopts"><button type="button" class="qopt" data-qid="en_6" data-ans="A" data-pick="A">A. what</button><button type="button" class="qopt" data-qid="en_6" data-ans="B" data-pick="B">B. when</button><button type="button" class="qopt" data-qid="en_6" data-ans="C" data-pick="C">C. where</button><button type="button" class="qopt" data-qid="en_6" data-ans="D" data-pick="D">D. which</button></div><div class="qexp" id="exp-en_6" hidden><b>正确答案：C</b><div class="pre">【解答】 答案： C 考查定语从句． what不能引导定语从句，所以排除；定语从 句中主语是 I，谓语动词 stay为不及物动词 ，故不缺宾语 ，所以排除 D，而应该 用关系副词 ；先行词为 house，指地点范畴 ，所以排除 when，而用关系副词 where ． 【点评】</div></div></div><div class="quiz-item" data-quizbox="en_7" data-right="D"><div class="qmeta">英语真题 · 2013年全国卷 · 第 8 题</div><div class="qstem">25. I got to the office earlier that day, the 7:30 train from Paddington .</div><div class="qopts"><button type="button" class="qopt" data-qid="en_7" data-ans="A" data-pick="A">A. caughl</button><button type="button" class="qopt" data-qid="en_7" data-ans="B" data-pick="B">B. to have caught</button><button type="button" class="qopt" data-qid="en_7" data-ans="C" data-pick="C">C. to catch</button><button type="button" class="qopt" data-qid="en_7" data-ans="D" data-pick="D">D. having caught</button></div><div class="qexp" id="exp-en_7" hidden><b>正确答案：D</b><div class="pre">【解答】 答案： D 本题采用排除法．注意句中的时态， I got to明显是过去式， 说明已经发生了， 那么也一定已经乘上了 7:30的那班车．所以能更早地到达办 公室，用现在分词的完成式表示原因 ．非谓语动词在此处做原因状语 ，主语 I和 catch之间为主动的关系，且非谓语动词的动作发生在谓动词的动作之前，符合 这两点用法的为 having done，caught 表示被动关系； to have done 表示将来的完 成，通常不用作状语， 此结构常用于 sb/sth+be said/reported/thought+to do/to be doing/to have done 这种结构． to catch动词不定式表将来，不符合题意．所以本 题选择 D． 【点评】</div></div></div><div class="quiz-item" data-quizbox="en_8" data-right="B"><div class="qmeta">英语真题 · 2013年全国卷 · 第 9 题</div><div class="qstem">26. Since nobody gave him any help, he have done the research on his own.</div><div class="qopts"><button type="button" class="qopt" data-qid="en_8" data-ans="A" data-pick="A">A. can</button><button type="button" class="qopt" data-qid="en_8" data-ans="B" data-pick="B">B. must</button><button type="button" class="qopt" data-qid="en_8" data-ans="C" data-pick="C">C. would</button><button type="button" class="qopt" data-qid="en_8" data-ans="D" data-pick="D">D. need</button></div><div class="qexp" id="exp-en_8" hidden><b>正确答案：B</b><div class="pre">【解答】 答案 B．can have done sth可能已经做了某事； must have done sth一定 已经做了某事； would have done表示与过去事实相反； need have done 本来需要 做某事． 根据句意 ：由于没有人给他任何帮助，他 &quot;肯定 &quot;独立完成研究． 故选 B ． 【点评】</div></div></div><div class="quiz-item" data-quizbox="en_9" data-right="C"><div class="qmeta">英语真题 · 2013年全国卷 · 第 10 题</div><div class="qstem">27. We very early so we packed the night before.</div><div class="qopts"><button type="button" class="qopt" data-qid="en_9" data-ans="A" data-pick="A">A. leave</button><button type="button" class="qopt" data-qid="en_9" data-ans="B" data-pick="B">B. had left</button><button type="button" class="qopt" data-qid="en_9" data-ans="C" data-pick="C">C. were leaving</button><button type="button" class="qopt" data-qid="en_9" data-ans="D" data-pick="D">D. have left</button></div><div class="qexp" id="exp-en_9" hidden><b>正确答案：C</b><div class="pre">【解答】答案：C，题干的意思是 ：&quot;我们很早 ________ ，因此我们前一晚上就把 东西打包了 ．&quot;根据句中的 packed可知此处应用过去的时态 ，所以排除 A、D两 项．根据常识及句意可知， pack 要发生在 leave 之前，所以排除 B项， had left 表示动作发生在 &quot;过去的过去 &quot;．故选 C项，leave的过去进行时态表示过去将来 ． 【点评】</div></div></div><div style="margin-top:10px"><button type="button" class="btn sec" data-qreset="en">清空本组作答，重新练一遍</button></div></section>
+
+
+
+  <section class="card" id="review">
+
+    <h2>五、间隔复习与自测安排（防止今天背明天忘）</h2>
+
+    <ol class="list"><li>第0天新学与第1天复测（间隔1天）：第0天早读背2—3句古诗文、整理5个文言实词和25个英语单词，睡前合书三行主动回想；第1天早读先不翻书做默写、口头说出实词义项并默写英语词义，错的标红进入下一轮优先复习。</li><li>第2天复测（间隔2天）：抽查第0天批次的古诗文下句接上句、文言实词在新语境中的翻译、英语单词的英文到中文与固定搭配双向回忆；凡出现“看着眼熟但写不出”的项目一律算错，重新抄写例句并缩短该项目的下次间隔。</li><li>第4天复测（间隔4天）：把第0天、第2天两轮标记为“卡壳”的内容混成一张小卷，古诗文连句默写、文言实词放进课外短句翻译、英语单词用真题例句选义；全对的项目升级到长间隔，错2次以上的单独建一张重点突破清单。</li><li>第7天复测（间隔7天）：周末前用15—20分钟做周滚动小测，包含课标72篇随机抽背默写8句、本周20个文言实词抽译10个、本周累计新词抽测40—50个；按正确率分级，低于80%的材料下周降速、先复习后新学。</li><li>第15天复测（间隔15天）与每周复盘动作：第15天对月初批次做毕业清账，仍错的进入下一轮1/2/4/7/15天循环。每周日晚固定用20分钟复盘：①统计本周古诗文、实词、单词复测正确率与遗忘高峰；②清空错题本中已连续两次做对的旧页；③把反复错项排入下周早读前三分钟；④只调整下周背默量，不因欠债熬夜加量。</li></ol>
+
+  </section>
+
+
+
+  <footer>学习之路 · 离线学习资料 · 已结合你的学习档案定制 · 勾选状态仅保存在本机</footer>
+
+</div>
+
+<script>
+
+(function(){
+
+  var KEY='kp_lang_checks';
+
+  function read(){try{return JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){return {}}}
+
+  window.renderChk=function(){
+
+    var st=read();
+
+    document.querySelectorAll('input[data-kpchk]').forEach(function(el){el.checked=!!st[el.getAttribute('data-kpchk')]})
+
+  };
+
+  document.addEventListener('change',function(e){
+
+    var k=e.target.getAttribute('data-kpchk');if(!k)return;
+
+    var st=read();st[k]=!!e.target.checked;
+
+    try{localStorage.setItem(KEY,JSON.stringify(st))}catch(err){}
+
+  });
+
+  renderChk();
+
+
+
+  var QKEY='kp_lang_quiz_v1';
+
+  function qread(){try{return JSON.parse(localStorage.getItem(QKEY)||'{}')}catch(e){return {}}}
+
+  function qsave(st){try{localStorage.setItem(QKEY,JSON.stringify(st))}catch(e){}}
+
+  function qrender(){
+
+    var st=qread();
+
+    document.querySelectorAll('[data-quizbox]').forEach(function(box){
+
+      var id=box.getAttribute('data-quizbox'), right=box.getAttribute('data-right');
+
+      var pick=st[id];
+
+      box.querySelectorAll('.qopt').forEach(function(b){
+
+        var a=b.getAttribute('data-pick');
+
+        b.classList.remove('ok','bad');
+
+        if(pick){
+
+          if(a===right)b.classList.add('ok');
+
+          else if(a===pick)b.classList.add('bad');
+
+        }
+
+      });
+
+      var exp=document.getElementById('exp-'+id);
+
+      if(exp)exp.hidden=!pick;
+
+    });
+
+    ['zh','en'].forEach(function(g){
+
+      var boxes=[].slice.call(document.querySelectorAll('[data-quizbox^="'+g+'_"]'));
+
+      var done=0, ok=0;
+
+      boxes.forEach(function(bx){var id=bx.getAttribute('data-quizbox'); if(st[id]){done++; if(st[id]===bx.getAttribute('data-right'))ok++;}});
+
+      var sc=document.querySelector('[data-qscore="'+g+'"]');
+
+      if(sc)sc.textContent='已答 '+done+' / '+boxes.length+' 题，答对 '+ok+' 题'+(done?'（正确率 '+Math.round(ok*100/done)+'%）':'');
+
+    });
+
+  }
+
+  document.addEventListener('click',function(e){
+
+    var b=e.target.closest?e.target.closest('.qopt'):null;
+
+    if(b){
+
+      var id=b.getAttribute('data-qid'), pick=b.getAttribute('data-pick');
+
+      var st=qread(); st[id]=pick; qsave(st); qrender(); return;
+
+    }
+
+    var rb=e.target.closest?e.target.closest('[data-qreset]'):null;
+
+    if(rb){
+
+      var g=rb.getAttribute('data-qreset'), st2=qread();
+
+      Object.keys(st2).forEach(function(k){if(k.indexOf(g+'_')===0)delete st2[k];});
+
+      qsave(st2); qrender();
+
+    }
+
+  });
+
+  qrender();
+
+})();
+
+</script>
+
+</body>
+
+</html>

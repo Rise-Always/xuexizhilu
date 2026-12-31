@@ -1,0 +1,7 @@
+/* 公开版全局悬停对比度兜底（最后加载，覆盖 style.css 的 button:hover:enabled 背景色覆盖） */
+.zxp-btn-primary:hover:enabled,.zxp-btn-primary:focus-visible{background:rgb(15,93,80) !important;color:#ffffff !important;}
+.zxp-btn-accent:hover:enabled,.zxp-btn-accent:focus-visible{background:rgb(217,119,6) !important;color:#ffffff !important;}
+.zxp-btn-danger:hover:enabled,.zxp-btn-danger:focus-visible{background:rgb(160,36,28) !important;color:#ffffff !important;}
+.zxp-btn-ghost:hover:enabled,.zxp-btn-ghost:focus-visible{background:#edf6f3 !important;color:#0f5c4d !important;}
+.pp-primary:hover:enabled,.pp-primary:focus-visible{background:#167969 !important;color:#ffffff !important;}
+.pp-outline:hover:enabled,.pp-outline:focus-visible{background:#edf6f3 !important;color:#0f5c4d !important;}

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.0//EN" "http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" fill-rule="evenodd" height="0.24989154013015186in" preserveAspectRatio="none" stroke-linecap="round" viewBox="60 70 698 506" width="0.3331887201735358in">
+<style type="text/css">
+.brush0 { fill: rgb(255,255,255); }
+.pen0 { stroke: rgb(0,0,0); stroke-width: 1; stroke-linejoin: round; }
+.pen1 { stroke: rgb(0,0,0); stroke-width: 1; stroke-linejoin: round; }
+.brush1 { fill: rgb(0,0,0); }
+.pen2 { stroke: none; }
+.font0 { font-size: 346px; font-family: "Times New Roman", serif; }
+.brush2 { fill: rgb(0,0,0); }
+.font1 { font-weight: bold; font-size: 16px; font-family: System, sans-serif; }
+</style>
+<g>
+<line class="pen1" fill="none" x1="265" x2="304" y1="353" y2="331"/>
+<line class="pen1" fill="none" x1="304" x2="397" y1="331" y2="484"/>
+<line class="pen1" fill="none" x1="397" x2="499" y1="484" y2="79"/>
+<line class="pen1" fill="none" x1="499" x2="696" y1="79" y2="79"/>
+<polygon class="pen2 brush1" points="262,348 315,319 398,444 492,70 696,70 696,89 506,89 407,484 388,484 294,343 268,359"/>
+<text class="font0" fill="rgb(0,0,0)" stroke="none" style="dominant-baseline: alphabetic;" x="58 504" xml:lang="en" xml:space="preserve" y="448">23</text>
+</g>
+</svg>

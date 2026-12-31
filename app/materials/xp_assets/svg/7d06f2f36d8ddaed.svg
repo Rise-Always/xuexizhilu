@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.0//EN" "http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" fill-rule="evenodd" height="0.5553145336225597in" preserveAspectRatio="none" stroke-linecap="round" viewBox="60 70 2330 1210" width="1.0412147505422993in">
+<style type="text/css">
+.brush0 { fill: rgb(255,255,255); }
+.pen0 { stroke: rgb(0,0,0); stroke-width: 1; stroke-linejoin: round; }
+.pen1 { stroke: rgb(0,0,0); stroke-width: 19; stroke-linejoin: round; }
+.pen2 { stroke: rgb(0,0,0); stroke-width: 1; stroke-linejoin: round; }
+.brush1 { fill: rgb(0,0,0); }
+.pen3 { stroke: none; }
+.font0 { font-size: 346px; font-family: "Times New Roman", serif; }
+.font1 { font-style: italic; font-size: 346px; font-family: "Times New Roman", serif; }
+.font2 { font-size: 313px; font-family: Symbol, serif; }
+.font3 { font-size: 384px; font-family: "MT Extra", serif; }
+.brush2 { fill: rgb(0,0,0); }
+.font4 { font-weight: bold; font-size: 16px; font-family: System, sans-serif; }
+</style>
+<g>
+<line class="pen1" fill="none" x1="850" x2="1078" y1="640" y2="640"/>
+<line class="pen2" fill="none" x1="1315" x2="1354" y1="399" y2="377"/>
+<line class="pen2" fill="none" x1="1354" x2="1447" y1="377" y2="530"/>
+<line class="pen2" fill="none" x1="1447" x2="1549" y1="530" y2="125"/>
+<line class="pen2" fill="none" x1="1549" x2="1746" y1="125" y2="125"/>
+<polygon class="pen3 brush1" points="1312,394 1365,365 1448,490 1542,116 1746,116 1746,135 1556,135 1457,530 1438,530 1344,389 1318,405"/>
+<line class="pen1" fill="none" x1="1282" x2="1776" y1="640" y2="640"/>
+<text class="font0" fill="rgb(0,0,0)" stroke="none" style="dominant-baseline: alphabetic;" x="868 1554" xml:lang="en" xml:space="preserve" y="494">13</text>
+<text class="font0" fill="rgb(0,0,0)" stroke="none" style="dominant-baseline: alphabetic;" x="1132 1830 1968" xml:lang="en" xml:space="preserve" y="736">,,0</text>
+<text class="font0" fill="rgb(0,0,0)" stroke="none" style="dominant-baseline: alphabetic;" x="874 1439" xml:lang="en" xml:space="preserve" y="1036">22</text>
+<text class="font1" fill="rgb(0,0,0)" stroke="none" style="dominant-baseline: alphabetic;" x="58" xml:lang="en" xml:space="preserve" y="736">a</text>
+<text class="font2" fill="rgb(0,0,0)" stroke="none" style="dominant-baseline: alphabetic;" x="644 2198" xml:space="preserve" y="440">æö</text>
+<text class="font2" fill="rgb(0,0,0)" stroke="none" style="dominant-baseline: alphabetic;" x="356" xml:space="preserve" y="736">=</text>
+<text class="font2" fill="rgb(0,0,0)" stroke="none" style="dominant-baseline: alphabetic;" x="644 2198" xml:space="preserve" y="792">ç÷</text>
+<text class="font2" fill="rgb(0,0,0)" stroke="none" style="dominant-baseline: alphabetic;" x="644 2198" xml:space="preserve" y="923">ç÷</text>
+<text class="font2" fill="rgb(0,0,0)" stroke="none" style="dominant-baseline: alphabetic;" x="644 2198" xml:space="preserve" y="1164">èø</text>
+<text class="font3" fill="rgb(0,0,0)" stroke="none" style="dominant-baseline: alphabetic;" x="98" xml:space="preserve" y="496">r</text>
+</g>
+</svg>

@@ -1,0 +1,22 @@
+# Secrets / signing keys — NEVER commit
+*.keystore
+*.jks
+*.keystore.bak
+keystore_private/
+ks_pass.txt
+*.key
+*.pem
+
+# Build outputs & local artifacts
+build-work/
+release/
+dist/
+node_modules/
+__pycache__/
+*.pyc
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini

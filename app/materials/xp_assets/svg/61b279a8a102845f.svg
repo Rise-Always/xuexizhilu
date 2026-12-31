@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.0//EN" "http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" fill-rule="evenodd" height="0.3331887201735358in" preserveAspectRatio="none" stroke-linecap="round" viewBox="60 70 2746 698" width="1.2216919739696313in">
+<style type="text/css">
+.brush0 { fill: rgb(255,255,255); }
+.pen0 { stroke: rgb(0,0,0); stroke-width: 1; stroke-linejoin: round; }
+.pen1 { stroke: rgb(0,0,0); stroke-width: 19; stroke-linejoin: round; }
+.font0 { font-style: italic; font-size: 346px; font-family: "Times New Roman", serif; }
+.font1 { font-size: 313px; font-family: Symbol, serif; }
+.font2 { font-size: 384px; font-family: "MT Extra", serif; }
+.font3 { font-weight: bold; font-size: 16px; font-family: System, sans-serif; }
+</style>
+<g>
+<line class="pen1" fill="none" x1="73" x2="73" y1="78" y2="690"/>
+<line class="pen1" fill="none" x1="641" x2="641" y1="78" y2="690"/>
+<line class="pen1" fill="none" x1="1073" x2="1073" y1="78" y2="690"/>
+<line class="pen1" fill="none" x1="1659" x2="1659" y1="78" y2="690"/>
+<line class="pen1" fill="none" x1="2091" x2="2091" y1="78" y2="690"/>
+<line class="pen1" fill="none" x1="2713" x2="2713" y1="78" y2="690"/>
+<text class="font0" fill="rgb(0,0,0)" stroke="none" style="dominant-baseline: alphabetic;" x="108 384 1108 1384 2126 2402" xml:lang="en" xml:space="preserve" y="480">OAOBOC</text>
+<text class="font1" fill="rgb(0,0,0)" stroke="none" style="dominant-baseline: alphabetic;" x="758 1776" xml:space="preserve" y="480">==</text>
+<text class="font2" fill="rgb(0,0,0)" stroke="none" style="dominant-baseline: alphabetic;" x="126 266 400 438 1126 1266 1406 1456 2144 2284 2424 2510" xml:space="preserve" y="138">uuuruuuruuur</text>
+</g>
+</svg>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.0//EN" "http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" fill-rule="evenodd" height="0.22212581344902385in" preserveAspectRatio="none" stroke-linecap="round" viewBox="60 70 3002 442" width="1.3327548806941432in">
+<style type="text/css">
+.brush0 { fill: rgb(255,255,255); }
+.pen0 { stroke: rgb(0,0,0); stroke-width: 1; stroke-linejoin: round; }
+.font0 { font-size: 303px; font-family: "Times New Roman", serif; }
+.font1 { font-style: italic; font-size: 175px; font-family: "Times New Roman", serif; }
+.font2 { font-style: italic; font-size: 303px; font-family: "Times New Roman", serif; }
+.font3 { font-size: 274px; font-family: Symbol, serif; }
+.font4 { font-weight: bold; font-size: 16px; font-family: System, sans-serif; }
+</style>
+<g>
+<text class="font0" fill="rgb(0,0,0)" stroke="none" style="dominant-baseline: alphabetic;" x="568 1234 2156 2347 2495 2712 2850" xml:lang="en" xml:space="preserve" y="352">::1:4:9</text>
+<text class="font1" fill="rgb(0,0,0)" stroke="none" style="dominant-baseline: alphabetic;" x="234 352 882 1000 1536 1666" xml:lang="en" xml:space="preserve" y="439">ABBCCD</text>
+<text class="font2" fill="rgb(0,0,0)" stroke="none" style="dominant-baseline: alphabetic;" x="74 731 1397" xml:lang="en" xml:space="preserve" y="352">xxx</text>
+<text class="font3" fill="rgb(0,0,0)" stroke="none" style="dominant-baseline: alphabetic;" x="1929" xml:space="preserve" y="352">=</text>
+</g>
+</svg>

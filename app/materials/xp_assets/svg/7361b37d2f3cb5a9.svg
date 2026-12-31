@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.0//EN" "http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" fill-rule="evenodd" height="0.4861111111111111in" preserveAspectRatio="none" stroke-linecap="round" viewBox="60 70 6298 1050" width="2.763888888888889in">
+<style type="text/css">
+.brush0 { fill: rgb(255,255,255); }
+.pen0 { stroke: rgb(0,0,0); stroke-width: 1; stroke-linejoin: round; }
+.pen1 { stroke: rgb(0,0,0); stroke-width: 16; stroke-linejoin: round; }
+.font0 { font-size: 175px; font-family: "Times New Roman", serif; }
+.font1 { font-size: 303px; font-family: "Times New Roman", serif; }
+.font2 { font-style: italic; font-size: 175px; font-family: "Times New Roman", serif; }
+.font3 { font-size: 158px; font-family: Symbol, serif; }
+.font4 { font-size: 274px; font-family: Symbol, serif; }
+.font5 { font-weight: bold; font-size: 16px; font-family: System, sans-serif; }
+</style>
+<g>
+<line class="pen1" fill="none" x1="2989" x2="3565" y1="533" y2="533"/>
+<line class="pen1" fill="none" x1="2989" x2="3565" y1="485" y2="485"/>
+<text class="font0" fill="rgb(0,0,0)" stroke="none" style="dominant-baseline: alphabetic;" x="1647 4104" xml:lang="en" xml:space="preserve" y="489">23</text>
+<text class="font0" fill="rgb(0,0,0)" stroke="none" style="dominant-baseline: alphabetic;" x="376 740 5960" xml:lang="en" xml:space="preserve" y="727">272</text>
+<text class="font1" fill="rgb(0,0,0)" stroke="none" style="dominant-baseline: alphabetic;" x="59 489 1316 1462 2190 2358 2531 3620 3793 4671 4817 5523 5701 6073" xml:lang="en" xml:space="preserve" y="640">MO3S14H2M3S7HO</text>
+<text class="font2" fill="rgb(0,0,0)" stroke="none" style="dominant-baseline: alphabetic;" x="752" xml:lang="en" xml:space="preserve" y="489">x</text>
+<text class="font3" fill="rgb(0,0,0)" stroke="none" style="dominant-baseline: alphabetic;" x="854 1755 2790 4206" xml:space="preserve" y="489">--++</text>
+<text class="font4" fill="rgb(0,0,0)" stroke="none" style="dominant-baseline: alphabetic;" x="1069 1970 4424 5060 5340" xml:space="preserve" y="640">+++¯+</text>
+</g>
+</svg>

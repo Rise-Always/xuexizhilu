@@ -1,0 +1,2094 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="description" content="全国通用模板 2026 级高一上期末冲刺执行板：2026.12.30—2027.01.20。">
+  <title>期末冲刺执行板</title>
+  <style>
+:root {
+  --paper: #f2ede3;
+  --paper-2: #fbf8f1;
+  --card: #fffdf8;
+  --ink: #20312b;
+  --ink-2: #44524c;
+  --muted: #7b837d;
+  --line: rgba(32, 49, 43, 0.12);
+  --line-strong: rgba(32, 49, 43, 0.2);
+  --pine: #1f5a4a;
+  --pine-deep: #173f35;
+  --accent: #c06a45;
+  --accent-deep: #a85634;
+  --gold: #a47d37;
+  --cream: #f7f1e4;
+  --shadow: 0 18px 45px rgba(31, 53, 45, 0.1), 0 2px 6px rgba(31, 53, 45, 0.045);
+  --font-body: "Microsoft YaHei", "PingFang SC", "Noto Sans SC", "Hiragino Sans GB", system-ui, sans-serif;
+  --font-serif: "Noto Serif SC", "Source Han Serif SC", "Songti SC", "STSong", "SimSun", serif;
+  --font-num: "Georgia", "Times New Roman", "Noto Serif SC", serif;
+  --font-mono: "Cascadia Mono", "SFMono-Regular", "Consolas", "Liberation Mono", monospace;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  min-height: 100vh;
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: 15px;
+  line-height: 1.7;
+  background-color: var(--paper);
+  background-image:
+    radial-gradient(circle at 88% 8%, rgba(192, 106, 69, 0.07), transparent 28rem),
+    radial-gradient(circle at 60% 52%, rgba(31, 90, 74, 0.04), transparent 34rem),
+    linear-gradient(180deg, #f4efe6 0%, #f0ebe1 100%);
+  background-attachment: fixed;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+::selection { background: rgba(192, 106, 69, 0.22); }
+a { color: inherit; }
+button, input, textarea { font: inherit; }
+button { -webkit-tap-highlight-color: transparent; }
+
+.app {
+  display: grid;
+  grid-template-columns: 320px minmax(0, 1fr);
+  min-height: 100vh;
+}
+
+/* ── Sidebar ───────────────────────────────────────────── */
+.sidebar {
+  position: sticky;
+  top: 0;
+  z-index: 30;
+  height: 100vh;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  padding: 26px 20px 18px;
+  color: var(--cream);
+  background:
+    radial-gradient(circle at 16% 0%, rgba(255, 255, 255, 0.1), transparent 34%),
+    linear-gradient(160deg, #1e4a3f 0%, #173c32 55%, #112d26 100%);
+  box-shadow: 10px 0 40px rgba(17, 46, 39, 0.12);
+  scrollbar-width: thin;
+  scrollbar-color: rgba(255, 255, 255, 0.22) transparent;
+}
+.sidebar::-webkit-scrollbar { width: 6px; }
+.sidebar::-webkit-scrollbar-thumb { background: rgba(255, 255, 255, 0.18); border-radius: 999px; }
+.brand { flex: 0 0 auto; display: flex; align-items: center; gap: 13px; margin-bottom: 20px; }
+.brand-seal {
+  position: relative;
+  flex: 0 0 auto;
+  width: 52px;
+  height: 60px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(247, 241, 228, 0.35);
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.06);
+  color: #f6ead6;
+  line-height: 1.18;
+}
+.brand-seal::before {
+  content: "";
+  position: absolute;
+  inset: 4px;
+  border: 1px solid rgba(247, 241, 228, 0.12);
+  border-radius: 5px;
+}
+.brand-seal span { font-size: 9px; letter-spacing: 0.1em; color: #cdd8ce; }
+.brand-seal strong { font-family: var(--font-serif); font-size: 20px; letter-spacing: 0.08em; font-weight: 700; }
+.brand-text { min-width: 0; }
+.brand-kicker { margin: 0 0 2px; font-size: 10px; letter-spacing: 0.13em; color: #c7d4ca; }
+.brand h1 {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: 23px;
+  line-height: 1.25;
+  letter-spacing: 0.02em;
+  font-weight: 700;
+  color: #fbf5e9;
+}
+.brand-sub { margin: 5px 0 0; font-family: var(--font-mono); font-size: 10px; color: #aebfb4; letter-spacing: 0.01em; }
+
+.countdown-card {
+  position: relative;
+  flex: 0 0 auto;
+  overflow: hidden;
+  margin-bottom: 16px;
+  padding: 14px 16px 12px;
+  border: 1px solid rgba(247, 241, 228, 0.14);
+  border-radius: 17px;
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.13), rgba(255, 255, 255, 0.045));
+}
+.countdown-card::after {
+  content: "";
+  position: absolute;
+  right: -38px;
+  top: -52px;
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  border: 1px solid rgba(247, 241, 228, 0.1);
+  box-shadow: 0 0 0 18px rgba(247, 241, 228, 0.035), 0 0 0 36px rgba(247, 241, 228, 0.025);
+  pointer-events: none;
+}
+.countdown-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; font-size: 11px; color: #cfdbd2; letter-spacing: 0.03em; }
+.countdown-exam { font-family: var(--font-mono); border: 1px solid rgba(247, 241, 228, 0.22); padding: 1px 7px; border-radius: 999px; font-size: 10px; color: #f6ead6; }
+.countdown-main { display: flex; align-items: baseline; gap: 7px; margin: 1px 0 0; }
+.countdown-main strong { font-family: var(--font-num); font-size: 54px; line-height: 1.08; font-weight: 600; color: #fff7e9; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; }
+.countdown-main span { font-family: var(--font-serif); font-size: 17px; color: #e8d8bd; }
+.countdown-note { margin: 3px 0 0; font-size: 10.5px; line-height: 1.65; color: #b8c9bf; }
+
+.day-nav {
+  flex: 1 1 auto;
+  min-height: 120px;
+  overflow-y: auto;
+  margin: 0 -4px 8px 0;
+  padding-right: 4px;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(255, 255, 255, 0.22) transparent;
+}
+.day-nav::-webkit-scrollbar { width: 5px; }
+.day-nav::-webkit-scrollbar-thumb { background: rgba(255, 255, 255, 0.16); border-radius: 999px; }
+.nav-group-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 15px 8px 6px;
+  font-size: 10px;
+  letter-spacing: 0.09em;
+  color: #9fb4a8;
+}
+.nav-group-label:first-child { margin-top: 0; }
+.nav-group-label i { flex: 1; height: 1px; background: rgba(247, 241, 228, 0.12); }
+.day-item {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  width: 100%;
+  margin: 0 0 2px;
+  padding: 7px 8px;
+  border: 1px solid transparent;
+  border-radius: 12px;
+  background: transparent;
+  color: #e7e2d4;
+  text-align: left;
+  cursor: pointer;
+  transition: background 0.18s ease, border-color 0.18s ease;
+}
+.day-item:hover { background: rgba(255, 255, 255, 0.07); }
+.day-item:focus-visible { outline: 2px solid #e7b27e; outline-offset: 2px; }
+.day-item.is-selected { background: rgba(255, 247, 233, 0.13); border-color: rgba(255, 247, 233, 0.2); }
+.day-item.is-selected::before {
+  content: "";
+  position: absolute;
+  left: -1px;
+  top: 11px;
+  bottom: 11px;
+  width: 3px;
+  border-radius: 0 4px 4px 0;
+  background: #e5a26e;
+}
+.day-date { flex: 0 0 38px; display: flex; flex-direction: column; align-items: center; line-height: 1.1; }
+.day-month { font-size: 8.5px; color: #a8bcb0; letter-spacing: 0.03em; }
+.day-day { margin-top: 2px; font-family: var(--font-num); font-size: 19px; font-weight: 600; color: #f8f2e6; font-variant-numeric: tabular-nums; }
+.day-item.kind-rest .day-day, .day-item.kind-exam .day-day { color: #e8d7bd; }
+.day-info { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 1px; }
+.day-weekday { font-size: 9.5px; color: #a8bcb0; letter-spacing: 0.05em; }
+.day-theme { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 11.5px; color: #e4e0d3; }
+.nav-status { flex: 0 0 auto; min-width: 36px; text-align: right; font-size: 9.5px; color: #b7c8be; font-variant-numeric: tabular-nums; }
+.day-item.is-selected .nav-status { color: #f1d3b7; }
+.day-item.is-complete .nav-status { color: #b9dec4; }
+.day-item.kind-rest .nav-status, .day-item.kind-exam .nav-status { color: #e5c99d; letter-spacing: 0.05em; }
+.sidebar-foot { flex: 0 0 auto; padding-top: 11px; border-top: 1px solid rgba(247, 241, 228, 0.12); color: #c3d0c7; font-size: 10.5px; line-height: 1.65; }
+.sidebar-foot p { margin: 0 0 5px; }
+.sidebar-foot strong { color: #f1dcb8; font-family: var(--font-num); font-size: 14px; }
+.sidebar-foot .tiny { margin-bottom: 0; font-size: 9.5px; color: #98afa2; }
+
+/* ── Main shell ────────────────────────────────────────── */
+.main { min-width: 0; padding: 0 42px 52px; }
+.main-inner { width: 100%; max-width: 980px; margin: 0 auto; }
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 16px 0 13px;
+  background: linear-gradient(to bottom, rgba(242, 237, 227, 0.97) 68%, rgba(242, 237, 227, 0));
+}
+.topbar-left { display: flex; flex-direction: column; gap: 1px; min-width: 0; }
+.topbar-kicker { font-size: 9px; letter-spacing: 0.16em; color: var(--accent-deep); font-weight: 700; }
+.topbar-current { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 12.5px; color: var(--ink-2); font-weight: 600; }
+.topbar-right { display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: 6px; }
+.save-state { display: inline-flex; align-items: center; gap: 5px; margin-right: 3px; font-size: 10px; color: var(--muted); white-space: nowrap; }
+.save-state i { display: inline-block; width: 6px; height: 6px; border-radius: 50%; background: #6b9b83; }
+.save-state.is-error { color: #a9452e; }
+.save-state.is-error i { background: #c26745; }
+.ghost-btn {
+  padding: 6px 11px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: rgba(255, 253, 248, 0.68);
+  color: var(--ink-2);
+  font-size: 11.5px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background 0.18s ease, border-color 0.18s ease, color 0.18s ease;
+}
+.ghost-btn:hover { border-color: rgba(31, 90, 74, 0.3); background: #fffdf8; color: var(--pine-deep); }
+.ghost-btn[hidden] { display: none; }
+.ghost-btn:focus-visible, .primary-btn:focus-visible, .next-go:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+.primary-btn {
+  padding: 7px 14px;
+  border: 1px solid var(--pine);
+  border-radius: 999px;
+  background: var(--pine);
+  color: #fff8ec;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.primary-btn:hover { background: var(--pine-deep); }
+.storage-warning {
+  margin-bottom: 13px;
+  padding: 10px 13px;
+  border: 1px solid rgba(192, 106, 69, 0.35);
+  border-radius: 12px;
+  background: #f8e9df;
+  color: #7e3e28;
+  font-size: 11.5px;
+  line-height: 1.7;
+}
+
+/* ── Hero ──────────────────────────────────────────────── */
+.hero { display: flex; align-items: flex-end; justify-content: space-between; gap: 24px; padding: 24px 2px 15px; }
+.hero-main { flex: 1; min-width: 0; }
+.hero-eyebrow { display: flex; flex-wrap: wrap; align-items: center; gap: 7px; margin-bottom: 8px; }
+.date-line { font-size: 11.5px; letter-spacing: 0.07em; color: var(--ink-2); font-weight: 600; }
+.phase-pill, .viewing-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 8px;
+  border: 1px solid rgba(31, 90, 74, 0.15);
+  border-radius: 999px;
+  background: rgba(31, 90, 74, 0.09);
+  color: var(--pine);
+  font-size: 10px;
+  letter-spacing: 0.03em;
+  line-height: 1.6;
+}
+.viewing-pill { border-color: rgba(192, 106, 69, 0.2); background: rgba(192, 106, 69, 0.1); color: var(--accent-deep); }
+.hero h1 {
+  margin: 0 0 11px;
+  font-family: var(--font-serif);
+  font-size: clamp(31px, 4.25vw, 44px);
+  line-height: 1.24;
+  letter-spacing: 0.01em;
+  font-weight: 700;
+  color: var(--ink);
+}
+.hero-sub { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: 0; font-size: 11.5px; color: var(--muted); }
+.hero-sub .dot { color: rgba(32, 49, 43, 0.28); }
+.hero-sub strong { color: var(--ink-2); font-weight: 600; }
+.hero-side { flex: 0 0 auto; display: flex; flex-direction: column; align-items: center; gap: 7px; padding-bottom: 2px; }
+.day-ring {
+  position: relative;
+  width: 110px;
+  height: 110px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: conic-gradient(var(--pine) calc(var(--ring-p, 0) * 1%), rgba(31, 90, 74, 0.12) 0);
+  box-shadow: inset 0 0 0 1px rgba(31, 90, 74, 0.05);
+}
+.day-ring.is-rest { background: conic-gradient(var(--gold) calc(var(--ring-p, 100) * 1%), rgba(164, 125, 55, 0.14) 0); }
+.day-ring.is-exam { background: conic-gradient(var(--accent) calc(var(--ring-p, 100) * 1%), rgba(192, 106, 69, 0.14) 0); }
+.day-ring::before {
+  content: "";
+  position: absolute;
+  inset: 8px;
+  border-radius: 50%;
+  background: var(--paper-2);
+  box-shadow: inset 0 0 0 1px rgba(31, 90, 74, 0.06);
+}
+.ring-inner { position: relative; z-index: 1; display: flex; flex-direction: column; align-items: center; line-height: 1.1; }
+.ring-inner strong { font-family: var(--font-num); font-size: 27px; font-weight: 600; color: var(--pine-deep); letter-spacing: -0.02em; font-variant-numeric: tabular-nums; }
+.ring-inner span { margin-top: 4px; font-size: 9.5px; color: var(--muted); letter-spacing: 0.06em; }
+.day-ring.is-rest .ring-inner strong, .day-ring.is-exam .ring-inner strong { font-family: var(--font-serif); font-size: 31px; }
+.ring-caption { font-size: 9.5px; color: var(--muted); white-space: nowrap; font-variant-numeric: tabular-nums; }
+.coach-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 11px;
+  margin: 0 0 16px;
+  padding: 11px 14px;
+  border-left: 2px solid var(--accent);
+  border-radius: 0 12px 12px 0;
+  background: rgba(255, 253, 248, 0.64);
+  color: var(--ink-2);
+  font-size: 11.5px;
+  line-height: 1.8;
+}
+.coach-note .note-label { flex: 0 0 auto; padding-top: 1px; font-size: 9.5px; font-weight: 700; letter-spacing: 0.07em; color: var(--accent-deep); }
+.coach-note p { margin: 0; }
+
+/* ── Progress ──────────────────────────────────────────── */
+.progress-board { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.9fr); gap: 11px; margin: 0 0 15px; }
+.progress-card { padding: 13px 15px; border: 1px solid var(--line); border-radius: 16px; background: rgba(255, 253, 248, 0.78); }
+.progress-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 9px; }
+.progress-title { display: flex; align-items: baseline; flex-wrap: wrap; gap: 7px; min-width: 0; }
+.progress-kicker { font-size: 9.5px; font-weight: 700; letter-spacing: 0.09em; color: var(--muted); }
+.week-name { font-size: 11.5px; font-weight: 600; color: var(--ink-2); white-space: nowrap; }
+.week-badge {
+  flex: 0 0 auto;
+  padding: 2px 8px;
+  border: 1px solid rgba(31, 90, 74, 0.14);
+  border-radius: 999px;
+  background: rgba(31, 90, 74, 0.08);
+  color: var(--pine);
+  font-size: 9.5px;
+  white-space: nowrap;
+  line-height: 1.65;
+}
+.week-badge.is-qualified { background: rgba(47, 109, 91, 0.13); color: #1f5a4a; }
+.week-badge.is-waiting { border-color: rgba(164, 125, 55, 0.18); background: rgba(164, 125, 55, 0.1); color: #87652a; }
+.week-badge.is-muted { border-color: var(--line); background: rgba(32, 49, 43, 0.05); color: var(--muted); }
+.bar-row { display: flex; align-items: center; gap: 10px; padding-top: 8px; }
+.bar { position: relative; flex: 1; height: 8px; border-radius: 999px; background: rgba(31, 90, 74, 0.1); }
+.bar-fill { display: block; width: var(--bar-w, 0%); height: 100%; border-radius: 999px; background: linear-gradient(90deg, #3d7d68, #1f5a4a); transition: width 0.35s ease; }
+.bar-marker { position: absolute; top: -3px; bottom: -3px; left: 70%; width: 1px; background: var(--accent); }
+.bar-marker::after {
+  content: "70%";
+  position: absolute;
+  top: -17px;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 0 2px;
+  background: #fbf8f1;
+  color: var(--accent-deep);
+  font-size: 8px;
+  line-height: 1.15;
+  white-space: nowrap;
+}
+.bar-value { min-width: 42px; text-align: right; font-family: var(--font-num); font-size: 15px; font-weight: 600; color: var(--pine-deep); font-variant-numeric: tabular-nums; }
+.progress-caption { margin: 7px 0 0; font-size: 10px; line-height: 1.55; color: var(--muted); font-variant-numeric: tabular-nums; }
+.overall-card { display: flex; flex-direction: column; justify-content: center; background: rgba(255, 253, 248, 0.52); }
+.overall-stats { display: flex; gap: 18px; margin-top: 1px; }
+.overall-stats div { display: flex; flex-direction: column; min-width: 0; }
+.overall-stats strong { font-family: var(--font-num); font-size: 17px; line-height: 1.3; font-weight: 600; color: var(--ink); font-variant-numeric: tabular-nums; }
+.overall-stats span { margin-top: 1px; font-size: 9.5px; color: var(--muted); }
+.overall-bar { margin-top: 8px; height: 4px; }
+.overall-bar .bar-fill { background: linear-gradient(90deg, #c88f65, #b46743); }
+
+/* ── Next action ───────────────────────────────────────── */
+.next-card {
+  position: relative;
+  overflow: hidden;
+  margin: 0 0 21px;
+  padding: 17px 19px;
+  border-radius: 20px;
+  color: #f9f3e6;
+  background:
+    radial-gradient(circle at 100% 0%, rgba(215, 162, 105, 0.22), transparent 36%),
+    linear-gradient(135deg, #1f4f42 0%, #183e34 58%, #13342c 100%);
+  box-shadow: 0 16px 36px rgba(22, 52, 44, 0.22);
+}
+.next-card::after {
+  content: "";
+  position: absolute;
+  right: -38px;
+  bottom: -61px;
+  width: 174px;
+  height: 174px;
+  border: 1px solid rgba(255, 247, 233, 0.12);
+  border-radius: 50%;
+  box-shadow: 0 0 0 24px rgba(255, 247, 233, 0.035);
+  pointer-events: none;
+}
+.next-label { margin-bottom: 9px; font-size: 9.5px; font-weight: 700; letter-spacing: 0.13em; color: #d5b992; }
+.next-main, .next-done { position: relative; z-index: 1; display: flex; align-items: center; gap: 13px; }
+.next-num {
+  flex: 0 0 38px;
+  width: 38px;
+  height: 38px;
+  display: grid;
+  place-items: center;
+  border: 1px solid rgba(255, 247, 233, 0.22);
+  border-radius: 50%;
+  background: rgba(255, 247, 233, 0.12);
+  color: #f5d7b1;
+  font-family: var(--font-serif);
+  font-size: 23px;
+}
+.next-info { flex: 1; min-width: 0; }
+.next-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-bottom: 2px; font-size: 10.5px; color: #c6d4c9; }
+.next-meta .subject-chip { border-color: rgba(255, 247, 233, 0.16); background: rgba(255, 247, 233, 0.12); color: #f4e9d8; }
+.next-info h2 { margin: 0; font-family: var(--font-serif); font-size: clamp(17px, 2.1vw, 21px); line-height: 1.45; font-weight: 600; color: #fff8eb; }
+.next-go {
+  flex: 0 0 auto;
+  padding: 9px 14px;
+  border: none;
+  border-radius: 999px;
+  background: #f5e9d6;
+  color: #1c4438;
+  font-size: 11.5px;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: transform 0.18s ease, background 0.18s ease;
+}
+.next-go:hover { transform: translateY(-1px); background: #fff5e6; }
+.next-go-light { border: 1px solid rgba(255, 247, 233, 0.28); background: transparent; color: #f3e8d6; }
+.next-go-light:hover { background: rgba(255, 247, 233, 0.1); }
+.next-done .done-mark {
+  flex: 0 0 38px;
+  width: 38px;
+  height: 38px;
+  display: grid;
+  place-items: center;
+  border: 1px solid rgba(181, 220, 193, 0.28);
+  border-radius: 50%;
+  background: rgba(181, 220, 193, 0.16);
+  color: #cfe7d6;
+  font-size: 18px;
+}
+.next-done h2 { margin: 0 0 2px; font-family: var(--font-serif); font-size: 21px; color: #fff8eb; }
+.next-done p { margin: 0; font-size: 10.5px; color: #c6d4c9; }
+
+/* ── Subject chips ─────────────────────────────────────── */
+.subject-chip {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 8px;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  font-size: 9.5px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  line-height: 1.55;
+  white-space: nowrap;
+}
+.s-math { border-color: #cee2d8; background: #e6f0eb; color: #255d4d; }
+.s-physics { border-color: #d3ddee; background: #e8edf6; color: #375682; }
+.s-chemistry { border-color: #ecd1c3; background: #f7e8e0; color: #8d422a; }
+.s-geography { border-color: #e5d9ba; background: #f2ecd9; color: #76602b; }
+.s-language { border-color: #e2d4e8; background: #f0e9f3; color: #684a70; }
+.s-review { border-color: #e8dcc0; background: #f4eedf; color: #896629; }
+.s-minor { border-color: #d8e0db; background: #e9eeeb; color: #4e6057; }
+.s-orient, .s-close { border-color: rgba(32, 49, 43, 0.08); background: rgba(32, 49, 43, 0.05); color: #5c6962; }
+
+/* ── Task list ─────────────────────────────────────────── */
+.section-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 12px; margin: 0 2px 10px; }
+.section-kicker { margin: 0 0 1px; font-size: 9.5px; font-weight: 700; letter-spacing: 0.12em; color: var(--accent-deep); }
+.section-head h2 { margin: 0; font-family: var(--font-serif); font-size: 21px; font-weight: 600; letter-spacing: 0.01em; }
+.task-summary { padding-bottom: 3px; text-align: right; font-size: 10.5px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.timeline { display: flex; flex-direction: column; gap: 9px; }
+.period-head { display: flex; align-items: center; gap: 9px; margin: 8px 2px 0; font-size: 9.5px; font-weight: 600; letter-spacing: 0.11em; color: var(--muted); }
+.period-head:first-child { margin-top: 0; }
+.period-head::after { content: ""; flex: 1; height: 1px; background: var(--line); }
+.task {
+  --subject-color: var(--pine);
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  gap: 11px;
+  padding: 13px 14px 13px 16px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: rgba(255, 253, 248, 0.88);
+  box-shadow: 0 2px 8px rgba(31, 53, 45, 0.025);
+  transition: background 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+.task::before { content: ""; position: absolute; left: 0; top: 14px; bottom: 14px; width: 3px; border-radius: 0 3px 3px 0; background: var(--subject-color); opacity: 0.82; }
+.task[data-subject="math"] { --subject-color: #2f6d5b; }
+.task[data-subject="physics"] { --subject-color: #46649a; }
+.task[data-subject="chemistry"] { --subject-color: #a45138; }
+.task[data-subject="geography"] { --subject-color: #927837; }
+.task[data-subject="language"] { --subject-color: #77577f; }
+.task[data-subject="review"] { --subject-color: #a07a36; }
+.task[data-subject="minor"] { --subject-color: #657268; }
+.task[data-subject="orient"], .task[data-subject="close"] { --subject-color: #8e978f; }
+.task:hover { border-color: rgba(31, 90, 74, 0.2); }
+.task.is-target { border-color: var(--accent); box-shadow: 0 0 0 3px rgba(192, 106, 69, 0.12); }
+.task.is-done { border-color: rgba(32, 49, 43, 0.08); background: rgba(245, 244, 236, 0.66); }
+.task.is-done .task-body { opacity: 0.7; }
+.task.is-done::before { opacity: 0.35; }
+.task-check-wrap { flex: 0 0 22px; padding-top: 3px; }
+.task-check {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 22px;
+  height: 22px;
+  margin: 0;
+  border: 1.5px solid rgba(32, 49, 43, 0.28);
+  border-radius: 50%;
+  background: var(--card);
+  cursor: pointer;
+  appearance: none;
+  -webkit-appearance: none;
+  transition: background 0.18s ease, border-color 0.18s ease;
+}
+.task-check:hover { border-color: var(--pine); }
+.task-check:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+.task-check::after {
+  content: "";
+  width: 9px;
+  height: 5px;
+  border-left: 2px solid #fffaf0;
+  border-bottom: 2px solid #fffaf0;
+  transform: rotate(-45deg) translate(1px, -2px);
+  opacity: 0;
+  transition: opacity 0.15s ease;
+}
+.task-check:checked { border-color: var(--pine); background: var(--pine); }
+.task-check:checked::after { opacity: 1; }
+.task-body { flex: 1; min-width: 0; }
+.task-top { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 6px 7px; margin-bottom: 5px; }
+.task-num { flex: 0 0 auto; font-family: var(--font-serif); font-size: 18px; line-height: 1.35; color: var(--accent-deep); }
+.task-time {
+  order: -2;
+  display: inline-flex;
+  align-items: baseline;
+  gap: 4px;
+  padding: 2px 7px;
+  border: 1px solid rgba(32, 49, 43, 0.06);
+  border-radius: 8px;
+  background: rgba(32, 49, 43, 0.045);
+  color: var(--ink-2);
+  font-family: var(--font-mono);
+  font-size: 10px;
+  white-space: nowrap;
+}
+.task-time .arrow { color: var(--muted); font-family: var(--font-body); }
+.task-title { flex: 1 1 260px; margin: 0; font-size: 14.5px; font-weight: 700; line-height: 1.55; color: var(--ink); }
+.task-detail { margin: 0 0 6px; font-size: 12.5px; line-height: 1.82; color: var(--ink-2); }
+.task-checkline { display: flex; align-items: flex-start; gap: 6px; margin: 0; font-size: 11.5px; line-height: 1.7; color: var(--muted); }
+.task-checkline .check-label { flex: 0 0 auto; margin-top: 2px; padding: 1px 5px; border: 1px solid rgba(31, 90, 74, 0.1); border-radius: 5px; background: rgba(31, 90, 74, 0.07); color: var(--pine); font-size: 9px; font-weight: 700; letter-spacing: 0.06em; }
+.task-side { flex: 0 0 auto; display: flex; flex-direction: column; align-items: flex-end; gap: 6px; padding-top: 2px; }
+.planned { font-family: var(--font-num); font-size: 16px; font-weight: 600; color: var(--ink-2); white-space: nowrap; font-variant-numeric: tabular-nums; }
+.actual-wrap { display: flex; align-items: center; gap: 3px; font-size: 9.5px; color: var(--muted); white-space: nowrap; }
+.actual-input {
+  width: 36px;
+  padding: 2px 1px;
+  border: 0;
+  border-bottom: 1px dashed rgba(32, 49, 43, 0.3);
+  border-radius: 0;
+  background: transparent;
+  color: var(--ink-2);
+  font-family: var(--font-num);
+  font-size: 12px;
+  text-align: right;
+  outline: none;
+  appearance: textfield;
+  -moz-appearance: textfield;
+}
+.actual-input::-webkit-inner-spin-button, .actual-input::-webkit-outer-spin-button { margin: 0; -webkit-appearance: none; }
+.actual-input:focus { border-bottom-color: var(--accent); background: rgba(255, 255, 255, 0.55); }
+.exercise-row {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin: 1px 0;
+  padding: 9px 13px;
+  border: 1px dashed rgba(31, 90, 74, 0.24);
+  border-radius: 14px;
+  background: rgba(31, 90, 74, 0.04);
+  color: var(--ink-2);
+  font-size: 11px;
+  line-height: 1.6;
+}
+.exercise-mark { flex: 0 0 24px; width: 24px; height: 24px; display: grid; place-items: center; border-radius: 50%; background: rgba(31, 90, 74, 0.1); color: var(--pine); font-family: var(--font-serif); font-size: 13px; }
+.exercise-row strong { color: var(--ink); font-weight: 700; }
+.exercise-row .ex-time { margin-left: auto; color: var(--muted); font-family: var(--font-mono); font-size: 10px; white-space: nowrap; }
+
+/* ── Review + health ──────────────────────────────────── */
+.day-footer { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.82fr); gap: 11px; margin: 20px 0 14px; }
+.panel { padding: 15px 16px; border: 1px solid var(--line); border-radius: 18px; background: rgba(255, 253, 248, 0.72); }
+.panel-head { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; margin-bottom: 9px; }
+.panel h2 { margin: 0; font-family: var(--font-serif); font-size: 18px; font-weight: 600; }
+.panel-kicker { font-size: 9px; font-weight: 700; letter-spacing: 0.09em; color: var(--muted); }
+.panel-sub { margin: 2px 0 9px; font-size: 10.5px; color: var(--muted); }
+.field { display: flex; flex-direction: column; gap: 3px; margin-bottom: 8px; }
+.field:last-child { margin-bottom: 0; }
+.field label { font-size: 10.5px; font-weight: 600; color: var(--ink-2); }
+.field input, .field textarea {
+  width: 100%;
+  padding: 7px 9px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.55);
+  color: var(--ink);
+  font-size: 12px;
+  line-height: 1.65;
+  outline: none;
+  transition: border-color 0.18s ease, box-shadow 0.18s ease, background 0.18s ease;
+}
+.field textarea { min-height: 74px; resize: vertical; }
+.field input:focus, .field textarea:focus { border-color: rgba(31, 90, 74, 0.45); background: #fffdf8; box-shadow: 0 0 0 3px rgba(31, 90, 74, 0.08); }
+.field input::placeholder, .field textarea::placeholder { color: #a6aaa2; }
+.health-panel { display: flex; flex-direction: column; }
+.health-checks { display: flex; flex-direction: column; gap: 7px; margin: 0 0 12px; }
+.check-row { display: flex; align-items: flex-start; gap: 8px; font-size: 11.5px; line-height: 1.55; color: var(--ink-2); cursor: pointer; }
+.check-row input[type="checkbox"] { flex: 0 0 auto; width: 15px; height: 15px; margin: 2px 0 0; accent-color: var(--pine); cursor: pointer; }
+.check-row .hint { display: block; margin-top: 1px; font-size: 9.5px; color: var(--muted); }
+.mood { margin-top: auto; padding-top: 10px; border-top: 1px solid var(--line); }
+.mood-label { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 6px; font-size: 10.5px; color: var(--ink-2); }
+.mood-label span { font-size: 9px; color: var(--muted); }
+.mood-btns { display: flex; gap: 6px; }
+.mood-btn {
+  width: 28px;
+  height: 28px;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.5);
+  color: var(--ink-2);
+  font-family: var(--font-num);
+  font-size: 12px;
+  cursor: pointer;
+  transition: background 0.16s ease, color 0.16s ease, border-color 0.16s ease;
+}
+.mood-btn:hover { border-color: rgba(31, 90, 74, 0.35); }
+.mood-btn.is-active { border-color: var(--pine); background: var(--pine); color: #fff7e9; }
+.mood-btn:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+.panel-foot { margin-top: 9px; font-size: 9.5px; line-height: 1.65; color: var(--muted); }
+
+/* ── Rest + exam ──────────────────────────────────────── */
+.rest-card, .exam-card {
+  position: relative;
+  overflow: hidden;
+  margin: 8px 0 18px;
+  padding: 25px 27px 23px;
+  border: 1px solid var(--line);
+  border-radius: 22px;
+}
+.rest-card { background: radial-gradient(circle at 95% 10%, rgba(181, 145, 75, 0.16), transparent 32%), linear-gradient(145deg, #fffaf0, #f7f1e3); }
+.rest-card::after {
+  content: "休";
+  position: absolute;
+  right: 22px;
+  bottom: -29px;
+  color: rgba(164, 125, 55, 0.085);
+  font-family: var(--font-serif);
+  font-size: 154px;
+  line-height: 1;
+  pointer-events: none;
+}
+.rest-kicker, .exam-kicker { margin: 0 0 5px; font-size: 9.5px; font-weight: 700; letter-spacing: 0.13em; color: var(--accent-deep); }
+.rest-card h2, .exam-card h2 { margin: 0 0 9px; font-family: var(--font-serif); font-size: 28px; line-height: 1.35; }
+.rest-card p { position: relative; z-index: 1; max-width: 690px; margin: 0 0 15px; color: var(--ink-2); font-size: 13px; line-height: 1.95; }
+.rest-rules { position: relative; z-index: 1; display: flex; flex-wrap: wrap; gap: 7px; }
+.rest-rule { padding: 4px 10px; border: 1px solid rgba(164, 125, 55, 0.18); border-radius: 999px; background: rgba(255, 255, 255, 0.55); color: var(--ink-2); font-size: 10.5px; }
+.exam-card { background: radial-gradient(circle at 94% 8%, rgba(192, 106, 69, 0.12), transparent 34%), linear-gradient(145deg, #fffaf4, #f8efe4); }
+.exam-list { position: relative; z-index: 1; display: flex; flex-direction: column; gap: 9px; margin: 12px 0 14px; padding: 0; list-style: none; counter-reset: exam; }
+.exam-list li { display: flex; gap: 9px; color: var(--ink-2); font-size: 12.5px; line-height: 1.85; }
+.exam-list li::before {
+  counter-increment: exam;
+  content: counter(exam, decimal-leading-zero);
+  flex: 0 0 27px;
+  width: 27px;
+  height: 23px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 2px;
+  border: 1px solid rgba(192, 106, 69, 0.28);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.45);
+  color: var(--accent-deep);
+  font-family: var(--font-num);
+  font-size: 10px;
+}
+.exam-foot { position: relative; z-index: 1; margin: 0; color: var(--muted); font-size: 10.5px; }
+
+/* ── How-to + footer ──────────────────────────────────── */
+.howto { margin-top: 14px; padding-top: 11px; border-top: 1px solid var(--line); color: var(--muted); font-size: 10.5px; }
+.howto summary { display: flex; align-items: center; gap: 5px; color: var(--ink-2); font-weight: 600; font-size: 11px; cursor: pointer; list-style: none; user-select: none; }
+.howto summary::-webkit-details-marker { display: none; }
+.howto summary::before { content: "＋"; color: var(--accent-deep); font-size: 12px; }
+.howto[open] summary::before { content: "－"; }
+.howto-body { display: grid; grid-template-columns: 1fr 1fr; gap: 5px 22px; margin-top: 7px; line-height: 1.8; }
+.howto-body p { margin: 0; }
+.howto-body strong { color: var(--ink-2); }
+.page-footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; margin-top: 14px; padding-top: 11px; border-top: 1px solid var(--line); color: var(--muted); font-size: 9.5px; }
+.page-footer a { color: var(--ink-2); text-decoration: none; border-bottom: 1px solid rgba(32, 49, 43, 0.2); }
+.page-footer a:hover { color: var(--pine); }
+
+/* ── Dialogs, toast, noscript ─────────────────────────── */
+.dialog { width: calc(100% - 32px); max-width: 460px; padding: 0; border: 1px solid rgba(32, 49, 43, 0.12); border-radius: 18px; background: var(--paper-2); color: var(--ink); box-shadow: 0 24px 70px rgba(15, 37, 31, 0.25); }
+.dialog::backdrop { background: rgba(12, 29, 24, 0.48); backdrop-filter: blur(3px); }
+.dialog form { padding: 21px 21px 17px; }
+.dialog-kicker { margin: 0 0 4px; color: var(--accent-deep); font-size: 9.5px; font-weight: 700; letter-spacing: 0.12em; }
+.dialog h2 { margin: 0 0 7px; font-family: var(--font-serif); font-size: 22px; line-height: 1.4; }
+.dialog p { margin: 0 0 15px; color: var(--ink-2); font-size: 12px; line-height: 1.75; }
+.dialog-actions { display: flex; justify-content: flex-end; gap: 8px; }
+.toast {
+  position: fixed;
+  left: 50%;
+  bottom: 22px;
+  z-index: 80;
+  max-width: calc(100% - 32px);
+  padding: 9px 16px;
+  border: 1px solid rgba(255, 247, 233, 0.15);
+  border-radius: 999px;
+  background: #153e34;
+  color: #fff6e6;
+  box-shadow: 0 12px 30px rgba(15, 37, 31, 0.3);
+  font-size: 11.5px;
+  text-align: center;
+  opacity: 0;
+  pointer-events: none;
+  transform: translate(-50%, 14px);
+  transition: opacity 0.22s ease, transform 0.22s ease;
+}
+.toast.is-show { opacity: 1; transform: translate(-50%, 0); }
+.noscript { position: fixed; inset: 0; z-index: 100; display: grid; place-content: center; padding: 30px; background: var(--paper); color: var(--ink); text-align: center; }
+.noscript h2 { font-family: var(--font-serif); }
+.noscript a { color: var(--pine); }
+
+/* ── Responsive ───────────────────────────────────────── */
+@media (max-width: 1180px) {
+  .app { grid-template-columns: 286px minmax(0, 1fr); }
+  .main { padding: 0 28px 48px; }
+  .brand h1 { font-size: 21px; }
+  .sidebar { padding-left: 16px; padding-right: 16px; }
+  .hero h1 { font-size: 38px; }
+}
+
+@media (max-width: 980px) {
+  .app { display: block; }
+  .sidebar {
+    position: relative;
+    top: auto;
+    height: auto;
+    overflow: visible;
+    padding: 16px 18px 11px;
+    border-radius: 0 0 24px 24px;
+  }
+  .brand { margin-bottom: 11px; }
+  .brand-seal { width: 44px; height: 50px; }
+  .brand-seal strong { font-size: 17px; }
+  .brand h1 { font-size: 22px; }
+  .brand-sub { margin-top: 3px; }
+  .countdown-card { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 14px; margin-bottom: 9px; padding: 9px 13px; border-radius: 14px; }
+  .countdown-card::after { display: none; }
+  .countdown-top { flex: 0 0 auto; gap: 8px; }
+  .countdown-exam { display: none; }
+  .countdown-main { gap: 4px; margin: 0; }
+  .countdown-main strong { font-size: 35px; }
+  .countdown-main span { font-size: 14px; }
+  .countdown-note { display: none; }
+  .day-nav { display: flex; flex-direction: row; gap: 5px; min-height: 0; margin: 0 -2px; padding: 2px 2px 5px; overflow-x: auto; overflow-y: hidden; flex: none; }
+  .nav-group { flex: 0 0 auto; display: flex; flex-direction: row; gap: 5px; }
+  .nav-group-label { display: none; }
+  .day-item { flex: 0 0 auto; width: auto; min-width: 55px; flex-direction: column; gap: 2px; margin: 0; padding: 6px 7px 5px; border-radius: 10px; text-align: center; }
+  .day-item.is-selected::before { display: none; }
+  .day-date { flex: none; flex-direction: column; }
+  .day-month { font-size: 8px; }
+  .day-day { font-size: 17px; }
+  .day-info { display: none; }
+  .nav-status { display: block; min-width: 0; font-size: 8.5px; text-align: center; }
+  .sidebar-foot { display: none; }
+  .main { padding: 0 20px 42px; }
+  .topbar { padding: 12px 0 10px; }
+  .progress-board { grid-template-columns: 1fr; }
+  .day-footer { grid-template-columns: 1fr; }
+  .howto-body { grid-template-columns: 1fr; }
+  .hero { padding-top: 19px; }
+}
+
+@media (max-width: 640px) {
+  .main { padding: 0 14px 34px; }
+  .topbar { flex-wrap: wrap; align-items: flex-start; gap: 7px; }
+  .topbar-left { flex: 1 1 auto; padding-top: 2px; }
+  .topbar-right { flex: 1 1 100%; justify-content: flex-start; flex-wrap: nowrap; overflow-x: auto; padding-bottom: 2px; scrollbar-width: none; }
+  .topbar-right::-webkit-scrollbar { display: none; }
+  .save-state { flex: 0 0 auto; }
+  .ghost-btn { flex: 0 0 auto; }
+  .hero { flex-direction: column-reverse; align-items: flex-start; gap: 12px; padding: 15px 0 12px; }
+  .hero-side { flex-direction: row; align-items: center; gap: 11px; }
+  .day-ring { width: 86px; height: 86px; }
+  .day-ring::before { inset: 6px; }
+  .ring-inner strong { font-size: 22px; }
+  .ring-inner span { font-size: 8.5px; margin-top: 2px; }
+  .day-ring.is-rest .ring-inner strong, .day-ring.is-exam .ring-inner strong { font-size: 25px; }
+  .ring-caption { white-space: normal; font-size: 10px; line-height: 1.6; max-width: 150px; }
+  .hero h1 { font-size: 33px; margin-bottom: 8px; }
+  .hero-sub { font-size: 10.5px; gap: 4px; }
+  .coach-note { font-size: 11px; line-height: 1.8; padding: 10px 11px; gap: 8px; }
+  .progress-card { padding: 12px 13px; }
+  .progress-head { align-items: flex-start; gap: 6px; }
+  .week-badge { font-size: 9px; }
+  .bar-row { gap: 8px; }
+  .next-card { padding: 15px 14px; border-radius: 18px; }
+  .next-main, .next-done { flex-wrap: wrap; align-items: flex-start; gap: 9px 10px; }
+  .next-num, .next-done .done-mark { flex: 0 0 34px; width: 34px; height: 34px; font-size: 20px; }
+  .next-info { flex: 1 1 calc(100% - 46px); }
+  .next-go { margin-left: 44px; padding: 7px 12px; }
+  .next-done .next-go { margin-left: 0; }
+  .section-head { align-items: flex-start; gap: 8px; }
+  .section-head h2 { font-size: 19px; }
+  .task-summary { padding-top: 2px; font-size: 9.5px; white-space: nowrap; }
+  .task { flex-wrap: wrap; gap: 8px 9px; padding: 12px 11px 11px 14px; }
+  .task-check-wrap { flex: 0 0 22px; }
+  .task-body { flex: 1 1 calc(100% - 38px); }
+  .task-time { font-size: 9.5px; }
+  .task-title { flex: 1 1 100%; font-size: 14px; }
+  .task-detail { font-size: 12px; line-height: 1.82; }
+  .task-checkline { font-size: 11px; }
+  .task-side { flex: 1 1 100%; flex-direction: row; align-items: center; justify-content: flex-end; gap: 12px; margin-top: 1px; padding-top: 7px; border-top: 1px dashed var(--line); }
+  .exercise-row { flex-wrap: wrap; gap: 6px 8px; padding: 9px 10px; }
+  .exercise-row .ex-time { margin-left: 0; flex-basis: 100%; padding-left: 33px; }
+  .panel { padding: 14px 13px; }
+  .rest-card, .exam-card { padding: 20px 17px 18px; border-radius: 19px; }
+  .rest-card h2, .exam-card h2 { font-size: 24px; }
+  .rest-card::after { font-size: 110px; right: -2px; bottom: -18px; }
+  .rest-card p { font-size: 12.5px; }
+  .exam-list li { font-size: 12px; }
+  .howto { margin-top: 12px; }
+  .page-footer { font-size: 9px; }
+  .toast { border-radius: 14px; bottom: 14px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}
+
+@media print {
+  @page { margin: 14mm 13mm; }
+  body { background: #fff !important; color: #000; font-size: 10.5pt; }
+  .app { display: block; }
+  .sidebar, .topbar, .storage-warning, .howto, .toast, .dialog, .next-card, .progress-board, .page-footer .no-print { display: none !important; }
+  .main { padding: 0; }
+  .main-inner { max-width: none; }
+  .hero { padding: 0 0 9px; }
+  .hero h1 { font-size: 24pt; }
+  .hero-sub, .date-line, .coach-note, .task-detail, .task-checkline { color: #222; }
+  .phase-pill, .viewing-pill, .subject-chip { border-color: #bbb; background: #fff; color: #000; }
+  .day-ring { box-shadow: none; print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+  .coach-note, .task, .panel, .rest-card, .exam-card { background: #fff !important; box-shadow: none !important; break-inside: avoid; }
+  .task-check { background: #fff; }
+  .task-check:checked { background: #333; border-color: #333; }
+  .task.is-done .task-body { opacity: 1; }
+  .task-side { display: none; }
+  .day-footer { grid-template-columns: 1fr 1fr; }
+  .field input, .field textarea { background: #fff !important; border-color: #aaa !important; min-height: 0; }
+  .field textarea { min-height: 60px; }
+  a { color: #000; text-decoration: none; }
+}
+
+  </style>
+<style>.page-footer{display:none!important;} .topbar{top:0}</style>
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar" aria-label="冲刺日期导航">
+      <header class="brand">
+        <div class="brand-seal" aria-hidden="true"><span>高一上</span><strong>冲刺</strong></div>
+        <div class="brand-text">
+          <p class="brand-kicker">2026级 · 选考科目</p>
+          <h1>期末冲刺执行板</h1>
+          <p class="brand-sub">2026.12.30 — 2027.01.20</p>
+        </div>
+      </header>
+
+      <section class="countdown-card" aria-label="考试倒计时">
+        <div class="countdown-top">
+          <span id="countdownLabel">距 1 月 18 日开考</span>
+          <span class="countdown-exam">1/18</span>
+        </div>
+        <div class="countdown-main">
+          <strong id="countdownNum">19</strong>
+          <span id="countdownUnit">天</span>
+        </div>
+        <p class="countdown-note" id="countdownNote">先保基础分，再谈速度。<br>每周完成 70% 即合格。</p>
+      </section>
+
+      <nav class="day-nav" id="dayNav" aria-label="冲刺日期"></nav>
+
+      <footer class="sidebar-foot">
+        <p><strong>70%</strong> 即合格；睡眠优先于时长。</p>
+        <p class="tiny">记录仅保存在本机浏览器。清理浏览器或换设备前，请用“导出记录”备份。</p>
+      </footer>
+    </aside>
+
+    <main class="main">
+      <div class="main-inner">
+        <header class="topbar">
+          <div class="topbar-left">
+            <span class="topbar-kicker">每日行动</span>
+            <span class="topbar-current" id="topbarCurrent">今天 · 12月30日</span>
+          </div>
+          <div class="topbar-right">
+            <span class="save-state" id="saveState"><i aria-hidden="true"></i><span>本地保存已开启</span></span>
+            <button class="ghost-btn" id="todayBtn" type="button" hidden>回到今天</button>
+            <button class="ghost-btn" id="exportBtn" type="button">导出记录</button>
+            <button class="ghost-btn" id="importBtn" type="button">导入记录</button>
+            <button class="ghost-btn" id="printBtn" type="button">打印今日</button>
+            <input type="file" id="importFile" accept=".json,application/json" hidden>
+          </div>
+        </header>
+
+        <div class="storage-warning" id="storageWarning" hidden role="alert">
+          当前浏览器没有允许本机保存。你可以继续使用，但关闭页面后记录会丢失；请尽快用“导出记录”备份，或换用 Edge/Chrome 打开本文件。
+        </div>
+
+        <div id="dayView"></div>
+      </div>
+    </main>
+  </div>
+
+  <dialog id="confirmDialog" class="dialog" aria-labelledby="dialogTitle">
+    <form method="dialog">
+      <p class="dialog-kicker">导入备份</p>
+      <h2 id="dialogTitle">用备份覆盖同日期记录？</h2>
+      <p id="dialogMessage"></p>
+      <div class="dialog-actions">
+        <button type="submit" value="cancel" class="ghost-btn">取消</button>
+        <button type="submit" value="confirm" class="primary-btn">覆盖并导入</button>
+      </div>
+    </form>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <noscript>
+    <div class="noscript">
+      <h2>需要启用 JavaScript</h2>
+      <p>这个执行板用脚本渲染每日任务并保存勾选记录。请启用 JavaScript，或打开静态备份：<a href="./学习总管/03_逐日执行表.md">逐日执行表（Markdown）</a>。</p>
+    </div>
+  </noscript>
+
+  <script>
+window.__PLAN__ = {"meta":{"planVersion":"sprint-2027-01-v1","title":"期末冲刺执行板","subtitle":"全国通用模板 · 2026级 高一上 · 选考科目","period":"2026.12.30 — 2027.01.20","generatedAt":"2026-12-30","examStart":"2027-01-18","examEnd":"2027-01-20","examDates":["2027-01-18","2027-01-19","2027-01-20"],"focusNote":"数学 · 物理 · 化学 · 地理为主；语文英语保温；生物政治历史轻量应考。"},"weeks":[{"id":"w0","name":"启动日","short":"启动","start":"2026-12-30","end":"2026-12-30"},{"id":"w1","name":"第一周","short":"第一周","start":"2027-01-03","end":"2027-01-09"},{"id":"w2","name":"第二周","short":"第二周","start":"2027-01-10","end":"2027-01-16"},{"id":"w3","name":"考前减量","short":"考前","start":"2027-01-17","end":"2027-01-17"}],"days":[{"date":"2026-12-30","dateLabel":"12月30日","shortDate":"12/30","weekday":"周三","kind":"study","phase":"启动日","group":"启动日","groupRange":"12/30","weekId":"w0","theme":"先收尾，再启动","note":"今天从下午启动，不追补上午。先做你手头已有的 5.4 六题；找不到才用备用卷。数学四项完成后，再做物理诊断、化学起步和地理定位。若某个时段超时，按①→②顺序保留，不熬夜补课。","exercise":"17:45–18:25","tasks":[{"id":"2026-12-30-01","index":1,"start":"14:00","end":"14:10","minutes":10,"subject":"orient","subjectName":"定向","subjectShort":"定向","title":"下午启动：只做眼前这一件","detail":"清空桌面，只留下数学六题（或《数学_第五章冲刺包》）、5.1–5.3 短测、活页本和三色笔；手机静音放远。写下今天要收口的四件事：六题、订正、短测、初批。","check":"桌面只剩今天要用的材料；知道第①件事是 5.4 六题，不是先看视频。"},{"id":"2026-12-30-02","index":2,"start":"14:10","end":"14:45","minutes":35,"subject":"math","subjectName":"数学","subjectShort":"数学","title":"数学①｜5.4 六题独练","detail":"优先做你原有的一数 5.4 六题（找不到再用《数学_第五章冲刺包》备用六题）。限时 30–35 分钟，闭卷，不翻笔记、不看答案；先做会的，卡住超过 3 分钟就做标记并跳过。","check":"六题都有独立作答痕迹；卡住的题号已标出，不是空白跳过。"},{"id":"2026-12-30-03","index":3,"start":"14:55","end":"15:25","minutes":30,"subject":"math","subjectName":"数学","subjectShort":"数学","title":"数学②｜6 题订正与归因","detail":"对照答案订正。每道错题只写三行：①我错在哪一步；②正确触发点（如五点法、周期公式、单调区间）；③换一个数还能不能做。错 3 题及以上，只回看一数 5.4 对应片段，不重刷整节课。","check":"错题已从空白处重做；能说出一条“下次看到什么信号就用什么方法”。"},{"id":"2026-12-30-04","index":4,"start":"15:35","end":"16:10","minutes":35,"subject":"math","subjectName":"数学","subjectShort":"数学","title":"数学③｜5.1–5.3 独立短测（限时 30′）","detail":"打开《数学_第五章冲刺包》的 5.1–5.3 短测（满分 50，限时 30 分钟，闭卷，不翻公式、不用计算器）。最后 5 分钟只检查符号、区间端点和 k∈Z；超时先停笔。","check":"限时完成；选择题/填空题答案写在答题纸上；没有边做边看解析。"},{"id":"2026-12-30-05","index":5,"start":"16:20","end":"16:50","minutes":30,"subject":"math","subjectName":"数学","subjectShort":"数学","title":"数学④｜短测初批与错因标记","detail":"对答案、算分，按 A 概念/定义、B 公式/条件、C 计算、D 审题/表达标错因。这里只做初批和归类，不整题抄解析；低于 30 分或基础题错多，1/3 按短测低分预案先补漏。","check":"已完成批改，写下总分 ______ / 50 和最主要的 1 类错因；知道 1/3 先补哪里。"},{"id":"2026-12-30-06","index":6,"start":"17:00","end":"17:45","minutes":45,"subject":"physics","subjectName":"物理","subjectShort":"物理","title":"物理｜前三章诊断，不学新课","detail":"不判分。① 5 分钟闭卷写匀变速三式（v=v₀+at、x=v₀t+½at²、v²−v₀²=2ax）；② 画 4 幅受力图：水平面滑行木块、粗糙斜面静止物块、细绳悬挂小球、水平力压墙静止木块；③ 从《教材划重点》第二章基础例题做 3 道（匀变速、自由落体、图像各 1 道）。只标卡点。","check":"每个受力图不超过 4 个力，没有“下滑力/惯性力”；3 道题都写出第一步；记下最卡的 2 个点。"},{"id":"2026-12-30-07","index":7,"start":"19:20","end":"20:15","minutes":55,"subject":"chemistry","subjectName":"化学","subjectShort":"化学","title":"化学起步｜物质的量：N ↔ n","detail":"打开人教必修一第二章第三节和《化学_零基础冲刺手册》12/30 起步卡。看一化儿“物质的量”基础课约 25–30 分钟，最多看到“摩尔质量”标题之前；遇到例题先暂停自己算。关书做 4 题：1.204×10²⁴ 个 H₂O 的 n；0.5 mol CO₂ 的分子数；3.01×10²³ 个 Na⁺ 的 n；1 mol H₂O 中 H、O、总原子的 n。","check":"4 题至少对 3 题；能解释 1 mol、N_A≈6.02×10²³ mol⁻¹ 和 n=N/N_A；不把物质的量当质量。"},{"id":"2026-12-30-08","index":8,"start":"20:25","end":"20:55","minutes":30,"subject":"geography","subjectName":"地理","subjectShort":"地理","title":"地理启动｜翻目录、认地貌（不看视频）","detail":"打开人教地理必修一、地图册和填充图册：写出前三章标题和第四章标题；圈出 4.1 的喀斯特、河流、风沙、海岸四类地貌；读 4.1 前两页，在活页本画“类型—形态—成因”三栏表头，每类先填 1 个关键词；找 1 幅地貌图，按“图名—图例—形态”说 3 句话。","check":"能说出四类地貌名称；在目录和地图册中找到对应位置；写下明天看视频时要弄懂的 2 个问题。"},{"id":"2026-12-30-09","index":9,"start":"20:55","end":"21:00","minutes":5,"subject":"language","subjectName":"语文英语","subjectShort":"语英","title":"语文｜练字 5 分钟","detail":"打开《古诗文72篇》或教材，用正楷抄写《劝学》中的 2 句（如“故不积跬步，无以至千里；不积小流，无以成江海”）。只求工整、放松手腕，不追求页数；写完就停，不额外加练。","check":"写完 2 句即可；这是 5 分钟的静心收尾，不是额外学习任务。"},{"id":"2026-12-30-10","index":10,"start":"21:05","end":"21:20","minutes":15,"subject":"close","subjectName":"收尾","subjectShort":"收尾","title":"收尾：只记事实，不评价自己","detail":"勾选今天完成的项，填写实际用时；写下短测分数、物理诊断卡点和明天第①件事（1/3 数学短测订正）。整理桌面；默念：没做完的进入 1/3，不把 12/30 变成熬夜日。","check":"执行板已记录真实完成情况；计划未完成项没有被写成已完成；22:30 前熄灯。"}],"plannedMinutes":290,"taskCount":10,"examNotes":[]},{"date":"2026-12-31","dateLabel":"12月31日","shortDate":"12/31","weekday":"周四","kind":"rest","phase":"元旦休整","group":"元旦休整","groupRange":"12/31–1/2","weekId":null,"theme":"整天休息 · 不学不复测","note":"元旦休整开始。今天不打开课程、题目、错题本，不安排任何复测，也不提前学 1/3 的内容。可以睡到自然醒、散步、晒太阳；若想活动，安排 40 分钟轻松运动。休息不是奖励，是计划的一部分。","exercise":"自选 40 分钟户外活动或散步","tasks":[],"plannedMinutes":0,"taskCount":0,"examNotes":[]},{"date":"2027-01-01","dateLabel":"1月1日","shortDate":"1/1","weekday":"周五","kind":"rest","phase":"元旦休整","group":"元旦休整","groupRange":"12/31–1/2","weekId":null,"theme":"元旦 · 完全休息","note":"今天完全相同：零学习任务、零复测、零“只看一点”。可以和朋友家人聊天、看电影、散步；不讨论考试进度。晚上仍尽量 22:30 前睡，别把作息完全打乱。","exercise":"自选 40 分钟户外活动或散步","tasks":[],"plannedMinutes":0,"taskCount":0,"examNotes":[]},{"date":"2027-01-02","dateLabel":"1月2日","shortDate":"1/2","weekday":"周六","kind":"rest","phase":"元旦休整","group":"元旦休整","groupRange":"12/31–1/2","weekId":null,"theme":"完全休息 · 为 1/3 留电","note":"最后一天整天休息。下午或傍晚把学习桌面简单理一下（只摆出 1/3 数学、物理、化学、地理要用的书，不翻内容），其余时间继续休息。明天 08:20 才开始，不提前抢跑。","exercise":"自选 40 分钟户外活动或散步","tasks":[],"plannedMinutes":0,"taskCount":0,"examNotes":[]},{"date":"2027-01-03","dateLabel":"1月3日","shortDate":"1/3","weekday":"周日","kind":"study","phase":"第一周 · 补基础","group":"第一周","groupRange":"1/3–1/9","weekId":"w1","theme":"短测收尾 + 正切入门","note":"回归第一天有数学、物理、化学三个新输入，地理先做预习。任务不满 100% 完全正常，70% 就合格；若短测低于 30 分，今天优先补 5.1–5.3，把 5.4.3 节末练习顺延到 1/4，不硬赶 5.5。","exercise":"15:50–16:30","tasks":[{"id":"2027-01-03-01","index":1,"start":"08:20","end":"08:30","minutes":10,"subject":"orient","subjectName":"定向","subjectShort":"定向","title":"开机定向：今天只按顺序做","detail":"打开执行板，写下今天最重要的三件事；手机静音放到伸手够不到的地方；用 3 分钟闭卷回想上一次的 3 个关键词，不翻书。","check":"能在 3 分钟内说出今天的第①件事；不边刷消息边开始。"},{"id":"2027-01-03-02","index":2,"start":"08:30","end":"10:00","minutes":90,"subject":"math","subjectName":"数学","subjectShort":"数学","title":"数学｜短测订正（25′）+ 5.4.3 正切（65′）","detail":"① 先按《数学_第五章冲刺包》订正短测，重做基础题错题；低于 30 分就启动低分预案，先补 5.1–5.3，5.4.3 只安排看课，题顺延。② 看一数“5.4.3 正切函数的性质与图象”1 集约 30–40 分钟，暂停画图。③ 合上视频重做 1 道例题，再做教材 5.4.3 节末练习 3–4 题。④ 5 分钟闭卷写：定义域、值域、周期、奇偶、单调递增区间、对称中心。","check":"4 道基础题至少对 3 题；能独立画出 y=tan x 一个周期并说出六条性质；未过关则 1/4 先补 15–20 分钟，不直接开 5.5。"},{"id":"2027-01-03-03","index":3,"start":"10:10","end":"11:30","minutes":80,"subject":"physics","subjectName":"物理","subjectShort":"物理","title":"物理｜追及相遇：看课 + 2 道基础题","detail":"先看 1 道题，写下“两物体初位置/速度、谁追谁、临界条件是什么”。在 B 站或收藏里搜“北大学长跳跳 2022 追及相遇”或“北大学长跳跳 追及图像”，看 1 节约 45–50 分钟；例题先暂停预测，再继续。看完立即从《教材划重点》或学校练习做 2 道基础题（1 道同向追及、1 道刹车/图像类），写出速度相等或位移差的方程。","check":"能说出为什么“速度相等”常是距离最大/最小的临界点；2 道题至少 1 道独立做对，另一道订正后能重做；若视频超过 50 分钟，只做 1 道题，另一道放 1/4 开头或晚间回收。"},{"id":"2027-01-03-04","index":4,"start":"11:40","end":"12:55","minutes":75,"subject":"chemistry","subjectName":"化学","subjectShort":"化学","title":"化学｜摩尔质量 M：把 N、m、n 连起来","detail":"先 5 分钟闭卷回忆 n=N/N_A、N_A 与 1 mol H₂O 的原子构成；接着看一化儿“物质的量”剩余部分中的摩尔质量 M=m/n（约 35 分钟）。若 12/30 未完成 N↔n，先补 10–15 分钟再进入 M。关书做《化学_零基础冲刺手册》1/3 的 6 题：0.25 mol H₂O 的质量、9.0 g H₂O 的 n、2 mol Na₂CO₃ 质量、0.5 mol H₂SO₄ 质量、1.204×10²⁴ 个 O₂ 的 n 与质量、1.5 mol CO₂ 中 O 原子的 n 与个数。","check":"6 题至少对 5 题；能说出 M 的单位为什么是 g·mol⁻¹；若 12/30 的 4 题未过 3 题，今天先补 N↔n，不抢 Vm。"},{"id":"2027-01-03-05","index":5,"start":"14:10","end":"15:10","minutes":60,"subject":"geography","subjectName":"地理","subjectShort":"地理","title":"地理｜第4章启动：4.1 预习 + 地图册定位","detail":"今天不看长视频，先把书和图册用起来：读教材 4.1 前两页，在活页本画“地貌类型—形态特征—成因”三栏；在地图册/填充图册找出喀斯特、河流、风沙、海岸各 1 幅图，按“图名→图例→形态”说 3 句话；写下明天看视频时要弄懂的 2 个问题。","check":"能不看书画出四类地貌名称；地图册找到对应图片；带着 2 个问题进入 1/4 的视频。"},{"id":"2027-01-03-06","index":6,"start":"15:20","end":"15:40","minutes":20,"subject":"language","subjectName":"语文英语","subjectShort":"语英","title":"语言保温｜英语 8′ + 语文 7′ + 练字 5′","detail":"英语：回滚 Welcome Unit + Unit 1 已学旧词 15–20 个，中文→英文自测，只标不认识的词，不背新词；语文：《劝学》高频默写句，写前先背，写完对课本标易错字（如“跬步、锲而不舍、善假于物”）；练字：用正楷抄写今天语文默写句中的 2 句，只求工整，不追求数量。","check":"英语标记了仍不认识的旧词；语文标出易错字；练字 5 分钟不涂改、不赶速度。"},{"id":"2027-01-03-07","index":7,"start":"20:00","end":"20:10","minutes":10,"subject":"close","subjectName":"收尾","subjectShort":"收尾","title":"收尾：把今天收进本子里","detail":"勾选完成项并补记实际分钟；写一句明天第一件事（数学 5.4 综合回测）；把短测分数、物理视频实际时长、化学 6 题正确数记在活页本；整理桌面；22:30 前熄灯。","check":"执行板已更新；没有把未完成的 5.4.3 练习留到深夜；22:30 熄灯。"}],"plannedMinutes":345,"taskCount":7,"examNotes":[]},{"date":"2027-01-04","dateLabel":"1月4日","shortDate":"1/4","weekday":"周一","kind":"study","phase":"第一周 · 补基础","group":"第一周","groupRange":"1/3–1/9","weekId":"w1","theme":"竖直上抛 · 地貌开篇","note":"物理、化学、地理今天都有新视频，任务接近 5 小时 45 分。若看视频超过预算，先保“立即基础题”，把拓展顺延；今天不需要全部 100%。","exercise":"15:50–16:30","tasks":[{"id":"2027-01-04-01","index":1,"start":"08:20","end":"08:30","minutes":10,"subject":"orient","subjectName":"定向","subjectShort":"定向","title":"开机定向：今天只按顺序做","detail":"打开执行板，写下今天最重要的三件事；手机静音放到伸手够不到的地方；用 3 分钟闭卷回想上一次的 3 个关键词，不翻书。","check":"能在 3 分钟内说出今天的第①件事；不边刷消息边开始。"},{"id":"2027-01-04-02","index":2,"start":"08:30","end":"09:35","minutes":65,"subject":"math","subjectName":"数学","subjectShort":"数学","title":"数学｜5.4 综合巩固 + 错题回测","detail":"① 5 分钟空白纸默写正弦、余弦、正切三张性质表；② 30–35 分钟做教材习题 5.4 的 A 组基础题 8–10 题，必须覆盖图象解不等式、比较大小、对称性、正切；③ 15 分钟订正，并闭卷重做 12/30 六题或短测里的 1–2 道错题；④ 3 分钟把三张性质表补成对照卡。若 1/3 短测低于 30 分，今天先完成 5.1–5.3 回测，5.4 题减半。","check":"三张性质表不混；5.4 基础题正确率至少 80%（8/10 或 7/8）；错题至少重做 1 道。"},{"id":"2027-01-04-03","index":3,"start":"09:45","end":"11:05","minutes":80,"subject":"physics","subjectName":"物理","subjectShort":"物理","title":"物理｜竖直上抛：看课 + 3 道基础题","detail":"搜索“北大学长跳跳 2022 竖直上抛”1 节（约 35–45 分钟）。先明确：全程加速度 a=−g，最高点 v=0 但 a 不为 0；上升与下落具有对称性。看例题时先暂停判断正负号。看完立刻做《教材划重点》或学校练习 3 道基础题（求最高点时间、最大高度、回到抛出点时间/某时刻速度），用统一正方向列式。","check":"3 题至少对 2 题；能解释“最高点速度为零，加速度仍为 g”；能写出上升段、下降段的符号约定。"},{"id":"2027-01-04-04","index":4,"start":"11:15","end":"12:25","minutes":70,"subject":"chemistry","subjectName":"化学","subjectShort":"化学","title":"化学｜气体摩尔体积：先看两个条件","detail":"先 5 分钟默写 n=N/N_A、n=m/M。看一化儿“气体摩尔体积”约 35 分钟，重点记标准状况（0 ℃、101 kPa）、只适用于气体、Vm≈22.4 L·mol⁻¹、n=V/Vm；例题先暂停算 n。做手册 1/4 的 5 题：11.2 L CO₂（STP）的 n 与 m；0.25 mol H₂ 的体积；4.48 L O₂ 的 n 与 m；判断 1 mol H₂O(STP) 与 1 mol N₂(常温常压) 的体积。","check":"5 题至少对 4 题；能说出使用 22.4 的两个条件；知道标准状况下水不是气体。"},{"id":"2027-01-04-05","index":5,"start":"14:10","end":"15:10","minutes":60,"subject":"geography","subjectName":"地理","subjectShort":"地理","title":"地理｜4.1 常见地貌（一）：喀斯特与河流","detail":"搜“一地er 常见地貌类型 喀斯特 河流”或“一地er 喀斯特地貌 河流地貌”，看 1 节约 30–40 分钟。每讲一种就暂停，写下“形成作用（溶蚀/堆积）＋形态＋典型分布”；接着看教材和地图册对应图。立即做地图册/填充图册 2–3 题 + 教材 4.1 基础题 2 题，答案写在填充图册或活页纸。","check":"能区分喀斯特溶蚀与河流堆积；能举出桂林山水、冲积扇/河漫滩/三角洲等例子；2 题至少 1 题能正确写出成因。"},{"id":"2027-01-04-06","index":6,"start":"15:20","end":"15:40","minutes":20,"subject":"language","subjectName":"语文英语","subjectShort":"语英","title":"语言保温｜英语 8′ + 语文 7′ + 练字 5′","detail":"英语：朗读课本 Unit 4 课文 1 段 5 分钟，圈出 3–5 个已学或眼熟的高频词，不要求今天背新词；语文：《劝学》错字回滚：遮住原文写昨天错的句子，再对课本；仍错的字单独写 3 遍；练字：用正楷抄写今天语文默写句中的 2 句，只求工整，不追求数量。","check":"英语标记了仍不认识的旧词；语文标出易错字；练字 5 分钟不涂改、不赶速度。"},{"id":"2027-01-04-07","index":7,"start":"19:20","end":"19:35","minutes":15,"subject":"review","subjectName":"回收","subjectShort":"回收","title":"晚间回收｜短测错题回测","detail":"从 1/3 订正过的 5.1–5.3 短测错题中挑 2 道基础题（优先第 1、2、3、5 类），闭卷重做，再看答案；还错就写一句“正确触发点”，不抄整题。","check":"2 道题都能独立写出关键步骤；没有翻着答案做。"},{"id":"2027-01-04-08","index":8,"start":"19:40","end":"19:55","minutes":15,"subject":"minor","subjectName":"小学科","subjectShort":"小科","title":"小学科｜生物：教材目录 + 3 个关键词","detail":"拿生物教材，遮住目录回忆本章主题；选学校已学过的一小节，读黑体字和章末小结；合书写 3 个关键词 + 1 个易混点。若学校发了复习提纲或练习，优先用它做 10 分钟基础题；不买新资料、不做难题。","check":"能脱离教材说出 3 个关键词和 1 个易混点；不抄整页笔记。"},{"id":"2027-01-04-09","index":9,"start":"20:00","end":"20:10","minutes":10,"subject":"close","subjectName":"收尾","subjectShort":"收尾","title":"收尾：记录、清桌、熄灯","detail":"勾选完成项并补记实际分钟；写一句“明天第一件事”；整理桌面与书包；22:30 前熄灯。","check":"执行板已更新；桌面只剩明天要用的材料；22:30 熄灯。"}],"plannedMinutes":345,"taskCount":9,"examNotes":[]},{"date":"2027-01-05","dateLabel":"1月5日","shortDate":"1/5","weekday":"周二","kind":"study","phase":"第一周 · 补基础","group":"第一周","groupRange":"1/3–1/9","weekId":"w1","theme":"受力分析 · 和差公式起步","note":"今天数学、化学、地理都有新内容，物理以练带复。若物理 4 幅受力图错误较多，不要焦虑，把错图留到 1/7 正交分解前再看一遍。","exercise":"15:50–16:30","tasks":[{"id":"2027-01-05-01","index":1,"start":"08:20","end":"08:30","minutes":10,"subject":"orient","subjectName":"定向","subjectShort":"定向","title":"开机定向：今天只按顺序做","detail":"打开执行板，写下今天最重要的三件事；手机静音放到伸手够不到的地方；用 3 分钟闭卷回想上一次的 3 个关键词，不翻书。","check":"能在 3 分钟内说出今天的第①件事；不边刷消息边开始。"},{"id":"2027-01-05-02","index":2,"start":"08:30","end":"09:35","minutes":65,"subject":"math","subjectName":"数学","subjectShort":"数学","title":"数学｜5.5.1（一）两角和与差的余弦、正弦","detail":"① 3 分钟回忆特殊角正弦、余弦、正切值；② 看一数“两角和与差的余弦 正弦 公式”第 1 集约 30–35 分钟（若分两集，只完成第 1 集，剩下一集放 1/6 或 1/7）；③ 5–10 分钟合上视频，独立写 cos(α−β) 并用 15°=45°−30° 验证；④ 20–25 分钟做教材 5.5.1 对应基础题 4–5 道；⑤ 5 分钟写四个和差公式卡。","check":"能闭卷写出四个公式；会用 15°、75° 求值；4 道基础题至少对 3 道；不把两集连续刷完。"},{"id":"2027-01-05-03","index":3,"start":"09:45","end":"11:05","minutes":80,"subject":"physics","subjectName":"物理","subjectShort":"物理","title":"物理｜受力分析与力的作用效果（以练带复）","detail":"① 5 分钟空白写顺序：研究对象→重力→弹力→摩擦力→其他力；② 遮住《教材划重点》受力分析例题答案，先自己画；③ 30 分钟独立画 4 幅图：水平面滑行木块、粗糙斜面静止物块、细绳悬挂小球、水平力压墙静止木块（对每个研究对象列全力）；④ 20 分钟核对，每幅图注明“哪些力使物体形变、哪些力改变运动状态”，订正漏力/多力/方向错；⑤ 最后 10–15 分钟：错 2 幅以上才定向回看北大学长跳跳对应视频的 1 个例题片段，不错则不重听。","check":"4 幅图至少 3 幅正确；不画“下滑力/惯性力”；能说出静止物体所受合力为零。"},{"id":"2027-01-05-04","index":4,"start":"11:15","end":"12:25","minutes":70,"subject":"chemistry","subjectName":"化学","subjectShort":"化学","title":"化学｜物质的量浓度：溶液体积不是水的体积","detail":"① 5 分钟默写气体摩尔体积公式及条件；② 看一化儿“物质的量浓度”约 35 分钟，记 c_B=n_B/V(aq)、单位 mol·L⁻¹、离子浓度拆法、c₁V₁=c₂V₂；③ 做手册 1/5 的 5 题：0.5 mol NaCl 配成 2 L；0.2 mol Na₂SO₄ 配成 500 mL；250 mL 0.1 mol/L Na₂CO₃ 的 n；100 mL 2.0 mol/L NaCl 稀释到 250 mL；500 mL 0.2 mol/L NaCl 的 n 和质量。","check":"5 题至少对 4 题，第 2 题离子浓度全对；mL 都先换成 L；c=n/V 的分母是溶液体积。"},{"id":"2027-01-05-05","index":5,"start":"14:10","end":"15:10","minutes":60,"subject":"geography","subjectName":"地理","subjectShort":"地理","title":"地理｜4.1 常见地貌（二）：风沙与海岸","detail":"搜“一地er 风沙地貌 海岸地貌”或“一地er 常见地貌类型”，看 1 节约 30–40 分钟。暂停记：风沙地貌（风蚀蘑菇、雅丹、沙丘）与海岸地貌（海蚀崖、海蚀柱、海滩、沙嘴）的成因和分布；对照地图册/教材图片。立即做填充图册/教材基础题 2–3 题。","check":"能区分风蚀/风积、海蚀/海积；能在地图或示意图上指出典型分布；2 题至少 1 题能写出成因。"},{"id":"2027-01-05-06","index":6,"start":"15:20","end":"15:40","minutes":20,"subject":"language","subjectName":"语文英语","subjectShort":"语英","title":"语言保温｜英语 8′ + 语文 7′ + 练字 5′","detail":"英语：回滚 Unit 1–2 已学旧词 15–20 个，中文→英文自测，错词只做标记；语文：《师说》高频句，背完默写；重点看“传道受业解惑、无贵无贱、术业有专攻”等易错字；练字：用正楷抄写今天语文默写句中的 2 句，只求工整，不追求数量。","check":"英语标记了仍不认识的旧词；语文标出易错字；练字 5 分钟不涂改、不赶速度。"},{"id":"2027-01-05-07","index":7,"start":"19:20","end":"19:35","minutes":15,"subject":"review","subjectName":"回收","subjectShort":"回收","title":"晚间回收｜化学公式回测","detail":"闭卷写 n=N/N_A、n=m/M、M 的单位，各口述一个典型例子；从今天化学 5 题里挑错题或最不熟的 1 道，换数重做。","check":"三个公式无错误；能说出物质的量、质量、微粒数各自的单位。"},{"id":"2027-01-05-08","index":8,"start":"19:40","end":"19:55","minutes":15,"subject":"minor","subjectName":"小学科","subjectShort":"小科","title":"小学科｜政治：教材目录 + 核心概念","detail":"拿政治教材，遮住目录回忆单元主题；选学校已学过的一节，读黑体字和探究结论；合书写 3 个关键词 + 1 个易混点。若学校发了复习提纲或练习，优先做其中基础选择题；不新增资料。","check":"能说出 3 个关键词；能区分 1 组易混概念；不整段抄书。"},{"id":"2027-01-05-09","index":9,"start":"20:00","end":"20:10","minutes":10,"subject":"close","subjectName":"收尾","subjectShort":"收尾","title":"收尾：记录、清桌、熄灯","detail":"勾选完成项并补记实际分钟；写一句“明天第一件事”；整理桌面与书包；22:30 前熄灯。","check":"执行板已更新；桌面只剩明天要用的材料；22:30 熄灯。"}],"plannedMinutes":345,"taskCount":9,"examNotes":[]},{"date":"2027-01-06","dateLabel":"1月6日","shortDate":"1/6","weekday":"周三","kind":"study","phase":"第一周 · 补基础","group":"第一周","groupRange":"1/3–1/9","weekId":"w1","theme":"合成与分解 · 溶液配制","note":"今天任务相对轻一些（约 5 小时 20 分），多出来的 15–20 分钟不要加新题；可以用来把白天的受力图或误差分析再口述一遍，然后休息。","exercise":"15:50–16:30","tasks":[{"id":"2027-01-06-01","index":1,"start":"08:20","end":"08:30","minutes":10,"subject":"orient","subjectName":"定向","subjectShort":"定向","title":"开机定向：今天只按顺序做","detail":"打开执行板，写下今天最重要的三件事；手机静音放到伸手够不到的地方；用 3 分钟闭卷回想上一次的 3 个关键词，不翻书。","check":"能在 3 分钟内说出今天的第①件事；不边刷消息边开始。"},{"id":"2027-01-06-02","index":2,"start":"08:30","end":"09:25","minutes":55,"subject":"math","subjectName":"数学","subjectShort":"数学","title":"数学｜5.5.1（二）两角和与差的正切","detail":"① 5 分钟默写昨天四个和差公式；② 看一数“两角和与差的正切公式”约 15–30 分钟（若合并在大课里，只看正切推导与例题）；③ 5 分钟合上视频独立写 tan(α±β)，标出分母不为 0 和各类正切有意义的条件；④ 25 分钟做教材 5.5.1 对应基础题 4–5 道，含 tan 75°；⑤ 5 分钟公式卡。","check":"能闭卷写两个正切公式并说清条件；4 题至少对 3 题；不把二倍角提前塞进今天。"},{"id":"2027-01-06-03","index":3,"start":"09:35","end":"10:45","minutes":70,"subject":"physics","subjectName":"物理","subjectShort":"物理","title":"物理｜力的合成与分解（以教材例题带练）","detail":"① 5 分钟写平行四边形/三角形定则与合力范围 |F₁−F₂|≤F≤F₁+F₂；② 遮住《教材划重点》或教材中力的合成与分解的 2 道例题答案，先独立画图；③ 做 3 道基础题：3 N 与 4 N 互相垂直的合力；3 N 与 5 N 的合力范围；按给定方向分解一个力（用教材/划重点基础题）；④ 20 分钟核对，标出“分力与合力重复计入”“方向画反”等错误；⑤ 若错 2 题以上，定向看北大学长跳跳“力的合成与分解”对应例题片段，不整节重听。","check":"至少 2 道基础题独立正确；能画平行四边形并解释合力范围；知道合力与分力不能重复计入受力图。"},{"id":"2027-01-06-04","index":4,"start":"10:55","end":"12:00","minutes":65,"subject":"chemistry","subjectName":"化学","subjectShort":"化学","title":"化学｜配制一定物质的量浓度的溶液","detail":"① 5 分钟回忆 n=m/M、n=V/Vm、c=n/V(aq) 及条件；② 看一化儿“配制一定物质的量浓度的溶液”实验约 30 分钟，画流程：计算→称量/量取→溶解→冷却→转移→洗涤→定容→摇匀，并标仪器；③ 20 分钟做手册 1/6 的 4 题：配 100 mL 0.10 mol/L Na₂CO₃ 需 Na₂CO₃ 的质量；容量瓶使用前检查；步骤排序；俯视、未洗涤、摇匀后再加水、未冷却对浓度的影响；④ 15 分钟订正，用一句话说清每个误差影响 n 还是 V。","check":"步骤能排序；4 个误差至少对 3 个；能说出容量瓶查漏、胶头滴管定容、凹液面与刻度线相切。"},{"id":"2027-01-06-05","index":5,"start":"14:10","end":"15:10","minutes":60,"subject":"geography","subjectName":"地理","subjectShort":"地理","title":"地理｜4.2 地貌的观察：等高线与观察顺序","detail":"搜“一地er 地貌的观察 等高线”或直接看教材 4.2（约 25–35 分钟视频/阅读）。暂停记：地貌观察顺序（宏观到微观、面到点）、海拔与相对高度、坡度陡缓、山脊与山谷、等高线疏密；在填充图册/地图册做 2 道等高线判读题，写出“先看什么、再看什么”。","check":"能在等高线图上判断坡度陡缓、山脊山谷；能说出至少 3 条地貌观察顺序；2 题至少对 1 题。"},{"id":"2027-01-06-06","index":6,"start":"15:20","end":"15:40","minutes":20,"subject":"language","subjectName":"语文英语","subjectShort":"语英","title":"语言保温｜英语 8′ + 语文 7′ + 练字 5′","detail":"英语：朗读课本 Unit 5 课文 1 段 5 分钟，圈出 3–5 个眼熟的高频词，不要求今天背新词；语文：《师说》错字回滚：遮住原文写昨天错的句子，再对课本；仍错字写 3 遍；练字：用正楷抄写今天语文默写句中的 2 句，只求工整，不追求数量。","check":"英语标记了仍不认识的旧词；语文标出易错字；练字 5 分钟不涂改、不赶速度。"},{"id":"2027-01-06-07","index":7,"start":"19:20","end":"19:35","minutes":15,"subject":"review","subjectName":"回收","subjectShort":"回收","title":"晚间回收｜数学公式回测","detail":"闭卷默写 5.5.1 的余弦、正弦、正切和差公式，尤其检查符号与分母；从今天的正切题中挑 1 道错题，遮住答案重做一遍。","check":"公式无符号错误；错题能独立重做，或明确卡在哪一步。"},{"id":"2027-01-06-08","index":8,"start":"19:40","end":"19:55","minutes":15,"subject":"minor","subjectName":"小学科","subjectShort":"小科","title":"小学科｜历史：时间线 + 因果链","detail":"拿历史教材，遮住目录回忆单元主题；选学校已学过的一节，按“时间—事件—原因—影响”写 4 行；再做学校提纲里的 3–5 道基础题。不买新资料，不啃偏难题。","check":"能按时间顺序说出 1 条因果链；基础题知道错因。"},{"id":"2027-01-06-09","index":9,"start":"20:00","end":"20:10","minutes":10,"subject":"close","subjectName":"收尾","subjectShort":"收尾","title":"收尾：记录、清桌、熄灯","detail":"勾选完成项并补记实际分钟；写一句“明天第一件事”；整理桌面与书包；22:30 前熄灯。","check":"执行板已更新；桌面只剩明天要用的材料；22:30 熄灯。"}],"plannedMinutes":320,"taskCount":9,"examNotes":[]},{"date":"2027-01-07","dateLabel":"1月7日","shortDate":"1/7","weekday":"周四","kind":"study","phase":"第一周 · 补基础","group":"第一周","groupRange":"1/3–1/9","weekId":"w1","theme":"正交分解 · 二倍角 · 植被","note":"今天有数学、物理、化学、地理四科，内容较多。优先保证物理正交分解的 3 道基础题和化学方程式计算的前 3 题；若时间不够，地理小测可压缩为 6 道基础题。","exercise":"15:50–16:30","tasks":[{"id":"2027-01-07-01","index":1,"start":"08:20","end":"08:30","minutes":10,"subject":"orient","subjectName":"定向","subjectShort":"定向","title":"开机定向：今天只按顺序做","detail":"打开执行板，写下今天最重要的三件事；手机静音放到伸手够不到的地方；用 3 分钟闭卷回想上一次的 3 个关键词，不翻书。","check":"能在 3 分钟内说出今天的第①件事；不边刷消息边开始。"},{"id":"2027-01-07-02","index":2,"start":"08:30","end":"09:30","minutes":60,"subject":"math","subjectName":"数学","subjectShort":"数学","title":"数学｜二倍角公式：从和差公式推出来","detail":"① 5 分钟闭卷默写和差公式；② 看一数“二倍角公式”约 25–35 分钟，重点记 sin2α、cos2α 的三种形式、tan2α；③ 8–10 分钟合上视频，独立写 cos2α 三种形式，并做 1 道已知 sinα 求 cos2α、sin2α 的基础题；④ 20–25 分钟做教材 5.5.1 二倍角对应基础题 4–5 道；⑤ 5 分钟公式卡。若视频拆两集，只完成第 1 集和配套基础题。","check":"能写出 5 个二倍角公式；会给 cos2α 选形式；4 题至少对 3 题。"},{"id":"2027-01-07-03","index":3,"start":"09:40","end":"11:00","minutes":80,"subject":"physics","subjectName":"物理","subjectShort":"物理","title":"物理｜正交分解：建轴 + 列方程","detail":"搜索“北大学长跳跳 2022 正交分解”或“北大学长跳跳 受力分析 正交分解”，看 1 节约 40–50 分钟。暂停记：建轴原则（沿运动/加速度方向或沿斜面，尽量让更多力落在轴上）、分解后不能重复计力、列 Fx=0/Fy=0 或 F合=ma。看完立即做《教材划重点》正交分解基础题 3 道：写出坐标轴、各力分量、平衡/动力学方程。","check":"3 题至少对 2 题；能解释“建轴是任意的，但选得好方程更少”；不把分力和原力重复相加。若视频超过 50 分钟，先做 2 题，第 3 题放 1/8 开头。"},{"id":"2027-01-07-04","index":4,"start":"11:10","end":"12:20","minutes":70,"subject":"chemistry","subjectName":"化学","subjectShort":"化学","title":"化学｜化学方程式计算：先把已知量换成 mol","detail":"① 5 分钟写四个公式：n=N/N_A、n=m/M、n=V/Vm（STP 气体）、n=cV；② 看一化儿“物质的量 化学方程式计算”或跟《教材划重点》例题约 35 分钟，只跟两类题（已知一种求另一种；两种已知先判不足）；③ 25 分钟做手册 1/7 的 3 道必做题（2.3 g Na 与水、1.2 g Mg 与盐酸、100 mL 0.1 mol/L NaOH 与 HCl），学有余力再做第 4 题（H₂ 与 O₂ 过量判断）；④ 10 分钟订正，先查方程式配平，再查换算与比例。","check":"前 3 题至少对 2 题；能完整写出“已知→n→系数比→求→答”；方程式必须先配平。"},{"id":"2027-01-07-05","index":5,"start":"14:10","end":"15:10","minutes":60,"subject":"geography","subjectName":"地理","subjectShort":"地理","title":"地理｜第4章小测：地貌图像判读 + 订正","detail":"闭卷 20 分钟做 8–10 道第 4 章基础题（教材章末/填充图册/学校练习均可，以地貌景观、示意图、等高线为主）；20 分钟对答案订正；20 分钟对照地图册把错题对应的地貌图重看一遍，按“图例—形态—成因”写三句话。若没有现成题，就用填充图册第 4 章基础题。","check":"基础题正确率至少 70%；能说出至少 2 种地貌的成因；错题不是只改选项。"},{"id":"2027-01-07-06","index":6,"start":"15:20","end":"15:40","minutes":20,"subject":"language","subjectName":"语文英语","subjectShort":"语英","title":"语言保温｜英语 8′ + 语文 7′ + 练字 5′","detail":"英语：回滚 Unit 2 + Unit 3 上半已学旧词 15–20 个，中文→英文自测，不背 Unit 3 后半新词；语文：《赤壁赋》高频默写句（如“寄蜉蝣于天地，渺沧海之一粟”“哀吾生之须臾，羡长江之无穷”），背完默写并标易错字；练字：用正楷抄写今天语文默写句中的 2 句，只求工整，不追求数量。","check":"英语标记了仍不认识的旧词；语文标出易错字；练字 5 分钟不涂改、不赶速度。"},{"id":"2027-01-07-07","index":7,"start":"19:20","end":"19:35","minutes":15,"subject":"review","subjectName":"回收","subjectShort":"回收","title":"晚间回收｜物理旧错题回测","detail":"闭卷重做 1/3 追及相遇或 1/4 竖直上抛的 1 道旧错题，不看答案；还错就写下“临界条件/正方向”触发点。再口述正交分解的建轴原则。","check":"能独立完成 1 道旧错题，或明确写出卡在受力图、正负号还是方程。"},{"id":"2027-01-07-08","index":8,"start":"19:40","end":"19:55","minutes":15,"subject":"minor","subjectName":"小学科","subjectShort":"小科","title":"小学科｜生物：教材目录 + 3 个关键词","detail":"拿生物教材，遮住目录回忆本章主题；选学校已学过的一小节，读黑体字和章末小结；合书写 3 个关键词 + 1 个易混点。若学校发了复习提纲或练习，优先用它做 10 分钟基础题；不买新资料、不做难题。","check":"能脱离教材说出 3 个关键词和 1 个易混点；不抄整页笔记。"},{"id":"2027-01-07-09","index":9,"start":"20:00","end":"20:10","minutes":10,"subject":"close","subjectName":"收尾","subjectShort":"收尾","title":"收尾：记录、清桌、熄灯","detail":"勾选完成项并补记实际分钟；写一句“明天第一件事”；整理桌面与书包；22:30 前熄灯。","check":"执行板已更新；桌面只剩明天要用的材料；22:30 熄灯。"}],"plannedMinutes":340,"taskCount":9,"examNotes":[]},{"date":"2027-01-08","dateLabel":"1月8日","shortDate":"1/8","weekday":"周五","kind":"study","phase":"第一周 · 补基础","group":"第一周","groupRange":"1/3–1/9","weekId":"w1","theme":"静态平衡 · 物质的量小测 · 土壤","note":"今天地理和化学各有一个新视频，数学 5.5.2 也是新内容。若化学小测低于 21 分，不要在晚上加做新题；按手册的 1/9 回炉方案走，先保物质的量。","exercise":"15:50–16:30","tasks":[{"id":"2027-01-08-01","index":1,"start":"08:20","end":"08:30","minutes":10,"subject":"orient","subjectName":"定向","subjectShort":"定向","title":"开机定向：今天只按顺序做","detail":"打开执行板，写下今天最重要的三件事；手机静音放到伸手够不到的地方；用 3 分钟闭卷回想上一次的 3 个关键词，不翻书。","check":"能在 3 分钟内说出今天的第①件事；不边刷消息边开始。"},{"id":"2027-01-08-02","index":2,"start":"08:30","end":"09:30","minutes":60,"subject":"math","subjectName":"数学","subjectShort":"数学","title":"数学｜5.5.2 简单的三角恒等变换（基础）","detail":"① 5 分钟闭卷默写二倍角公式，尤其 cos2α 的三种形式；② 看一数“简单的三角恒等变换”或“辅助角公式”基础部分约 30–35 分钟；③ 5–10 分钟合上视频，把 sinx+cosx、√3sinx+cosx 化成一个正弦；④ 20 分钟做教材 5.5.2 基础题 4 道（至少 2 道化一、2 道简单恒等变形）；⑤ 5 分钟公式卡。复杂证明和偏难半角变形本轮不做。","check":"能把 sinx+cosx、√3sinx+cosx 独立化一；4 题至少对 3 题；辅助角 φ 的象限由 (a,b) 决定，不一律写 π/4。"},{"id":"2027-01-08-03","index":3,"start":"09:40","end":"10:55","minutes":75,"subject":"physics","subjectName":"物理","subjectShort":"物理","title":"物理｜静态平衡专项：先独立做，再定向回看","detail":"① 5 分钟空白写：平衡条件 F合=0 → Fx=0、Fy=0；解题顺序：研究对象→受力图→建轴→列方程→解→检验；② 30 分钟闭卷做《教材划重点》/教材 3.5 静态平衡基础题 4 道（至少 1 道三力平衡、1 道斜面、1 道绳拉/悬挂）；③ 20 分钟核对，标错因（漏力/方向/建轴/三角函数/符号）；④ 15 分钟：错 2 题及以上，只回看北大学长跳跳“静态平衡”视频中对应例题的片段（整节约 56 分钟，不重听全片）；错少于 2 题，就重做 2 道错题；⑤ 5 分钟方法卡。","check":"4 题至少独立做对 3 题；能不用看答案列两个平衡方程。若不到 2 题正确，1/9 不学动态平衡，改静态回炉，动态留到寒假。"},{"id":"2027-01-08-04","index":4,"start":"11:05","end":"12:00","minutes":55,"subject":"chemistry","subjectName":"化学","subjectShort":"化学","title":"化学｜物质的量闭卷小测（30′）+ 订正","detail":"使用《化学_零基础冲刺手册》附录 1/8 小测，满分 30、限时 30 分钟，闭卷、写步骤。① 30 分钟独立完成；② 20 分钟对答案，先自己重算错题再看解析；③ 5 分钟归类错因：公式/单位/条件/审题/计算/方程式。不要直接抄答案。","check":"≥24/30 过关，1/9 可进钠；21–23 分 1/9 先用 15 分钟回炉；≤20 分 1/9 先补物质的量 20 分钟，钠氯只保核心。分数如实记录，不粉饰。"},{"id":"2027-01-08-05","index":5,"start":"14:10","end":"15:10","minutes":60,"subject":"geography","subjectName":"地理","subjectShort":"地理","title":"地理｜5.1 植被：类型与环境适应","detail":"搜“一地er 植被”或“一地er 主要植被类型”，看 1 节约 30–35 分钟。暂停记：森林（热带雨林、常绿阔叶林、落叶阔叶林、亚寒带针叶林）、草原、荒漠的分布与特征；植被如何适应热量、水分、光照。立即做教材 5.1 节末基础题/填充图册 4 题，把“植被类型—分布—适应特征”写成 3 行。","check":"能根据景观图判断主要植被类型；能说出 2 个环境适应特征；4 题至少对 3 题或订正后能说清。"},{"id":"2027-01-08-06","index":6,"start":"15:20","end":"15:40","minutes":20,"subject":"language","subjectName":"语文英语","subjectShort":"语英","title":"语言保温｜英语 8′ + 语文 7′ + 练字 5′","detail":"英语：朗读课本 Unit 4 课文 1 段 5 分钟，圈出 3–5 个眼熟高频词；不新增背诵任务；语文：《赤壁赋》错字回滚：遮住原文写昨天错句；仍错字各写 3 遍；练字：用正楷抄写今天语文默写句中的 2 句，只求工整，不追求数量。","check":"英语标记了仍不认识的旧词；语文标出易错字；练字 5 分钟不涂改、不赶速度。"},{"id":"2027-01-08-07","index":7,"start":"19:20","end":"19:35","minutes":15,"subject":"review","subjectName":"回收","subjectShort":"回收","title":"晚间回收｜化学小测错题","detail":"从 1/8 小测错题中挑 1 道计算题和 1 道概念题，先看错因、不看完整答案，闭卷重做；把仍不熟的 1 个公式写进错题本。","check":"2 道错题能重做，或明确标记“待 1/9 回炉”；不把错题原样抄一遍。"},{"id":"2027-01-08-08","index":8,"start":"19:40","end":"19:55","minutes":15,"subject":"minor","subjectName":"小学科","subjectShort":"小科","title":"小学科｜政治：教材目录 + 核心概念","detail":"拿政治教材，遮住目录回忆单元主题；选学校已学过的一节，读黑体字和探究结论；合书写 3 个关键词 + 1 个易混点。若学校发了复习提纲或练习，优先做其中基础选择题；不新增资料。","check":"能说出 3 个关键词；能区分 1 组易混概念；不整段抄书。"},{"id":"2027-01-08-09","index":9,"start":"20:00","end":"20:10","minutes":10,"subject":"close","subjectName":"收尾","subjectShort":"收尾","title":"收尾：记录、清桌、熄灯","detail":"勾选完成项并补记实际分钟；写一句“明天第一件事”；整理桌面与书包；22:30 前熄灯。","check":"执行板已更新；桌面只剩明天要用的材料；22:30 熄灯。"}],"plannedMinutes":320,"taskCount":9,"examNotes":[]},{"date":"2027-01-09","dateLabel":"1月9日","shortDate":"1/9","weekday":"周六","kind":"study","phase":"第一周 · 补基础","group":"第一周","groupRange":"1/3–1/9","weekId":"w1","theme":"5.5 小测 · 钠 · 动态平衡初步","note":"地理和化学各有一个新视频，物理动态是条件任务。如果今天状态一般，按优先级：数学小测 \u003e 化学钠 \u003e 物理静态回炉 \u003e 地理土壤视频；未完成项顺延，不把任务叠到第二天。","exercise":"15:50–16:30","tasks":[{"id":"2027-01-09-01","index":1,"start":"08:20","end":"08:30","minutes":10,"subject":"orient","subjectName":"定向","subjectShort":"定向","title":"开机定向：今天只按顺序做","detail":"打开执行板，写下今天最重要的三件事；手机静音放到伸手够不到的地方；用 3 分钟闭卷回想上一次的 3 个关键词，不翻书。","check":"能在 3 分钟内说出今天的第①件事；不边刷消息边开始。"},{"id":"2027-01-09-02","index":2,"start":"08:30","end":"09:30","minutes":60,"subject":"math","subjectName":"数学","subjectShort":"数学","title":"数学｜5.5 公式回测 + 基础小测","detail":"① 10 分钟闭卷默写 5.5.1 和差、二倍角公式及 5.5.2 辅助角公式，自己批改；② 25 分钟小测：从教材习题 5.5 A 组或《教材划重点》5.5 基础题中选 8 题（4 选择/填空 + 2 计算 + 2 简单恒等变形），闭卷限时；③ 25 分钟订正：按公式记错/符号/变形方向/计算归类，每类重做 1 题；④ 5 分钟圈出最易混的 2 条公式，留给 1/14、1/16 再测。","check":"8 题至少对 7 题，且公式默写基本正确；低于 6 题则 1/10 开 5.6 前先用 20–25 分钟回炉 5.5，必要时 5.6（二）顺延到 1/12。"},{"id":"2027-01-09-03","index":3,"start":"09:40","end":"10:50","minutes":70,"subject":"physics","subjectName":"物理","subjectShort":"物理","title":"物理｜动态平衡基础（条件任务）","detail":"先做 1 道静态平衡题自检：若 1/8 的 4 题不到 3 题正确，今天不学动态，改为静态平衡 4 题回炉 + 1/8 错题重做，动态平衡列入寒假清单。若静态过关：搜“北大学长跳跳 2022 动态平衡”或“动态平衡 图解法”，看 1 节约 30–40 分钟，重点记适用条件（一个力恒定、一个力方向不变、第三个力方向改变）与图解法步骤；立即做 2 道最基础的图解题。复杂动态平衡、相似三角形法不在本轮。","check":"静态过关分支：能画受力图、找恒力与定方向力，至少独立完成 1 道基础图解题；静态未过关分支：静态 4 题至少对 3 题。动态难题不硬啃。"},{"id":"2027-01-09-04","index":4,"start":"11:00","end":"12:10","minutes":70,"subject":"chemistry","subjectName":"化学","subjectShort":"化学","title":"化学｜钠及其化合物：现象 + 方程式","detail":"若 1/8 小测 ≤20 分，先用 15–20 分钟按手册回炉物质的量，再开始钠。① 5 分钟回忆 Na₂O₂ 中 O 的化合价、Na 燃烧产物、Na₂CO₃ 与 NaHCO₃ 的一个区别；② 看一化儿“钠及其化合物”复习课约 35 分钟，只抓四组：Na 与 O₂/H₂O、Na₂O₂ 与 H₂O/CO₂、Na₂CO₃ 与 NaHCO₃ 对比、焰色试验；③ 25 分钟做手册 1/9 的 4 组题（5 个方程式、NaHCO₃ 分解、鉴别一种方法、Na 投入 CuSO₄ 的现象与两个方程式）；④ 10 分钟订正，重点检查 Na₂O₂ 反应配平和 O₂ 气体符号。","check":"5 个核心方程式至少写对 4 个；能说出 Na₂O₂ 中 O 为 −1 价、Na 不能从 CuSO₄ 中置换 Cu；4 道基础题≥3 或订正后能重做。"},{"id":"2027-01-09-05","index":5,"start":"14:10","end":"15:10","minutes":60,"subject":"geography","subjectName":"地理","subjectShort":"地理","title":"地理｜5.2 土壤：组成、形成因素与剖面","detail":"搜“一地er 土壤”或“一地er 土壤的形成因素”，看 1 节约 30–35 分钟。暂停记：土壤组成（矿物质、有机质、水分、空气）；形成因素（成土母质、气候、生物、地形、时间、人类活动）；土壤剖面层（腐殖质层、淋溶层、淀积层、母质层）与功能。立即做教材 5.2 节末基础题/填充图册 4 题，并把“剖面层名称”标在图上。","check":"能说出至少 4 个成土因素；能在剖面图上标出主要层次；4 题至少对 3 题或订正后能复述。"},{"id":"2027-01-09-06","index":6,"start":"15:20","end":"15:40","minutes":20,"subject":"language","subjectName":"语文英语","subjectShort":"语英","title":"语言保温｜英语 8′ + 语文 7′ + 练字 5′","detail":"英语：回滚 Welcome–Unit 3 上半旧词随机 20 个，中文→英文自测，只标记仍不熟的词；语文：《短歌行》《归园田居（其一）》高频句，背完默写；重点看“譬如朝露、去日苦多、周公吐哺、羁鸟恋旧林、复得返自然”等；练字：用正楷抄写今天语文默写句中的 2 句，只求工整，不追求数量。","check":"英语标记了仍不认识的旧词；语文标出易错字；练字 5 分钟不涂改、不赶速度。"},{"id":"2027-01-09-07","index":7,"start":"19:20","end":"19:35","minutes":15,"subject":"review","subjectName":"回收","subjectShort":"回收","title":"晚间回收｜数学 5.5 公式与错题","detail":"闭卷写 5.5 的和差与二倍角公式，圈出仍会混的 1–2 条；从 1/9 小测中挑 1 道错题，遮住答案重做。为 1/10 的 5.6 准备好 sin/cos 的周期与五点。","check":"公式已回测；至少 1 道小测错题能独立重做；知道自己最容易混的是符号、辅助角还是变形方向。"},{"id":"2027-01-09-08","index":8,"start":"19:40","end":"19:55","minutes":15,"subject":"minor","subjectName":"小学科","subjectShort":"小科","title":"小学科｜历史：时间线 + 因果链","detail":"拿历史教材，遮住目录回忆单元主题；选学校已学过的一节，按“时间—事件—原因—影响”写 4 行；再做学校提纲里的 3–5 道基础题。不买新资料，不啃偏难题。","check":"能按时间顺序说出 1 条因果链；基础题知道错因。"},{"id":"2027-01-09-09","index":9,"start":"20:00","end":"20:10","minutes":10,"subject":"close","subjectName":"收尾","subjectShort":"收尾","title":"收尾：记录、清桌、熄灯","detail":"勾选完成项并补记实际分钟；写一句“明天第一件事”；整理桌面与书包；22:30 前熄灯。","check":"执行板已更新；桌面只剩明天要用的材料；22:30 熄灯。"}],"plannedMinutes":330,"taskCount":9,"examNotes":[]},{"date":"2027-01-10","dateLabel":"1月10日","shortDate":"1/10","weekday":"周日","kind":"study","phase":"第二周 · 综合与查漏","group":"第二周","groupRange":"1/10–1/16","weekId":"w2","theme":"5.6 图象 · 氯 · 第1章回顾","note":"今天 15 分钟晚间回收改为周复盘。若第一周完成度低于 70%，下周初先删减低优先级任务（如 B 级实验、拓展题），不要用熬夜追补。","exercise":"15:50–16:30","tasks":[{"id":"2027-01-10-01","index":1,"start":"08:20","end":"08:30","minutes":10,"subject":"orient","subjectName":"定向","subjectShort":"定向","title":"开机定向：今天只按顺序做","detail":"打开执行板，写下今天最重要的三件事；手机静音放到伸手够不到的地方；用 3 分钟闭卷回想上一次的 3 个关键词，不翻书。","check":"能在 3 分钟内说出今天的第①件事；不边刷消息边开始。"},{"id":"2027-01-10-02","index":2,"start":"08:30","end":"09:35","minutes":65,"subject":"math","subjectName":"数学","subjectShort":"数学","title":"数学｜5.6（一）y=A sin(ωx+φ) 的图象与参数","detail":"① 5 分钟回看 sinx、cosx 的周期和关键五点；② 看一数“函数 y=Asin(ωx+φ) 的图象”或“三角函数 五点法”第 1 集约 30–40 分钟，重点听 A、ω、φ 对图象的影响；③ 5–10 分钟合上视频，用五点法写出 y=2sin(2x+π/3) 的五点或重做视频例题；④ 20–25 分钟做教材 5.6 节末前半基础题 3–4 道；⑤ 5 分钟公式卡：A、T=2π/ω、f=1/T、相位、初相、由图象求参数。若 1/9 小测低于 6/8，先补 20–25 分钟 5.5，再做 2 道 5.6 题即可。","check":"能由 T 求 ω、由最值求 A；能列五点表并画一个周期；3 道基础题至少对 2 道。"},{"id":"2027-01-10-03","index":3,"start":"09:45","end":"11:00","minutes":75,"subject":"physics","subjectName":"物理","subjectShort":"物理","title":"物理｜第2–3章基础回测 + 错题回炉","detail":"25 分钟闭卷做 6 道基础题：2 道运动学（追及/竖直上抛各 1）、2 道受力分析/合成与分解、2 道静态平衡（若 1/9 学了动态，可把其中 1 道换为动态基础）。题源：教材 A 组、学校练习或《教材划重点》基础题，不用新难题。25 分钟订正；15 分钟闭卷重做 2 道最不该错的题；10 分钟写“受力分析—建轴—列方程”方法卡。","check":"基础题至少对 4/6；低于 4 题时，1/11 牛顿课前先用 15–20 分钟回炉静态平衡/正交分解。错题不是只抄答案。"},{"id":"2027-01-10-04","index":4,"start":"11:10","end":"12:20","minutes":70,"subject":"chemistry","subjectName":"化学","subjectShort":"化学","title":"化学｜氯及其化合物：抓 HClO 与 FeCl₃ 两个关键","detail":"① 5 分钟回忆 Na₂O₂ 与水、CO₂ 的反应，写 NaHCO₃ 受热分解；② 看一化儿“氯及其化合物”约 35 分钟；重点：Cl₂ 与 H₂、Na、Fe、H₂O、NaOH；HClO 见光分解；Cl⁻ 检验。实验室制法只在老师强调时记，否则标 B 级留寒假；③ 25 分钟做手册 1/10 的 5 组题（Cl₂ 与 H₂/Na/Fe/NaOH、Cl₂ 与 H₂O、干燥/湿润布条、HClO 分解、Cl⁻ 检验、Fe 在 Cl₂ 中燃烧产物）；④ 10 分钟订正，重点标出 Fe→FeCl₃ 与 HClO 的漂白作用。","check":"4 个核心方程式至少对 3 个；能解释干燥 Cl₂ 不漂白、湿润布条褪色的原因；Cl⁻ 检验答出 AgNO₃+稀硝酸、白色沉淀。"},{"id":"2027-01-10-05","index":5,"start":"14:10","end":"15:10","minutes":60,"subject":"geography","subjectName":"地理","subjectShort":"地理","title":"地理｜第1章回顾：宇宙环境、太阳、地球历史、圈层","detail":"① 5 分钟空白画第 1 章框架；② 25 分钟看教材/地图册：天体系统层次、太阳辐射与太阳活动、地球历史与化石、地球内部/外部圈层；把“太阳大气层—太阳活动—影响”和“地震波—不连续面—圈层”两张图各画一遍；③ 20 分钟做教材章末/学校基础题 6–8 道；④ 10 分钟订正，把错题对应的图再看一遍。","check":"基础题至少 70%；能说出 2 个太阳活动对地球的影响；能指出莫霍面、古登堡面与地球内部圈层；画图不照抄。"},{"id":"2027-01-10-06","index":6,"start":"15:20","end":"15:40","minutes":20,"subject":"language","subjectName":"语文英语","subjectShort":"语英","title":"语言保温｜英语 8′ + 语文 7′ + 练字 5′","detail":"英语：朗读课本 Unit 5 课文 1 段 5 分钟，圈出 3–5 个眼熟高频词；不新增背诵任务；语文：《短歌行》《归园田居（其一）》易错字回滚：遮住原文默写昨天错的句子，再对课本；练字：用正楷抄写今天语文默写句中的 2 句，只求工整，不追求数量。","check":"英语标记了仍不认识的旧词；语文标出易错字；练字 5 分钟不涂改、不赶速度。"},{"id":"2027-01-10-07","index":7,"start":"19:20","end":"19:35","minutes":15,"subject":"review","subjectName":"回收","subjectShort":"回收","title":"周复盘｜第一周完成度 + 2 道高价值错题","detail":"① 看本周执行板的完成分钟与任务数，只记录事实，不评价自己；② 从数学、物理、化学、地理的错题里挑 2 道最有迁移价值的，闭卷重做；③ 写下“下周第一件事”以及需要删掉或顺延的 1 个低优先任务。完成 ≥70% 就是合格周。","check":"完成度已记录；2 道错题能独立重做或明确标出卡点；下周第一件事已写；不因未达 100% 加时。"},{"id":"2027-01-10-08","index":8,"start":"19:40","end":"19:55","minutes":15,"subject":"minor","subjectName":"小学科","subjectShort":"小科","title":"小学科｜生物：教材目录 + 3 个关键词","detail":"拿生物教材，遮住目录回忆本章主题；选学校已学过的一小节，读黑体字和章末小结；合书写 3 个关键词 + 1 个易混点。若学校发了复习提纲或练习，优先用它做 10 分钟基础题；不买新资料、不做难题。","check":"能脱离教材说出 3 个关键词和 1 个易混点；不抄整页笔记。"},{"id":"2027-01-10-09","index":9,"start":"20:00","end":"20:10","minutes":10,"subject":"close","subjectName":"收尾","subjectShort":"收尾","title":"收尾：记录、清桌、熄灯","detail":"勾选完成项并补记实际分钟；写一句“明天第一件事”；整理桌面与书包；22:30 前熄灯。","check":"执行板已更新；桌面只剩明天要用的材料；22:30 熄灯。"}],"plannedMinutes":340,"taskCount":9,"examNotes":[]},{"date":"2027-01-11","dateLabel":"1月11日","shortDate":"1/11","weekday":"周一","kind":"study","phase":"第二周 · 综合与查漏","group":"第二周","groupRange":"1/10–1/16","weekId":"w2","theme":"图象变换 · 牛顿一/三 · 第2章（一）","note":"今天数学、物理、地理都有新内容，化学以默写和练习为主。物理牛三不要只背“大小相等、方向相反”，要会判断“是否作用在两个物体上”。","exercise":"15:50–16:30","tasks":[{"id":"2027-01-11-01","index":1,"start":"08:20","end":"08:30","minutes":10,"subject":"orient","subjectName":"定向","subjectShort":"定向","title":"开机定向：今天只按顺序做","detail":"打开执行板，写下今天最重要的三件事；手机静音放到伸手够不到的地方；用 3 分钟闭卷回想上一次的 3 个关键词，不翻书。","check":"能在 3 分钟内说出今天的第①件事；不边刷消息边开始。"},{"id":"2027-01-11-02","index":2,"start":"08:30","end":"09:35","minutes":65,"subject":"math","subjectName":"数学","subjectShort":"数学","title":"数学｜5.6（二）三角函数图象变换","detail":"① 5 分钟闭卷写 y=Asin(ωx+φ) 的周期、振幅和五点法；② 看一数“三角函数图象变换”或“y=Asin(ωx+φ) 变换”约 30–40 分钟，重点：先平移后伸缩（平移 |φ|）与先伸缩后平移（平移 |φ|/ω）两种顺序；③ 5–10 分钟合上视频，自己画 y=sinx → y=sin(2x+π/3) 的流程，每步写清平移方向与平移量；④ 20–25 分钟做教材 5.6 节末后半或习题 A 组 4 道；⑤ 5 分钟易错卡。","check":"能说清两种变换顺序及各自平移量；4 道基础题至少对 3 题；不把“先伸缩后平移”的平移量写成 φ。"},{"id":"2027-01-11-03","index":3,"start":"09:45","end":"11:05","minutes":80,"subject":"physics","subjectName":"物理","subjectShort":"物理","title":"物理｜牛顿第一定律 + 牛顿第三定律","detail":"① 5 分钟先看教材 4.1、4.3 的标题与黑体结论，写下“力与运动关系要解决的问题”；② 看北大学长跳跳 2022“牛顿第一定律”1 节约 30–40 分钟，暂停回答：为什么力不是维持运动的原因？惯性由什么决定？③ 做 3 个概念判断（惯性不是力、质量是惯性唯一量度、没有力物体就静止是错的），当堂核对；④ 20 分钟看教材 4.3 +《教材划重点》，做 3 道牛三题，并画表区分“作用力与反作用力”和“一对平衡力”；⑤ 5 分钟口述三定律各自解决什么问题。","check":"能解释惯性不是力、质量是惯性大小的唯一量度；能举 3 对作用力—反作用力；能说出作用反作用（异物、同性质、同时）与平衡力（同物、可不同性质）的区别。"},{"id":"2027-01-11-04","index":4,"start":"11:15","end":"12:10","minutes":55,"subject":"chemistry","subjectName":"化学","subjectShort":"化学","title":"化学｜钠、氯方程式闭卷默写 + 基础练习","detail":"① 10 分钟闭卷默写 8 条：Na+O₂（常温）、Na+O₂（加热）、Na+H₂O、Na₂O₂+H₂O、NaHCO₃△、Cl₂+H₂、Cl₂+Fe、Cl₂+NaOH；写后用红笔改；② 25 分钟做教材/《教材划重点》钠氯基础题 8–10 道，或手册 1/11 的 6 道判断/简答；③ 15 分钟订正，把错误分到“方程式/现象/除杂/检验”；④ 5 分钟闭卷说出 Na₂CO₃ 与 NaHCO₃ 的两个区别。","check":"8 条方程式至少对 7 条；基础练习正确率≥80%；若不到 7 条，1/12 前 20 分钟只重默错式，铁的第一节压缩为“必会反应+颜色”。"},{"id":"2027-01-11-05","index":5,"start":"14:10","end":"15:10","minutes":60,"subject":"geography","subjectName":"地理","subjectShort":"地理","title":"地理｜第2章（一）大气组成、垂直分层与受热过程","detail":"① 5 分钟空白写大气垂直分层及温度变化；② 25 分钟看教材/地图册/划重点：2.1 大气组成与垂直分层；2.2 大气受热过程（太阳辐射→地面→大气→大气逆辐射），边看边画箭头图；若图看不顺，可只看一地er 对应短视频 10–15 分钟替换等量阅读；③ 20 分钟做 6–8 道基础题；④ 10 分钟订正，合书画出“太阳暖大地、大地暖大气、大气还大地”并解释昼夜温差。","check":"基础题至少 70%；能脱稿画受热过程图并说出对流层/平流层的主要特征；能把“阴天昼夜温差小”讲清楚。"},{"id":"2027-01-11-06","index":6,"start":"15:20","end":"15:40","minutes":20,"subject":"language","subjectName":"语文英语","subjectShort":"语英","title":"语言保温｜英语 8′ + 语文 7′ + 练字 5′","detail":"英语：回滚 Unit 1–3 上半已学旧词随机 20 个，中文→英文自测；不背新单元新词；语文：《梦游天姥吟留别》《登高》高频句，背完默写；重点看“霓为衣兮风为马、安能摧眉折腰事权贵、无边落木萧萧下、潦倒新停浊酒杯”等；练字：用正楷抄写今天语文默写句中的 2 句，只求工整，不追求数量。","check":"英语标记了仍不认识的旧词；语文标出易错字；练字 5 分钟不涂改、不赶速度。"},{"id":"2027-01-11-07","index":7,"start":"19:20","end":"19:35","minutes":15,"subject":"review","subjectName":"回收","subjectShort":"回收","title":"晚间回收｜化学方程式 + 物理概念","detail":"5 分钟闭卷复测 Na/Cl 8 条方程式，只重写错式；10 分钟口头回答 3 个问题：惯性由什么决定？作用力与反作用力为什么不能抵消？平衡力与作用反作用力的区别是什么？","check":"错式已订正；三个物理概念能用自己的话说清；不翻书时能说出至少 2 个区别。"},{"id":"2027-01-11-08","index":8,"start":"19:40","end":"19:55","minutes":15,"subject":"minor","subjectName":"小学科","subjectShort":"小科","title":"小学科｜政治：教材目录 + 核心概念","detail":"拿政治教材，遮住目录回忆单元主题；选学校已学过的一节，读黑体字和探究结论；合书写 3 个关键词 + 1 个易混点。若学校发了复习提纲或练习，优先做其中基础选择题；不新增资料。","check":"能说出 3 个关键词；能区分 1 组易混概念；不整段抄书。"},{"id":"2027-01-11-09","index":9,"start":"20:00","end":"20:10","minutes":10,"subject":"close","subjectName":"收尾","subjectShort":"收尾","title":"收尾：记录、清桌、熄灯","detail":"勾选完成项并补记实际分钟；写一句“明天第一件事”；整理桌面与书包；22:30 前熄灯。","check":"执行板已更新；桌面只剩明天要用的材料；22:30 熄灯。"}],"plannedMinutes":330,"taskCount":9,"examNotes":[]},{"date":"2027-01-12","dateLabel":"1月12日","shortDate":"1/12","weekday":"周二","kind":"study","phase":"第二周 · 综合与查漏","group":"第二周","groupRange":"1/10–1/16","weekId":"w2","theme":"牛顿二 · 铁（一）· 第2章（二）","note":"今天内容量约 5 小时 45 分，是本轮较重的一天。若时间不够，按优先级：数学 5.6 练习 \u003e 物理牛二 2 题 \u003e 化学铁 5 组题 \u003e 地理；地理可只画热力环流图，题留到 1/13 开头。","exercise":"15:50–16:30","tasks":[{"id":"2027-01-12-01","index":1,"start":"08:20","end":"08:30","minutes":10,"subject":"orient","subjectName":"定向","subjectShort":"定向","title":"开机定向：今天只按顺序做","detail":"打开执行板，写下今天最重要的三件事；手机静音放到伸手够不到的地方；用 3 分钟闭卷回想上一次的 3 个关键词，不翻书。","check":"能在 3 分钟内说出今天的第①件事；不边刷消息边开始。"},{"id":"2027-01-12-02","index":2,"start":"08:30","end":"09:30","minutes":60,"subject":"math","subjectName":"数学","subjectShort":"数学","title":"数学｜5.6 巩固练习与错题回测","detail":"① 5 分钟回看变换流程与易错点；② 35 分钟做教材习题 5.6 A 组或《教材划重点》5.6 基础题 8–10 道，尽量覆盖求周期/振幅、五点法作图、图象变换、由图象求参数；③ 15 分钟订正，区分“ω 算错、平移量用错、φ 求错、图象读错”；④ 5 分钟把最易错的 2 点写成公式卡。","check":"基础题正确率至少 80%；低于 70% 则 1/13 先花 15–20 分钟补 5.6，再学 5.7；若仍不稳，5.7 只做教材例题+2 道基础题。"},{"id":"2027-01-12-03","index":3,"start":"09:40","end":"11:00","minutes":80,"subject":"physics","subjectName":"物理","subjectShort":"物理","title":"物理｜牛顿第二定律：F合 = ma","detail":"搜“北大学长跳跳 2022 牛顿第二定律”1 节约 40–45 分钟。暂停记：F 指合力；a 与 F合 同向、同时；单位 N、kg、m/s²；先用受力分析求合力，再列 F合=ma，最后接运动学。看完立即做 2 道单对象基础题：水平面上受拉/推且有摩擦；竖直方向受重力与拉力（或只受重力）。只做单对象，不碰连接体。","check":"2 道题都有“受力图→求合力→F合=ma”的完整过程，至少 1 道独立做对、另一道订正后能重做；能说出 F 是合力而不是某一个力。"},{"id":"2027-01-12-04","index":4,"start":"11:10","end":"12:25","minutes":75,"subject":"chemistry","subjectName":"化学","subjectShort":"化学","title":"化学｜铁（一）：单质、氧化物、氢氧化物","detail":"铁是新内容，第一遍不跳。① 5 分钟回忆 Cl₂ 与 Fe 的方程式、Na₂O₂ 与 CO₂；② 看一化儿“铁及其化合物”第一部分约 35 分钟，暂停仿写：Fe 与 O₂、Cl₂、稀盐酸、CuSO₄、水蒸气；Fe(OH)₂ 被氧化；Fe(OH)₃ 受热分解；③ 25 分钟做手册 1/12 的 5 组题；④ 15 分钟订正，重点检查 Fe₃O₄ 与盐酸的系数、Fe(OH)₂ 氧化方程配平；⑤ 颜色速记。","check":"5 个单质反应至少对 4 个；能写 Fe(OH)₂ 氧化、Fe(OH)₃ 分解；记住 Fe²⁺ 浅绿、Fe³⁺ 棕黄、Fe(OH)₂ 白→灰绿→红褐、Fe₂O₃ 红棕、Fe₃O₄ 黑。"},{"id":"2027-01-12-05","index":5,"start":"14:10","end":"15:10","minutes":60,"subject":"geography","subjectName":"地理","subjectShort":"地理","title":"地理｜第2章（二）热力环流与风","detail":"① 5 分钟空白写热力环流形成顺序：冷热不均→垂直运动→水平气压差→水平运动；② 25 分钟看教材/地图册：热力环流示意图、等压面弯曲、海陆风/山谷风/城市热岛，以及风的受力（水平气压梯度力、地转偏向力、摩擦力）；③ 20 分钟做 6–8 道基础题；④ 10 分钟合书画热力环流与等压面，并解释“为什么近地面风由高压吹向低压”。","check":"基础题至少 70%；能独立画热力环流并标出高低压；能说出高空与近地面等压面弯曲方向相反；不把“热力环流”背成结论。"},{"id":"2027-01-12-06","index":6,"start":"15:20","end":"15:40","minutes":20,"subject":"language","subjectName":"语文英语","subjectShort":"语英","title":"语言保温｜英语 8′ + 语文 7′ + 练字 5′","detail":"英语：朗读课本 Unit 4 课文 1 段 5 分钟，圈出 3–5 个眼熟词；不新增背诵任务；语文：《梦游天姥吟留别》《登高》错字回滚：遮住原文默写昨天错的句子，再对课本；练字：用正楷抄写今天语文默写句中的 2 句，只求工整，不追求数量。","check":"英语标记了仍不认识的旧词；语文标出易错字；练字 5 分钟不涂改、不赶速度。"},{"id":"2027-01-12-07","index":7,"start":"19:20","end":"19:35","minutes":15,"subject":"review","subjectName":"回收","subjectShort":"回收","title":"晚间回收｜数学 5.6 错题","detail":"从 1/10–1/12 的 5.6 错题中挑 1 道图象变换题、1 道求参数题，闭卷重做；仍错就写“触发点”：先伸缩后平移要除 ω，五点法先令整体角取 0,π/2,π,3π/2,2π。","check":"2 道题能独立重做，或明确知道错在周期、平移量还是五点对应。"},{"id":"2027-01-12-08","index":8,"start":"19:40","end":"19:55","minutes":15,"subject":"minor","subjectName":"小学科","subjectShort":"小科","title":"小学科｜历史：时间线 + 因果链","detail":"拿历史教材，遮住目录回忆单元主题；选学校已学过的一节，按“时间—事件—原因—影响”写 4 行；再做学校提纲里的 3–5 道基础题。不买新资料，不啃偏难题。","check":"能按时间顺序说出 1 条因果链；基础题知道错因。"},{"id":"2027-01-12-09","index":9,"start":"20:00","end":"20:10","minutes":10,"subject":"close","subjectName":"收尾","subjectShort":"收尾","title":"收尾：记录、清桌、熄灯","detail":"勾选完成项并补记实际分钟；写一句“明天第一件事”；整理桌面与书包；22:30 前熄灯。","check":"执行板已更新；桌面只剩明天要用的材料；22:30 熄灯。"}],"plannedMinutes":345,"taskCount":9,"examNotes":[]},{"date":"2027-01-13","dateLabel":"1月13日","shortDate":"1/13","weekday":"周三","kind":"study","phase":"第二周 · 综合与查漏","group":"第二周","groupRange":"1/10–1/16","weekId":"w2","theme":"5.7 应用 · 铁（二）· 第3章","note":"今天有四科但只有数学、化学两个新视频。地理第3章以图和基础题为主；如果时间不够，先保水循环图，再保海水性质。","exercise":"15:50–16:30","tasks":[{"id":"2027-01-13-01","index":1,"start":"08:20","end":"08:30","minutes":10,"subject":"orient","subjectName":"定向","subjectShort":"定向","title":"开机定向：今天只按顺序做","detail":"打开执行板，写下今天最重要的三件事；手机静音放到伸手够不到的地方；用 3 分钟闭卷回想上一次的 3 个关键词，不翻书。","check":"能在 3 分钟内说出今天的第①件事；不边刷消息边开始。"},{"id":"2027-01-13-02","index":2,"start":"08:30","end":"09:35","minutes":65,"subject":"math","subjectName":"数学","subjectShort":"数学","title":"数学｜5.7 三角函数的应用","detail":"① 5 分钟写 T=2π/ω、A、相位、初相，回忆由图求参数；② 看一数“三角函数的应用”或“三角函数模型”约 30–40 分钟，重点从实际情境/图象中提取最值、周期和初相；③ 5–10 分钟合上视频，把例题中的量对应到 A、ω、φ；④ 20–25 分钟做教材 5.7 节末基础题 2–3 道；⑤ 5 分钟模型卡：审题→设 y=Asin(ωx+φ)+b→由最值求 A、b→由周期求 ω→由特殊点求 φ→检验→回答实际量。","check":"能独立完成 2 道基础应用/图象建模题；能说清 A=(M−m)/2、b=(M+m)/2、ω=2π/T 分别对应什么；复杂情境题本轮不做。"},{"id":"2027-01-13-03","index":3,"start":"09:45","end":"10:55","minutes":70,"subject":"physics","subjectName":"物理","subjectShort":"物理","title":"物理｜牛顿第二定律基础练习（单对象）","detail":"① 5 分钟复习牛二解题流程：研究对象→受力图→建轴/求合力→F合=ma→运动学；② 30 分钟闭卷做《教材划重点》或教材 A 组 4 道基础题，只做单对象：水平受拉/推且有摩擦、竖直方向受力、刹车或匀加速；不做连接体、传送带和斜面综合；③ 20 分钟订正，标出“漏力、F 不是合力、a 方向错、单位错”；④ 10 分钟重做 1 道错题；⑤ 5 分钟写“牛二易错 3 条”。","check":"4 题至少对 3 题；每题能画出受力图并说明合力方向；若不到 2 题正确，1/14 的小测照常参加，但只订正基础题，不碰新题。"},{"id":"2027-01-13-04","index":4,"start":"11:05","end":"12:20","minutes":75,"subject":"chemistry","subjectName":"化学","subjectShort":"化学","title":"化学｜铁（二）：Fe²⁺/Fe³⁺ 转化与检验","detail":"① 5 分钟回忆 Fe 与 Cl₂、Fe 与盐酸、Fe(OH)₂ 氧化的方程式，说出 Fe²⁺、Fe³⁺ 溶液颜色；② 看一化儿铁盐与 Fe²⁺/Fe³⁺ 转化部分约 35 分钟，重点：Fe²⁺ 被 Cl₂ 氧化、Fe³⁺ 被 Fe/Cu 还原、KSCN 检验 Fe³⁺、Fe²⁺ 的间接检验；③ 25 分钟做手册 1/13 的 5 组题；④ 15 分钟订正，重点区分氧化剂/还原剂与转化方向，记住 Fe(OH)₂ 颜色变化。","check":"FeCl₂+Cl₂、FeCl₃+Fe、FeCl₃+Cu 至少写对 2 个；两种 Fe²⁺ 检验方案能说清；颜色和 Fe(OH)₂ 变化全对。"},{"id":"2027-01-13-05","index":5,"start":"14:10","end":"15:10","minutes":60,"subject":"geography","subjectName":"地理","subjectShort":"地理","title":"地理｜第3章回顾：水循环、海水性质与运动","detail":"① 5 分钟空白写水循环环节/类型、海水性质、海水运动；② 20 分钟看教材/地图册：水循环示意图、海水温度/盐度/密度的影响因素、波浪/潮汐/洋流；③ 25 分钟做 8 道基础题；④ 10 分钟订正，并画一张水循环简图，标出蒸发、水汽输送、降水、地表/地下径流、下渗；说出人类可以影响哪些环节。","check":"基础题至少 70%；能画出水循环主要环节；能说出 2 个影响盐度的因素；能区分波浪、潮汐、洋流。"},{"id":"2027-01-13-06","index":6,"start":"15:20","end":"15:40","minutes":20,"subject":"language","subjectName":"语文英语","subjectShort":"语英","title":"语言保温｜英语 8′ + 语文 7′ + 练字 5′","detail":"英语：回滚 Unit 1–3 上半旧词随机 20 个，中文→英文自测；只标仍不熟的词；语文：《琵琶行》高频段，重点看“同是天涯沦落人，相逢何必曾相识”“大弦嘈嘈如急雨，小弦切切如私语”“此时无声胜有声”等；背完默写易错句；练字：用正楷抄写今天语文默写句中的 2 句，只求工整，不追求数量。","check":"英语标记了仍不认识的旧词；语文标出易错字；练字 5 分钟不涂改、不赶速度。"},{"id":"2027-01-13-07","index":7,"start":"19:20","end":"19:35","minutes":15,"subject":"review","subjectName":"回收","subjectShort":"回收","title":"晚间回收｜物理牛二错题","detail":"从今天牛二题中挑 1 道错题，闭卷重做；口述牛顿第一、第三定律与牛二各自的关键词；仍不熟的点写进 1/14 小测前提醒。","check":"至少 1 道错题能重做；能说出“F合=ma 中 F 是合力、a 与 F合 同向”。"},{"id":"2027-01-13-08","index":8,"start":"19:40","end":"19:55","minutes":15,"subject":"minor","subjectName":"小学科","subjectShort":"小科","title":"小学科｜生物：教材目录 + 3 个关键词","detail":"拿生物教材，遮住目录回忆本章主题；选学校已学过的一小节，读黑体字和章末小结；合书写 3 个关键词 + 1 个易混点。若学校发了复习提纲或练习，优先用它做 10 分钟基础题；不买新资料、不做难题。","check":"能脱离教材说出 3 个关键词和 1 个易混点；不抄整页笔记。"},{"id":"2027-01-13-09","index":9,"start":"20:00","end":"20:10","minutes":10,"subject":"close","subjectName":"收尾","subjectShort":"收尾","title":"收尾：记录、清桌、熄灯","detail":"勾选完成项并补记实际分钟；写一句“明天第一件事”；整理桌面与书包；22:30 前熄灯。","check":"执行板已更新；桌面只剩明天要用的材料；22:30 熄灯。"}],"plannedMinutes":340,"taskCount":9,"examNotes":[]},{"date":"2027-01-14","dateLabel":"1月14日","shortDate":"1/14","weekday":"周四","kind":"study","phase":"第二周 · 综合与查漏","group":"第二周","groupRange":"1/10–1/16","weekId":"w2","theme":"第五章混合 · 物理/化学基础测 · 灾害","note":"今天两个小测，目标是“查漏”不是“证明自己”。如果分数低，先看是哪一类基础题错，不要用新难题掩盖；晚上按 22:30 熄灯。","exercise":"15:50–16:30","tasks":[{"id":"2027-01-14-01","index":1,"start":"08:20","end":"08:30","minutes":10,"subject":"orient","subjectName":"定向","subjectShort":"定向","title":"开机定向：今天只按顺序做","detail":"打开执行板，写下今天最重要的三件事；手机静音放到伸手够不到的地方；用 3 分钟闭卷回想上一次的 3 个关键词，不翻书。","check":"能在 3 分钟内说出今天的第①件事；不边刷消息边开始。"},{"id":"2027-01-14-02","index":2,"start":"08:30","end":"09:35","minutes":65,"subject":"math","subjectName":"数学","subjectShort":"数学","title":"数学｜第五章章节地图 + 混合基础练习","detail":"① 10 分钟空白列 5.1–5.7 标题和每节核心，写不出的先标记；② 40 分钟闭卷做教材复习题 5 的 A 组或一数第五章基础练习 8–10 题，覆盖图象、性质、诱导、和差/二倍角、辅助角、A sin(ωx+φ)、简单应用；③ 10 分钟订正，只重做错题，标出主要原因；④ 5 分钟把错误最集中的 2 个知识点写成 1/15 章测前提醒。","check":"章节地图能基本补全；混合基础题正确率至少 75%–80%；低于 70% 仍按计划参加 1/15 章测，但 1/16 把订正当作首要任务，不因低分加做难题。"},{"id":"2027-01-14-03","index":3,"start":"09:45","end":"11:00","minutes":75,"subject":"physics","subjectName":"物理","subjectShort":"物理","title":"物理｜牛顿定律基础小测（25′）+ 订正","detail":"① 25 分钟闭卷做 6 题基础小测：2 题牛一/惯性、2 题牛三/平衡力与作用反作用力、2 题牛二单对象（可用学校练习/《教材划重点》基础题或错题重组；不涉及连接体、传送带）；② 30 分钟订正，每道错题写出“错因 + 正确第一步”；③ 10 分钟把仍不懂的 2–3 个问题写进活页本；④ 10 分钟整理今天的错题卡，不在晚上加题。","check":"基础题至少 4/6；低于 4 题时，1/15 的物理回炉只做错题和基础题，不碰难题。把“牛三 vs 平衡力”“F合=ma”等易混点写清。"},{"id":"2027-01-14-04","index":4,"start":"11:10","end":"12:10","minutes":60,"subject":"chemistry","subjectName":"化学","subjectShort":"化学","title":"化学｜物质的量 + 钠氯铁综合小测（30′）+ 订正","detail":"① 30 分钟闭卷综合小测：范围=物质的量四公式/溶液配制 3 个误差/钠氯铁核心方程式与转化；题源优先学校期末练习或《教材划重点》章末基础题，也可按手册 1/14 的方案（10 条核心方程式 + 1/8 错题重做 + 10 道概念选择）；② 20 分钟对答案订正，计算题查到出错步骤；③ 10 分钟归类，列出 1/15 要复做的 5–8 道题。","check":"基础部分≥80% 为过关；\u003c75% 时，1/15 不碰综合难题，先把公式和核心方程式补到能闭卷默写，再做错题。"},{"id":"2027-01-14-05","index":5,"start":"14:10","end":"15:10","minutes":60,"subject":"geography","subjectName":"地理","subjectShort":"地理","title":"地理｜第6章（一）气象灾害与地质灾害","detail":"搜“一地er 气象灾害 地质灾害”或“一地er 自然灾害”，看 1 节约 30–35 分钟。暂停记：气象灾害（干旱、洪涝、台风、寒潮）与地质灾害（地震、滑坡、泥石流）的分布、成因、危害；对照地图册看我国主要灾害分布。立即做教材 6.1–6.2 节末基础题/填充图册 4 题，把每种灾害写成“分布—成因—危害—避灾”一行。","check":"能区分气象灾害与地质灾害；能说出至少 2 种灾害的分布和成因；4 题至少对 3 题或订正后能复述。"},{"id":"2027-01-14-06","index":6,"start":"15:20","end":"15:40","minutes":20,"subject":"language","subjectName":"语文英语","subjectShort":"语英","title":"语言保温｜英语 8′ + 语文 7′ + 练字 5′","detail":"英语：朗读课本 Unit 5 课文 1 段 5 分钟，圈出 3–5 个眼熟高频词；不新增背诵任务；语文：《琵琶行》错字回滚：遮住原文写昨天错的句子；仍错字各写 3 遍；练字：用正楷抄写今天语文默写句中的 2 句，只求工整，不追求数量。","check":"英语标记了仍不认识的旧词；语文标出易错字；练字 5 分钟不涂改、不赶速度。"},{"id":"2027-01-14-07","index":7,"start":"19:20","end":"19:35","minutes":15,"subject":"review","subjectName":"回收","subjectShort":"回收","title":"晚间回收｜化学综合小测错题","detail":"从 1/14 化学综合小测中挑 1 道计算题和 1 道方程式题，遮住答案重做；把 1/15 要复做的 5–8 道题列成清单。","check":"2 道错题能重做或明确标记卡点；清单已列，不把整张卷子重新抄一遍。"},{"id":"2027-01-14-08","index":8,"start":"19:40","end":"19:55","minutes":15,"subject":"minor","subjectName":"小学科","subjectShort":"小科","title":"小学科｜政治：教材目录 + 核心概念","detail":"拿政治教材，遮住目录回忆单元主题；选学校已学过的一节，读黑体字和探究结论；合书写 3 个关键词 + 1 个易混点。若学校发了复习提纲或练习，优先做其中基础选择题；不新增资料。","check":"能说出 3 个关键词；能区分 1 组易混概念；不整段抄书。"},{"id":"2027-01-14-09","index":9,"start":"20:00","end":"20:10","minutes":10,"subject":"close","subjectName":"收尾","subjectShort":"收尾","title":"收尾：记录、清桌、熄灯","detail":"勾选完成项并补记实际分钟；写一句“明天第一件事”；整理桌面与书包；22:30 前熄灯。","check":"执行板已更新；桌面只剩明天要用的材料；22:30 熄灯。"}],"plannedMinutes":330,"taskCount":9,"examNotes":[]},{"date":"2027-01-15","dateLabel":"1月15日","shortDate":"1/15","weekday":"周五","kind":"study","phase":"第二周 · 综合与查漏","group":"第二周","groupRange":"1/10–1/16","weekId":"w2","theme":"第五章章测 · 防灾/GIS · 必拿分地图","note":"今天数学章测 + 物理/化学回炉 + 地理新视频，任务约 5 小时 05 分。数学章测低分也不加时，1/16 集中订正比今晚硬啃更有效。","exercise":"15:50–16:30","tasks":[{"id":"2027-01-15-01","index":1,"start":"08:20","end":"08:30","minutes":10,"subject":"orient","subjectName":"定向","subjectShort":"定向","title":"开机定向：今天只按顺序做","detail":"打开执行板，写下今天最重要的三件事；手机静音放到伸手够不到的地方；用 3 分钟闭卷回想上一次的 3 个关键词，不翻书。","check":"能在 3 分钟内说出今天的第①件事；不边刷消息边开始。"},{"id":"2027-01-15-02","index":2,"start":"08:30","end":"09:25","minutes":55,"subject":"math","subjectName":"数学","subjectShort":"数学","title":"数学｜第五章章测（45′）+ 快速批改","detail":"① 45 分钟闭卷限时章测：优先用一数第五章配套章测、学校单元卷或《教材划重点》第五章章测；若都没有，用教材复习题 5 的 A 组基础题挑 45 分钟题量并补 1–2 道 A sin(ωx+φ) 题。只用一套，不叠加多套。② 10 分钟快速批改、算分、标错题题号；不马上翻书重看整章，错题留到 1/16 集中处理。","check":"记录章测得分 ______ / 满分 ______、用时 ______、错题数 ______；基础题正确率 70% 以上说明本轮重点基本达成；低于 70% 只说明 1/16 要补漏，不给自己贴标签。"},{"id":"2027-01-15-03","index":3,"start":"09:35","end":"10:35","minutes":60,"subject":"physics","subjectName":"物理","subjectShort":"物理","title":"物理｜必拿分地图 + 6 道错题回炉 + 实验基础","detail":"① 5 分钟空白画“物理必拿分地图”：匀变速三式、竖直上抛、追及临界、受力分析顺序、合成/正交分解、静态/动态平衡条件、牛一/牛三/牛二；② 30 分钟闭卷重做 6 道精选错题：运动学 2、受力/平衡 2、牛顿定律 2；③ 15 分钟核对，每道只写错因和触发点；④ 10 分钟实验基础回看：教材“探究小车速度随时间变化”“探究加速度与力、质量的关系”，记打点计时器、纸带求速度/加速度、控制变量法。实验未确认是否考，但这 10 分钟是基础保险。","check":"地图能补到 80%；6 题至少 4 题正确；能说出两个实验的目的、关键测量量和控制变量；错题不抄整题。"},{"id":"2027-01-15-04","index":4,"start":"10:45","end":"11:45","minutes":60,"subject":"chemistry","subjectName":"化学","subjectShort":"化学","title":"化学｜综合查漏：公式框架 + 错题复做","detail":"① 10 分钟闭卷画“物质的量”中转图：N、m、V（STP 气体）、c 各通过什么公式到 n；默写 15 条 Na/Cl/Fe 核心方程式；② 25 分钟从 1/8、1/11、1/14 及每日错题中复做 6 道：物质的量 2、钠氯 2、铁 2，换数或换问法；③ 15 分钟回看教材黑体结论、错过的实验图/现象和《教材划重点》易错辨析；④ 10 分钟写“考前最怕忘的 5 件事”。","check":"框架能 80% 以上闭卷画出；15 条核心方程式至少对 12 条；6 道错题复做至少对 5 道。"},{"id":"2027-01-15-05","index":5,"start":"14:10","end":"15:10","minutes":60,"subject":"geography","subjectName":"地理","subjectShort":"地理","title":"地理｜第6章（二）防灾减灾与地理信息技术","detail":"搜“一地er 防灾减灾 地理信息技术”或“一地er 地理信息技术”，看 1 节约 30–35 分钟。暂停记：防灾减灾措施（监测预警、工程/生物措施、应急预案、个人避险）；RS（遥感）、GNSS（卫星导航）、GIS（地理信息系统）各自功能与在灾害中的应用。立即做教材 6.3–6.4 节末/填充图册 4 题，并把 RS/GNSS/GIS 用一句话区分。","check":"能说出至少 3 条防灾减灾措施；能区分 RS、GNSS、GIS 的功能并各举 1 个应用；4 题至少对 3 题或订正后能复述。"},{"id":"2027-01-15-06","index":6,"start":"15:20","end":"15:40","minutes":20,"subject":"language","subjectName":"语文英语","subjectShort":"语英","title":"语言保温｜英语 8′ + 语文 7′ + 练字 5′","detail":"英语：回滚 Welcome–Unit 3 上半旧词随机 20 个，中文→英文自测；只标仍不熟的词；语文：《念奴娇·赤壁怀古》《永遇乐·京口北固亭怀古》高频句，背完默写；重点看“乱石穿空、惊涛拍岸、羽扇纶巾、金戈铁马、气吞万里如虎、廉颇老矣”等；练字：用正楷抄写今天语文默写句中的 2 句，只求工整，不追求数量。","check":"英语标记了仍不认识的旧词；语文标出易错字；练字 5 分钟不涂改、不赶速度。"},{"id":"2027-01-15-07","index":7,"start":"19:20","end":"19:35","minutes":15,"subject":"review","subjectName":"回收","subjectShort":"回收","title":"晚间回收｜数学章测错题归类（不订正）","detail":"只把下午章测的错题按知识点归类：图象/性质、恒等变换、5.6 变换、5.7 应用、计算失误；标出最该先订正的 3 题，明天第一件事就是章测订正。","check":"3 类以内错因已归好；没有提前翻书抄答案；知道 1/16 第一件事是章测订正。"},{"id":"2027-01-15-08","index":8,"start":"19:40","end":"19:55","minutes":15,"subject":"minor","subjectName":"小学科","subjectShort":"小科","title":"小学科｜历史：时间线 + 因果链","detail":"拿历史教材，遮住目录回忆单元主题；选学校已学过的一节，按“时间—事件—原因—影响”写 4 行；再做学校提纲里的 3–5 道基础题。不买新资料，不啃偏难题。","check":"能按时间顺序说出 1 条因果链；基础题知道错因。"},{"id":"2027-01-15-09","index":9,"start":"20:00","end":"20:10","minutes":10,"subject":"close","subjectName":"收尾","subjectShort":"收尾","title":"收尾：记录、清桌、熄灯","detail":"勾选完成项并补记实际分钟；写一句“明天第一件事”；整理桌面与书包；22:30 前熄灯。","check":"执行板已更新；桌面只剩明天要用的材料；22:30 熄灯。"}],"plannedMinutes":305,"taskCount":9,"examNotes":[]},{"date":"2027-01-16","dateLabel":"1月16日","shortDate":"1/16","weekday":"周六","kind":"study","phase":"第二周 · 综合与查漏","group":"第二周","groupRange":"1/10–1/16","weekId":"w2","theme":"错题收口 · 全册保温","note":"今天只做收口，不开始新内容。晚间把执行板导出备份一次；明天 1/17 减量到 2 小时 30 分钟，下午不排学习，核对考场和考试物品。","exercise":"15:50–16:30","tasks":[{"id":"2027-01-16-01","index":1,"start":"08:20","end":"08:30","minutes":10,"subject":"orient","subjectName":"定向","subjectShort":"定向","title":"开机定向：今天只按顺序做","detail":"打开执行板，写下今天最重要的三件事；手机静音放到伸手够不到的地方；用 3 分钟闭卷回想上一次的 3 个关键词，不翻书。","check":"能在 3 分钟内说出今天的第①件事；不边刷消息边开始。"},{"id":"2027-01-16-02","index":2,"start":"08:30","end":"09:35","minutes":65,"subject":"math","subjectName":"数学","subjectShort":"数学","title":"数学｜章测订正 + 同类变式 + 公式卡终检","detail":"① 35 分钟章测订正：每道错题从空白纸重做，不看答案；写完再对照，必须写“上次错因 + 正确触发点”；② 15 分钟同类变式：只挑重复出错或基础题出错的知识点，各做 1–2 道教材例题/节末基础题；③ 10 分钟公式卡终检：闭卷抽查 5.4.3 性质、和差公式、二倍角、辅助角、A sin(ωx+φ) 参数与变换顺序；错一条回该公式卡重写一遍；④ 5 分钟把仍不懂的 2–3 个问题写在活页本上，考后问老师。","check":"章测错题能独立重做；核心公式卡完成；留下 2–3 个明确问题；不追偏难怪题。"},{"id":"2027-01-16-03","index":3,"start":"09:45","end":"10:50","minutes":65,"subject":"physics","subjectName":"物理","subjectShort":"物理","title":"物理｜考前回看：公式、实验与易错清单","detail":"① 10 分钟闭卷写力学公式与条件（匀变速、竖直上抛、受力分析顺序、平衡条件、牛一/二/三）；② 15 分钟看实验要点：打点计时器、纸带求 v/a、探究 a 与 F/m 的控制变量；③ 25 分钟只重做 2–3 道最难题或最不该错的旧错题；④ 15 分钟写“物理易错 8 条”：漏力/多力、刹车时间、竖直上抛符号、建轴、F合 才用 ma、牛三与平衡力、单位、实验注意事项。","check":"能合书写出核心公式与条件；能口述 2 个实验的关键点；易错清单不少于 6 条；不做新卷。"},{"id":"2027-01-16-04","index":4,"start":"11:00","end":"11:50","minutes":50,"subject":"chemistry","subjectName":"化学","subjectShort":"化学","title":"化学｜考前清单 + 最后一次基础混合","detail":"① 10 分钟白纸清单：N_A 数值与单位、四个公式及条件、溶液配制步骤、Na/Cl/Fe 各 3 个必会方程式、3 个颜色现象；红笔补漏；② 20 分钟混合基础题：从 1/8 小测错题中重做 2 道 + 教材/学校基础题 8 道（选择/填空为主），不碰压轴；③ 15 分钟订正，只看错因和对应规则；把仍含糊的 2–3 点写在便签上，交给 1/17 轻量回顾；④ 5 分钟准备考试包（按学校要求）。","check":"混合基础题正确率≥80%；能闭卷写出 4 个公式、至少 8 条核心方程式；低于此，1/17 化学只回看清单，不做新题。"},{"id":"2027-01-16-05","index":5,"start":"14:10","end":"15:10","minutes":60,"subject":"geography","subjectName":"地理","subjectShort":"地理","title":"地理｜全册读图综合：基础题 + 答题模板","detail":"① 10 分钟复盘读图步骤：图名→图例→比例尺/方向→区域定位→设问关键词；② 30 分钟闭卷做 10 道综合基础题（选择+地图/图像题+1 道简答），覆盖地貌、植被、土壤、自然灾害与地理信息技术，兼顾前三章；③ 10 分钟订正；④ 10 分钟整理 4 条答题模板：地貌成因、气候/大气、水循环/海水、灾害与措施；每条只写关键词，不抄长段。","check":"10 题至少对 7 题；能说出至少 3 条答题模板；错误归为“图例/定位/概念/角度漏/术语”中的一类。"},{"id":"2027-01-16-06","index":6,"start":"15:20","end":"15:40","minutes":20,"subject":"language","subjectName":"语文英语","subjectShort":"语英","title":"语言保温｜英语 8′ + 语文 7′ + 练字 5′","detail":"英语：朗读课本 Unit 4/5 中任选 1 段 5 分钟，圈出眼熟高频词；不新增背诵任务；语文：《声声慢》高频句 + 本周易错句回滚，重点看“寻寻觅觅、冷冷清清、凄凄惨惨戚戚”“梧桐更兼细雨、点点滴滴”“怎一个愁字了得”等；练字：用正楷抄写今天语文默写句中的 2 句，只求工整，不追求数量。","check":"英语标记了仍不认识的旧词；语文标出易错字；练字 5 分钟不涂改、不赶速度。"},{"id":"2027-01-16-07","index":7,"start":"19:20","end":"19:35","minutes":15,"subject":"review","subjectName":"回收","subjectShort":"回收","title":"周复盘｜第三周完成度 + 1/17 只看清单","detail":"① 看本周完成分钟与任务数，完成≥70% 即合格；② 把仍不稳的 2–3 个点写成“1/17 只看不练清单”：数学公式/易错、物理必拿分地图、化学公式与方程式、地理答题模板；③ 写一句给明天自己的提醒：减量日不补作业、不熬夜。","check":"完成度已记录；1/17 只看清单不超过半页；不把“没做的题”排进减量日。"},{"id":"2027-01-16-08","index":8,"start":"19:40","end":"19:55","minutes":15,"subject":"minor","subjectName":"小学科","subjectShort":"小科","title":"小学科｜生物：教材目录 + 3 个关键词","detail":"拿生物教材，遮住目录回忆本章主题；选学校已学过的一小节，读黑体字和章末小结；合书写 3 个关键词 + 1 个易混点。若学校发了复习提纲或练习，优先用它做 10 分钟基础题；不买新资料、不做难题。","check":"能脱离教材说出 3 个关键词和 1 个易混点；不抄整页笔记。"},{"id":"2027-01-16-09","index":9,"start":"20:00","end":"20:10","minutes":10,"subject":"close","subjectName":"收尾","subjectShort":"收尾","title":"收尾：准备考试物品，不带焦虑进考场","detail":"勾选完成项，补记实际分钟；按学校要求把准考证、证件、2B 铅笔、黑色签字笔、橡皮、直尺等放进透明笔袋；确认 1/18 集合时间与考场；写下 1/17 只看清单；22:30 前熄灯。","check":"考试物品已备齐（具体以学校通知为准）；1/17 清单已写好；执行板已保存并导出一次备份；22:30 熄灯。"}],"plannedMinutes":310,"taskCount":9,"examNotes":[]},{"date":"2027-01-17","dateLabel":"1月17日","shortDate":"1/17","weekday":"周日","kind":"study","phase":"考前减量","group":"考前减量","groupRange":"1/17","weekId":"w3","theme":"考前减量：只看卡片，不刷题","note":"全天只安排 2 小时 30 分钟轻量回顾，不安排新内容、整套卷或新复测。下午不排学习：核对考试顺序/范围/考场/物品，轻运动，按 22:30 熄灯。考试顺序和范围尚未公布，本表不编造科目顺序；若学校通知已到，只按通知调整看卡片的顺序。","exercise":"16:00–16:40（散步或拉伸，不剧烈）","tasks":[{"id":"2027-01-17-01","index":1,"start":"09:00","end":"09:30","minutes":30,"subject":"math","subjectName":"数学","subjectShort":"数学","title":"数学｜公式卡 + 最易错 2–3 条","detail":"看第五章公式卡和 1/16 留下的“最易错 2–3 条”；只重看 2 道旧错题，不做新卷、不进行新的限时测试。如果 20 分钟已经让你紧张，就只默写核心公式 10 分钟，其余休息。","check":"看完即停；没有新开一张卷子；能说出自己最易混的 2 条公式或条件。"},{"id":"2027-01-17-02","index":2,"start":"09:40","end":"10:25","minutes":45,"subject":"physics","subjectName":"物理","subjectShort":"物理","title":"物理｜必拿分地图 + 受力顺序 + 2 道旧错题","detail":"合上资料默写“必拿分地图”的骨架，再看 1/16 易错清单；只重看 2 道旧错题（1 道受力/平衡，1 道牛顿定律），不做新题。实验只看两个实验的关键步骤和纸带处理。","check":"能说清受力分析顺序和 F合=ma；知道自己最容易漏的力/符号；做完就停。"},{"id":"2027-01-17-03","index":3,"start":"10:35","end":"11:10","minutes":35,"subject":"chemistry","subjectName":"化学","subjectShort":"化学","title":"化学｜公式链 + 核心方程式 + 易错点","detail":"看《化学_零基础冲刺手册》公式卡和 1/16 的便签：N_A 与四个公式、条件、单位；Na/Cl/Fe 核心方程式各挑 3 条；溶液配制 3 个误差；只看不做新测。","check":"能闭卷说出 n=N/N_A=m/M=V/Vm=cV 的条件，以及至少 6 条核心方程式；不碰新题。"},{"id":"2027-01-17-04","index":4,"start":"11:20","end":"11:40","minutes":20,"subject":"geography","subjectName":"地理","subjectShort":"地理","title":"地理｜地图册 + 4 条答题模板","detail":"翻开地图册看 2–3 幅经典图（地貌/大气/水循环或灾害），口述“图名—图例—特征—成因”；回看 1/16 整理的 4 条答题模板和仍错的图；不做新题。","check":"能说出读图四步和至少 3 条答题模板；不新做整卷。"},{"id":"2027-01-17-05","index":5,"start":"11:50","end":"12:10","minutes":20,"subject":"language","subjectName":"语文英语","subjectShort":"语英","title":"语言｜英语旧词 + 语文易错句 + 练字 5′","detail":"英语只看 Welcome–Unit 3 上半标记的旧词 8 分钟；语文看本周默写错句 7 分钟；练字 5 分钟抄写其中 2 句。不背新单元、不刷新阅读。","check":"只回顾旧词和易错句；5 分钟练字不追求数量；完成后结束学习。"}],"plannedMinutes":150,"taskCount":5,"examNotes":[]},{"date":"2027-01-18","dateLabel":"1月18日","shortDate":"1/18","weekday":"周一","kind":"exam","phase":"期末考试","group":"期末考试","groupRange":"1/18–1/20","weekId":null,"theme":"期末考试 · 第一天","note":"","exercise":"当天另找 40 分钟轻松散步或拉伸；两场之间只适当走动，不做剧烈运动","tasks":[],"plannedMinutes":0,"taskCount":0,"examNotes":["考试顺序和范围尚未公布：本看板不编造科目时间，一切以学校通知/准考证为准。","出门前按学校要求检查：准考证、身份证/学生证、2B 铅笔、黑色签字笔、橡皮、直尺等；不带违禁物品。","每场考前 20 分钟只看对应学科的公式卡、地图或易错句；不讨论新题，不押题。","考完一门立刻放下：不对答案、不在群里核对；吃饭、走动、休息，按节奏准备下一场。","晚上只整理次日物品，最多 20–30 分钟轻看次日科目卡片；不刷新题；22:30 熄灯。"]},{"date":"2027-01-19","dateLabel":"1月19日","shortDate":"1/19","weekday":"周二","kind":"exam","phase":"期末考试","group":"期末考试","groupRange":"1/18–1/20","weekId":null,"theme":"期末考试 · 第二天","note":"","exercise":"当天另找 40 分钟轻松散步或拉伸；两场之间只适当走动，不做剧烈运动","tasks":[],"plannedMinutes":0,"taskCount":0,"examNotes":["保持和昨天一样的起床、吃饭、到场节奏；不在早上临时加做整套题或背全新内容。","某科感觉不好，不在第二天“补偿性刷题”。难卷对所有人难，把注意力放回下一场。","两场之间只做两件事：喝水、走动、闭眼休息；不对答案、不限时自测。","如果当天有化学，考前只看《化学_零基础冲刺手册》公式/方程式卡，最多 15 分钟。","晚间只整理次日物品与 2–3 条易错点；22:30 熄灯。"]},{"date":"2027-01-20","dateLabel":"1月20日","shortDate":"1/20","weekday":"周三","kind":"exam","phase":"期末考试","group":"期末考试","groupRange":"1/18–1/20","weekId":null,"theme":"期末考试 · 第三天","note":"","exercise":"当天另找 40 分钟轻松散步或拉伸；两场之间只适当走动，不做剧烈运动","tasks":[],"plannedMinutes":0,"taskCount":0,"examNotes":["最后一天按学校安排完成考试；出门前再次检查证件和文具。","考完不对答案、不估分、不搜题；允许自己彻底休息。","下午/晚上可以做一点轻松的事：散步、洗澡、早睡；不在今天启动新学习计划。","1/21 再用 20–30 分钟整理“实际完成、感受、下一阶段”，到时再启动考后复盘与寒假安排。","22:30 熄灯，给这一学期收尾。"]}]};
+  </script>
+  <script>
+(() => {
+  "use strict";
+
+  const PLAN = window.__PLAN__;
+  const dayView = document.getElementById("dayView");
+  if (!PLAN || !dayView) {
+    if (dayView) dayView.textContent = "计划数据加载失败，请重新生成执行板。";
+    return;
+  }
+
+  const APP_ID = "hc-sprint-board";
+  const DATA_VERSION = 1;
+  const STORAGE_KEY = `hc-sprint-board::${PLAN.meta.planVersion}`;
+  const TEST_KEY = `${STORAGE_KEY}::test`;
+  const PLAN_START = PLAN.days[0].date;
+  const PLAN_END = PLAN.days[PLAN.days.length - 1].date;
+  const EXAM_START = PLAN.meta.examStart;
+  const EXAM_END = PLAN.meta.examEnd;
+  const daysByDate = new Map(PLAN.days.map((day) => [day.date, day]));
+  const weeksById = new Map(PLAN.weeks.map((week) => [week.id, week]));
+  const planDates = new Set(PLAN.days.map((day) => day.date));
+  const CIRCLE_NUMBERS = ["①", "②", "③", "④", "⑤", "⑥", "⑦", "⑧", "⑨", "⑩", "⑪", "⑫", "⑬", "⑭", "⑮", "⑯", "⑰", "⑱", "⑲", "⑳"];
+  const STORE = { records: {}, available: true, loadedFromDisk: false };
+  const reduceMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  let selectedDate = "";
+  let pendingImport = null;
+  let toastTimer = null;
+
+  const $ = (selector, root = document) => root.querySelector(selector);
+  const $$ = (selector, root = document) => Array.from(root.querySelectorAll(selector));
+
+  function esc(value) {
+    return String(value ?? "")
+      .replaceAll("&", "&amp;")
+      .replaceAll("<", "&lt;")
+      .replaceAll(">", "&gt;")
+      .replaceAll('"', "&quot;")
+      .replaceAll("'", "&#39;");
+  }
+
+  function circled(n) {
+    return CIRCLE_NUMBERS[n - 1] || String(n);
+  }
+
+  function displayTitle(task) {
+    return String(task.title || "")
+      .replace(/^(数学|物理|化学|地理)[①-⑳]?｜/, "")
+      .replace(/^小学科｜/, "")
+      .replace(/^晚间回收｜/, "")
+      .replace(/^收尾：/, "");
+  }
+
+  function clampMinutes(value) {
+    const n = Number(value);
+    if (!Number.isFinite(n)) return null;
+    return Math.max(0, Math.min(600, Math.round(n)));
+  }
+
+  function formatDuration(minutes) {
+    const value = Math.max(0, Math.round(Number(minutes) || 0));
+    if (value < 60) return `${value}′`;
+    const h = Math.floor(value / 60);
+    const m = value % 60;
+    return m === 0 ? `${h}小时` : `${h}小时${String(m).padStart(2, "0")}分`;
+  }
+
+  function toLocalDateKey(date) {
+    const y = date.getFullYear();
+    const m = String(date.getMonth() + 1).padStart(2, "0");
+    const d = String(date.getDate()).padStart(2, "0");
+    return `${y}-${m}-${d}`;
+  }
+
+  function todayKey() {
+    return toLocalDateKey(new Date());
+  }
+
+  function timeNow() {
+    const d = new Date();
+    return `${String(d.getHours()).padStart(2, "0")}:${String(d.getMinutes()).padStart(2, "0")}`;
+  }
+
+  function utcStamp(iso) {
+    const [y, m, d] = iso.split("-").map(Number);
+    return Date.UTC(y, m - 1, d);
+  }
+
+  function daysBetween(fromIso, toIso) {
+    return Math.round((utcStamp(toIso) - utcStamp(fromIso)) / 86400000);
+  }
+
+  function shortDate(iso) {
+    const [, m, d] = iso.split("-").map(Number);
+    return `${m}/${d}`;
+  }
+
+  function weekRange(week) {
+    return week.start === week.end ? shortDate(week.start) : `${shortDate(week.start)}–${shortDate(week.end)}`;
+  }
+
+  function blankRecord() {
+    return {
+      tasks: {},
+      review: { recall: "", error: "", next: "" },
+      health: { exercise: false, lightsOut: false },
+      mood: 0,
+      journal: "",
+      updatedAt: "",
+    };
+  }
+
+  function textValue(value, max = 6000) {
+    return typeof value === "string" ? value.slice(0, max) : "";
+  }
+
+  function sanitizeRecord(raw, day) {
+    const out = blankRecord();
+    if (!raw || typeof raw !== "object") return out;
+    const review = raw.review && typeof raw.review === "object" ? raw.review : {};
+    out.review.recall = textValue(review.recall, 6000);
+    out.review.error = textValue(review.error, 800);
+    out.review.next = textValue(review.next, 400);
+    out.journal = textValue(raw.journal, 8000);
+    const health = raw.health && typeof raw.health === "object" ? raw.health : {};
+    out.health.exercise = Boolean(health.exercise);
+    out.health.lightsOut = Boolean(health.lightsOut);
+    const mood = Number(raw.mood);
+    out.mood = Number.isInteger(mood) && mood >= 1 && mood <= 5 ? mood : 0;
+    out.updatedAt = typeof raw.updatedAt === "string" ? raw.updatedAt : "";
+    const rawTasks = raw.tasks && typeof raw.tasks === "object" ? raw.tasks : {};
+    for (const task of day.tasks) {
+      const item = rawTasks[task.id];
+      if (!item || typeof item !== "object") continue;
+      out.tasks[task.id] = {
+        done: Boolean(item.done),
+        actual: item.actual === null || item.actual === undefined || item.actual === "" ? null : clampMinutes(item.actual),
+      };
+    }
+    return out;
+  }
+
+  function sanitizeRecordMap(rawRecords) {
+    const out = {};
+    if (!rawRecords || typeof rawRecords !== "object") return out;
+    for (const day of PLAN.days) {
+      const raw = rawRecords[day.date];
+      if (!raw || typeof raw !== "object" || Array.isArray(raw)) continue;
+      const meaningful = raw.tasks || raw.review || raw.health || raw.journal || raw.mood;
+      if (!meaningful) continue;
+      out[day.date] = sanitizeRecord(raw, day);
+    }
+    return out;
+  }
+
+  function getRecord(date) {
+    return STORE.records[date] || null;
+  }
+
+  function ensureRecord(date) {
+    let record = STORE.records[date];
+    if (!record) {
+      record = blankRecord();
+      STORE.records[date] = record;
+    }
+    if (!record.tasks) record.tasks = {};
+    if (!record.review) record.review = { recall: "", error: "", next: "" };
+    if (!record.health) record.health = { exercise: false, lightsOut: false };
+    if (typeof record.journal !== "string") record.journal = "";
+    if (!Number.isInteger(record.mood)) record.mood = 0;
+    return record;
+  }
+
+  function getTaskState(day, task, record) {
+    const item = record && record.tasks ? record.tasks[task.id] : null;
+    const actual = item && item.actual !== null && item.actual !== undefined && Number.isFinite(Number(item.actual)) ? Number(item.actual) : null;
+    return { done: Boolean(item && item.done), actual };
+  }
+
+  function taskRecordedMinutes(day, task, record) {
+    const state = getTaskState(day, task, record);
+    if (state.actual !== null) return state.actual;
+    return state.done ? task.minutes : 0;
+  }
+
+  function dayStats(day) {
+    const record = getRecord(day.date);
+    let done = 0;
+    let recorded = 0;
+    for (const task of day.tasks) {
+      const state = getTaskState(day, task, record);
+      if (state.done) done += 1;
+      recorded += taskRecordedMinutes(day, task, record);
+    }
+    return {
+      done,
+      total: day.tasks.length,
+      recorded,
+      planned: day.plannedMinutes,
+      ratio: completionRatio(done, day.tasks.length, recorded, day.plannedMinutes),
+    };
+  }
+
+  function completionRatio(done, total, recorded, planned) {
+    if (total > 0 && done >= total) return 1;
+    if (!planned) return 0;
+    return Math.min(1, Math.max(0, recorded / planned));
+  }
+
+  function weekStats(week) {
+    let done = 0;
+    let total = 0;
+    let recorded = 0;
+    let planned = 0;
+    for (const day of PLAN.days) {
+      if (day.weekId !== week.id) continue;
+      const stats = dayStats(day);
+      done += stats.done;
+      total += stats.total;
+      recorded += stats.recorded;
+      planned += stats.planned;
+    }
+    return { done, total, recorded, planned, ratio: completionRatio(done, total, recorded, planned) };
+  }
+
+  function overallStats() {
+    let done = 0;
+    let total = 0;
+    let recorded = 0;
+    let planned = 0;
+    for (const day of PLAN.days) {
+      if (day.kind !== "study") continue;
+      const stats = dayStats(day);
+      done += stats.done;
+      total += stats.total;
+      recorded += stats.recorded;
+      planned += stats.planned;
+    }
+    return { done, total, recorded, planned, ratio: completionRatio(done, total, recorded, planned) };
+  }
+
+  function viewingLabel(day) {
+    const today = todayKey();
+    if (day.date === today) return "";
+    if (today > PLAN_END) return "回看";
+    if (today < PLAN_START) return "提前查看";
+    return day.date < today ? "回看" : "提前查看";
+  }
+
+  function periodOf(clock) {
+    if (clock < "12:00") return "上午";
+    if (clock < "18:00") return "下午";
+    return "晚间";
+  }
+
+  function parseExerciseWindow(text) {
+    const match = /(\d{2}:\d{2})[–-](\d{2}:\d{2})/.exec(text || "");
+    if (!match) return null;
+    const minutes = (Number(match[2].slice(0, 2)) * 60 + Number(match[2].slice(3))) - (Number(match[1].slice(0, 2)) * 60 + Number(match[1].slice(3)));
+    if (!Number.isFinite(minutes) || minutes <= 0) return null;
+    return { start: match[1], end: match[2], minutes };
+  }
+
+  function subjectChip(subject, name) {
+    return `<span class="subject-chip s-${esc(subject)}">${esc(name)}</span>`;
+  }
+
+  function showToast(message) {
+    const toast = document.getElementById("toast");
+    if (!toast) return;
+    toast.textContent = message;
+    toast.classList.add("is-show");
+    window.clearTimeout(toastTimer);
+    toastTimer = window.setTimeout(() => toast.classList.remove("is-show"), 3600);
+  }
+
+  function setSaveState(kind, message) {
+    const el = document.getElementById("saveState");
+    if (!el) return;
+    el.classList.toggle("is-error", kind === "error");
+    const label = el.querySelector("span:last-child");
+    if (label) label.textContent = message;
+  }
+
+  function showStorageWarning(show) {
+    const el = document.getElementById("storageWarning");
+    if (el) el.hidden = !show;
+  }
+
+  function detectStorage() {
+    try {
+      window.localStorage.setItem(TEST_KEY, "1");
+      window.localStorage.removeItem(TEST_KEY);
+      return true;
+    } catch {
+      return false;
+    }
+  }
+
+  function initStore() {
+    STORE.available = detectStorage();
+    if (!STORE.available) {
+      showStorageWarning(true);
+      setSaveState("error", "本机存储不可用 · 请导出备份");
+      return;
+    }
+    try {
+      const raw = window.localStorage.getItem(STORAGE_KEY);
+      if (!raw) return;
+      const parsed = JSON.parse(raw);
+      if (parsed && parsed.records && typeof parsed.records === "object") {
+        STORE.records = sanitizeRecordMap(parsed.records);
+        STORE.loadedFromDisk = true;
+      }
+    } catch {
+      showStorageWarning(true);
+      setSaveState("error", "本机记录读取失败 · 请检查备份");
+    }
+  }
+
+  function persist() {
+    if (!STORE.available) {
+      setSaveState("error", "未保存到本机 · 请导出");
+      showStorageWarning(true);
+      return false;
+    }
+    try {
+      window.localStorage.setItem(
+        STORAGE_KEY,
+        JSON.stringify({
+          app: APP_ID,
+          version: DATA_VERSION,
+          planVersion: PLAN.meta.planVersion,
+          savedAt: new Date().toISOString(),
+          records: STORE.records,
+        }),
+      );
+      setSaveState("saved", `已保存 ${timeNow()}`);
+      return true;
+    } catch {
+      STORE.available = false;
+      showStorageWarning(true);
+      setSaveState("error", "未保存到本机 · 请导出");
+      return false;
+    }
+  }
+
+  function renderCountdown() {
+    const today = todayKey();
+    const label = document.getElementById("countdownLabel");
+    const num = document.getElementById("countdownNum");
+    const unit = document.getElementById("countdownUnit");
+    const note = document.getElementById("countdownNote");
+    if (!label || !num || !unit || !note) return;
+    if (today < EXAM_START) {
+      const diff = daysBetween(today, EXAM_START);
+      label.textContent = "距 1 月 18 日开考";
+      num.textContent = String(diff);
+      unit.textContent = "天";
+      note.innerHTML = "先保基础分，再谈速度。<br>每周完成 70% 即合格。";
+    } else if (today <= EXAM_END) {
+      const index = PLAN.meta.examDates.indexOf(today);
+      label.textContent = "期末考试进行中";
+      num.textContent = String(index >= 0 ? index + 1 : 1);
+      unit.textContent = "天";
+      note.innerHTML = "考完一门丢一门，不对答案。<br>按节奏，22:30 熄灯。";
+    } else {
+      label.textContent = "期末考试已结束";
+      num.textContent = "✓";
+      unit.textContent = "";
+      note.innerHTML = "辛苦了。先休息，再做复盘。<br>下一阶段待成绩与状态再定。";
+    }
+  }
+
+  function buildNav() {
+    const nav = document.getElementById("dayNav");
+    if (!nav) return;
+    const groups = new Map();
+    for (const day of PLAN.days) {
+      if (!groups.has(day.group)) groups.set(day.group, { range: day.groupRange, days: [] });
+      groups.get(day.group).days.push(day);
+    }
+    const html = [];
+    for (const [name, group] of groups) {
+      html.push(`<div class="nav-group"><div class="nav-group-label"><span>${esc(name)} · ${esc(group.range)}</span><i></i></div>`);
+      for (const day of group.days) {
+        const [, month, date] = day.date.split("-");
+        html.push(
+          `<button type="button" class="day-item kind-${esc(day.kind)}" data-date="${esc(day.date)}" title="${esc(`${day.dateLabel} ${day.weekday} · ${day.theme}`)}">` +
+            `<span class="day-date"><span class="day-month">${Number(month)}月</span><span class="day-day">${Number(date)}</span></span>` +
+            `<span class="day-info"><span class="day-weekday">${esc(day.weekday)}</span><span class="day-theme">${esc(day.theme)}</span></span>` +
+            `<span class="nav-status" data-nav-status="${esc(day.date)}"></span>` +
+          `</button>`,
+        );
+      }
+      html.push("</div>");
+    }
+    nav.innerHTML = html.join("");
+  }
+
+  function updateNavStatuses() {
+    for (const button of $$(".day-item", document.getElementById("dayNav") || document)) {
+      const date = button.dataset.date;
+      const day = daysByDate.get(date);
+      if (!day) continue;
+      button.classList.toggle("is-selected", date === selectedDate);
+      button.setAttribute("aria-current", date === selectedDate ? "page" : "false");
+      const status = button.querySelector(`[data-nav-status="${date}"]`);
+      if (!status) continue;
+      if (day.kind === "rest") {
+        status.textContent = "休";
+        button.classList.remove("is-complete");
+        continue;
+      }
+      if (day.kind === "exam") {
+        status.textContent = "考";
+        button.classList.remove("is-complete");
+        continue;
+      }
+      const stats = dayStats(day);
+      if (stats.done >= stats.total) {
+        status.textContent = "完成";
+        button.classList.add("is-complete");
+      } else if (stats.recorded > 0) {
+        status.textContent = `${Math.round(Math.min(1, stats.ratio) * 100)}%`;
+        button.classList.remove("is-complete");
+      } else {
+        status.textContent = "待开始";
+        button.classList.remove("is-complete");
+      }
+    }
+  }
+
+  function centerActiveNav() {
+    const nav = document.getElementById("dayNav");
+    if (!nav) return;
+    const active = nav.querySelector(".day-item.is-selected");
+    if (!active) return;
+    const nr = nav.getBoundingClientRect();
+    const ar = active.getBoundingClientRect();
+    if (nav.scrollWidth > nav.clientWidth + 2) {
+      nav.scrollLeft += ar.left - nr.left - (nr.width - ar.width) / 2;
+    }
+    if (nav.scrollHeight > nav.clientHeight + 2) {
+      nav.scrollTop += ar.top - nr.top - (nr.height - ar.height) / 2;
+    }
+  }
+
+  function updateChrome({ center = false } = {}) {
+    const day = daysByDate.get(selectedDate);
+    if (!day) return;
+    const today = todayKey();
+    const todayBtn = document.getElementById("todayBtn");
+    if (todayBtn) todayBtn.hidden = !(planDates.has(today) && selectedDate !== today);
+    const current = document.getElementById("topbarCurrent");
+    if (current) {
+      let prefix = "今天";
+      if (selectedDate !== today) {
+        if (today > PLAN_END) prefix = "计划已结束";
+        else if (today < PLAN_START) prefix = "提前查看";
+        else prefix = selectedDate > today ? "提前查看" : "回看";
+      }
+      current.textContent = `${prefix} · ${day.dateLabel} ${day.weekday}`;
+    }
+    document.title = `${day.dateLabel} · 期末冲刺执行板`;
+    updateNavStatuses();
+    if (center) window.requestAnimationFrame(centerActiveNav);
+  }
+
+  function renderHero(day) {
+    const stats = dayStats(day);
+    const [year, month, date] = day.date.split("-");
+    let ring = "";
+    let sub = "";
+    if (day.kind === "study") {
+      const pct = stats.total ? Math.round((stats.done / stats.total) * 100) : 0;
+      ring = `<div class="day-ring" id="dayRing" style="--ring-p:${pct}" aria-label="任务完成 ${stats.done}/${stats.total}"><div class="ring-inner"><strong id="ringBig">${stats.done}/${stats.total}</strong><span id="ringSub">项任务</span></div></div>`;
+      sub = `净计划 <strong>${formatDuration(day.plannedMinutes)}</strong><span class="dot">·</span><span>${day.taskCount} 项任务</span><span class="dot">·</span><span>数学 / 物理 / 化学 / 地理</span><span class="dot">·</span><span>运动另计</span>`;
+    } else if (day.kind === "rest") {
+      ring = `<div class="day-ring is-rest" id="dayRing" style="--ring-p:100" aria-label="休息日"><div class="ring-inner"><strong>休</strong><span>不排学习</span></div></div>`;
+      sub = `<strong>无学习任务</strong><span class="dot">·</span><span>不安排复测</span><span class="dot">·</span><span>允许完全休息</span>`;
+    } else {
+      ring = `<div class="day-ring is-exam" id="dayRing" style="--ring-p:100" aria-label="考试日"><div class="ring-inner"><strong>考</strong><span>期末考试</span></div></div>`;
+      sub = `<strong>考试日</strong><span class="dot">·</span><span>不安排学习打卡</span><span class="dot">·</span><span>考完一门丢一门</span>`;
+    }
+    const caption =
+      day.kind === "study"
+        ? `<div class="ring-caption" id="ringCaption">已记录 ${formatDuration(stats.recorded)} / 计划 ${formatDuration(day.plannedMinutes)}</div>`
+        : `<div class="ring-caption">${day.kind === "rest" ? "允许完全充电" : "按学校安排应考"}</div>`;
+    return `<section class="hero" aria-label="当日概览">
+      <div class="hero-main">
+        <div class="hero-eyebrow">
+          <span class="date-line">${Number(year)}年${Number(month)}月${Number(date)}日 · ${esc(day.weekday)}</span>
+          <span class="phase-pill">${esc(day.phase)}</span>
+        </div>
+        <h1>${esc(day.theme)}</h1>
+        <p class="hero-sub">${sub}</p>
+      </div>
+      <div class="hero-side">
+        ${ring}
+        ${caption}
+      </div>
+    </section>`;
+  }
+
+  function renderCoachNote(day) {
+    if (!day.note) return "";
+    return `<aside class="coach-note" aria-label="今日提醒"><span class="note-label">今日提醒</span><p>${esc(day.note)}</p></aside>`;
+  }
+
+  function renderProgress(day) {
+    const today = todayKey();
+    const week = day.weekId ? weeksById.get(day.weekId) : null;
+    let weekHtml = "";
+    if (week) {
+      const stats = weekStats(week);
+      const pct = Math.round(stats.ratio * 100);
+      let badge = { cls: "is-muted", text: "尚未开始" };
+      if (stats.ratio >= 0.7) badge = { cls: "is-qualified", text: "已过 70% 线" };
+      else if (today > week.end) badge = { cls: "is-muted", text: "本周已结束" };
+      else if (stats.recorded > 0) badge = { cls: "is-waiting", text: "进行中" };
+      weekHtml = `<div class="progress-card">
+        <div class="progress-head">
+          <div class="progress-title"><span class="progress-kicker">本周完成度</span><span class="week-name">${esc(week.name)} · ${weekRange(week)}</span></div>
+          <span class="week-badge ${badge.cls}">${badge.text}</span>
+        </div>
+        <div class="bar-row">
+          <div class="bar" role="progressbar" aria-label="${esc(week.name)}完成度" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${pct}">
+            <span class="bar-fill" style="--bar-w:${pct}%"></span>
+            <span class="bar-marker" aria-hidden="true"></span>
+          </div>
+          <span class="bar-value">${pct}%</span>
+        </div>
+        <p class="progress-caption">已记录 ${formatDuration(stats.recorded)} / 计划 ${formatDuration(stats.planned)} · 每周完成 ≥70% 即合格</p>
+      </div>`;
+    }
+    const all = overallStats();
+    const allPct = Math.round(all.ratio * 100);
+    return `<section class="progress-board" id="progressBoard" aria-label="完成度">
+      ${weekHtml}
+      <div class="progress-card overall-card">
+        <div class="progress-head">
+          <div class="progress-title"><span class="progress-kicker">全程积累</span><span class="week-name">${formatDuration(all.recorded)} / ${formatDuration(all.planned)}</span></div>
+          <span class="week-badge is-muted">${allPct}%</span>
+        </div>
+        <div class="overall-stats">
+          <div><strong>${all.done}/${all.total}</strong><span>已完成任务</span></div>
+          <div><strong>${formatDuration(all.recorded)}</strong><span>已记录学习</span></div>
+        </div>
+        <div class="bar overall-bar" role="progressbar" aria-label="全程完成度" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${allPct}">
+          <span class="bar-fill" style="--bar-w:${allPct}%"></span>
+        </div>
+      </div>
+    </section>`;
+  }
+
+  function renderNext(day) {
+    if (day.kind !== "study") return "";
+    const record = getRecord(day.date);
+    const next = day.tasks.find((task) => !getTaskState(day, task, record).done);
+    if (next) {
+      return `<section class="next-card" aria-label="下一步">
+        <p class="next-label">下一步 · 只做这一件</p>
+        <div class="next-main">
+          <span class="next-num" aria-hidden="true">${circled(next.index)}</span>
+          <div class="next-info">
+            <div class="next-meta">${subjectChip(next.subject, next.subjectName)}<span>${esc(next.start)}–${esc(next.end)}</span><span>${next.minutes} 分钟</span></div>
+            <h2>${esc(displayTitle(next))}</h2>
+          </div>
+          <button type="button" class="next-go" data-action="focus-task" data-task-id="${esc(next.id)}">查看做法并开始</button>
+        </div>
+      </section>`;
+    }
+    return `<section class="next-card" aria-label="今日任务已完成">
+      <p class="next-label">今天的顺序已走完</p>
+      <div class="next-done">
+        <span class="done-mark" aria-hidden="true">✓</span>
+        <div>
+          <h2>全部任务已完成</h2>
+          <p>现在只做三件事：检查实际用时、写今天的复盘、按时休息。</p>
+        </div>
+        <button type="button" class="next-go next-go-light" data-action="scroll-review">去写复盘</button>
+      </div>
+    </section>`;
+  }
+
+  function renderTask(day, task) {
+    const record = getRecord(day.date);
+    const state = getTaskState(day, task, record);
+    const actualValue = state.actual === null ? "" : String(state.actual);
+    return `<article class="task${state.done ? " is-done" : ""}" data-task-id="${esc(task.id)}" data-subject="${esc(task.subject)}">
+      <div class="task-check-wrap">
+        <input class="task-check" type="checkbox" data-task-check="${esc(task.id)}" ${state.done ? "checked" : ""} aria-label="完成任务 ${task.index}：${esc(task.title)}">
+      </div>
+      <div class="task-body">
+        <div class="task-top">
+          <span class="task-time">${esc(task.start)}<span class="arrow">→</span>${esc(task.end)}</span>
+          <span class="task-num" aria-hidden="true">${circled(task.index)}</span>
+          ${subjectChip(task.subject, task.subjectName)}
+          <h3 class="task-title">${esc(displayTitle(task))}</h3>
+        </div>
+        <p class="task-detail">${esc(task.detail)}</p>
+        <p class="task-checkline"><span class="check-label">检查</span><span>${esc(task.check)}</span></p>
+      </div>
+      <div class="task-side">
+        <span class="planned" title="计划用时">${task.minutes}′</span>
+        <label class="actual-wrap" title="实际用时（分钟）。只做了一部分也可以只填实际分钟，不勾完成。">实际 <input class="actual-input" type="number" inputmode="numeric" min="0" max="600" step="1" data-task-actual="${esc(task.id)}" value="${actualValue}" aria-label="实际用时（分钟）">′</label>
+      </div>
+    </article>`;
+  }
+
+  function renderExercise(day, exercise) {
+    return `<div class="exercise-row" aria-label="运动安排">
+      <span class="exercise-mark" aria-hidden="true">动</span>
+      <span><strong>运动 ${exercise.minutes} 分钟</strong> · 休息与运动另算，不计入净学习时长</span>
+      <span class="ex-time">${esc(exercise.start)}–${esc(exercise.end)}</span>
+    </div>`;
+  }
+
+  function renderTasks(day) {
+    const events = day.tasks.map((task) => ({ type: "task", start: task.start, end: task.end, task }));
+    const exercise = parseExerciseWindow(day.exercise);
+    if (exercise) events.push({ type: "exercise", start: exercise.start, end: exercise.end, exercise });
+    events.sort((a, b) => {
+      const byStart = a.start.localeCompare(b.start);
+      if (byStart !== 0) return byStart;
+      if (a.type === b.type) return 0;
+      return a.type === "task" ? -1 : 1;
+    });
+    const blocks = [];
+    let period = "";
+    for (const event of events) {
+      const nextPeriod = periodOf(event.start);
+      if (nextPeriod !== period) {
+        blocks.push(`<div class="period-head">${nextPeriod}</div>`);
+        period = nextPeriod;
+      }
+      blocks.push(event.type === "task" ? renderTask(day, event.task) : renderExercise(day, event.exercise));
+    }
+    const stats = dayStats(day);
+    return `<section class="task-section" aria-label="今日任务顺序">
+      <div class="section-head">
+        <div>
+          <p class="section-kicker">今日顺序</p>
+          <h2>按 ①→②→③ 往下做</h2>
+        </div>
+        <div class="task-summary" id="taskSummary">已完成 ${stats.done}/${stats.total} · 已记录 ${formatDuration(stats.recorded)}</div>
+      </div>
+      <div class="timeline">${blocks.join("")}</div>
+    </section>`;
+  }
+
+  function renderHealth(day, record) {
+    const health = record && record.health ? record.health : { exercise: false, lightsOut: false };
+    const mood = record && Number.isInteger(record.mood) ? record.mood : 0;
+    const exerciseHint = day.exercise ? `${esc(day.exercise)}；按身体状态调整强度` : "散步、拉伸或慢跑，按身体状态调整";
+    return `<div class="panel health-panel" id="healthPanel">
+      <div class="panel-head"><h2>生活底线</h2><span class="panel-kicker">不计入学习完成度</span></div>
+      <div class="health-checks">
+        <label class="check-row">
+          <input type="checkbox" data-health="exercise" ${health.exercise ? "checked" : ""}>
+          <span>运动 40 分钟<span class="hint">${exerciseHint}</span></span>
+        </label>
+        <label class="check-row">
+          <input type="checkbox" data-health="lightsOut" ${health.lightsOut ? "checked" : ""}>
+          <span>22:30 前熄灯<span class="hint">睡眠优先于学习效率，更优先于学习时长</span></span>
+        </label>
+      </div>
+      <div class="mood">
+        <div class="mood-label"><span>今天的状态</span><span>1 很低落 · 5 很好</span></div>
+        <div class="mood-btns" role="group" aria-label="今天的状态评分">
+          ${[1, 2, 3, 4, 5].map((n) => `<button type="button" class="mood-btn${mood === n ? " is-active" : ""}" data-mood="${n}" aria-pressed="${mood === n}" aria-label="状态 ${n}">${n}</button>`).join("")}
+        </div>
+      </div>
+      <p class="panel-foot">这些是底线，不是加分项。状态连续走低时，先把任务降到 70% 左右，并告诉一个信任的人。</p>
+    </div>`;
+  }
+
+  function renderFooter(day) {
+    const record = getRecord(day.date);
+    if (day.kind === "study") {
+      const review = record && record.review ? record.review : { recall: "", error: "", next: "" };
+      return `<section class="day-footer" id="dayFooter" aria-label="复盘与生活记录">
+        <div class="panel review-panel" id="reviewPanel">
+          <div class="panel-head"><h2>今日复盘</h2><span class="panel-kicker">只写能减少下一次错误的内容</span></div>
+          <p class="panel-sub">三行主动回想：不翻书，用自己的话写。写不出来，就是明天要回看的。</p>
+          <div class="field">
+            <label for="reviewRecall">今天能闭卷说出的 3 件事</label>
+            <textarea id="reviewRecall" data-field="recall" maxlength="6000" placeholder="①…… ②…… ③……">${esc(review.recall)}</textarea>
+          </div>
+          <div class="field">
+            <label for="reviewError">今天最该修的一个错</label>
+            <input id="reviewError" type="text" data-field="error" maxlength="800" value="${esc(review.error)}" placeholder="错在哪一步？正确触发点是什么？">
+          </div>
+          <div class="field">
+            <label for="reviewNext">明天第一件事</label>
+            <input id="reviewNext" type="text" data-field="next" maxlength="400" value="${esc(review.next)}" placeholder="例：先订正章测第 3、5 题">
+          </div>
+        </div>
+        ${renderHealth(day, record)}
+      </section>`;
+    }
+    const isRest = day.kind === "rest";
+    const journal = record ? record.journal || "" : "";
+    return `<section class="day-footer" id="dayFooter" aria-label="生活记录">
+      <div class="panel">
+        <div class="panel-head"><h2>${isRest ? "休息日记录" : "考试日记录"}</h2><span class="panel-kicker">选填</span></div>
+        <p class="panel-sub">${isRest ? "不写学习复盘。想留一句话就写，不想写就留空。" : "考完一门丢一门；想记下感受或明天要注意的事就写在这里。"}</p>
+        <div class="field">
+          <label for="journal">${isRest ? "今天休息得怎么样" : "今天想留下的一句话"}</label>
+          <textarea id="journal" data-field="journal" maxlength="8000" placeholder="${isRest ? "例：睡饱了，下午出去走了走。" : "例：第一场有点紧张，但后面稳住了。明天先看化学卡片。"}">${esc(journal)}</textarea>
+        </div>
+      </div>
+      ${renderHealth(day, record)}
+    </section>`;
+  }
+
+  function renderHowTo() {
+    return `<details class="howto">
+      <summary>怎么用 · 70% 怎么算 · 记录在哪里</summary>
+      <div class="howto-body">
+        <p><strong>按顺序做</strong>：从下一步卡片开始，完成一项点左边圆圈；勾选后会自动把计划时长填入“实际”，可以按真实用时修改。</p>
+        <p><strong>只做了一部分</strong>：不要勾完成，直接在“实际”里填已用分钟；下一项仍从这一项继续，不把任务叠到第二天。</p>
+        <p><strong>70% 合格线</strong>：本周已记录分钟 ÷ 本周计划分钟达到 70% 即合格；当周任务全部勾完视为 100%。未达线也不熬夜追补。</p>
+        <p><strong>休息与考试</strong>：12/31–1/2 休息日、1/18–20 考试日不排学习任务，不计算完成度；休息不是奖励，是计划的一部分。</p>
+        <p><strong>数据位置</strong>：记录只保存在当前浏览器本机。换设备、清理浏览器前先“导出记录”，在新设备用“导入记录”恢复（覆盖同日期，其他保留）。</p>
+        <p><strong>视频时长</strong>：课表中的看课时长按实际打开为准；视频超时先保看课后的基础题，不拖到 22:30 以后。</p>
+      </div>
+    </details>`;
+  }
+
+  function renderPageFooter() {
+    return `<footer class="page-footer">
+      <span>配套：<a href="./开始这里.md">开始这里</a> · <a href="./学习总管/03_逐日执行表.md">逐日执行表</a> · <a href="./学习总管/01_学习档案.md">学习档案</a></span>
+      <span>计划版本 ${esc(PLAN.meta.planVersion)} · 制定于 ${esc(PLAN.meta.generatedAt)}</span>
+    </footer>`;
+  }
+
+  function renderRest(day) {
+    return `<section class="rest-card" aria-label="休息日说明">
+      <p class="rest-kicker">休息日 · 不计入完成度</p>
+      <h2>今天一科都不学</h2>
+      <p>${esc(day.note)}</p>
+      <div class="rest-rules">
+        <span class="rest-rule">不打开课程 / 题目 / 错题本</span>
+        <span class="rest-rule">不安排复测</span>
+        <span class="rest-rule">可散步 40 分钟</span>
+        <span class="rest-rule">22:30 前熄灯</span>
+      </div>
+    </section>`;
+  }
+
+  function renderExam(day) {
+    return `<section class="exam-card" aria-label="考试日说明">
+      <p class="exam-kicker">考试日 · 不安排学习打卡</p>
+      <h2>按学校的节奏，一场一场来</h2>
+      <ol class="exam-list">${day.examNotes.map((note) => `<li><span>${esc(note)}</span></li>`).join("")}</ol>
+      <p class="exam-foot">考试顺序与范围以学校通知为准；本看板不编造科目时间，通知出来后只按通知调整看卡片的顺序。</p>
+    </section>`;
+  }
+
+  function renderDay() {
+    const day = daysByDate.get(selectedDate);
+    if (!day) return;
+    if (day.kind === "study") {
+      dayView.innerHTML =
+        renderHero(day) +
+        renderCoachNote(day) +
+        renderProgress(day) +
+        `<div id="nextAction">${renderNext(day)}</div>` +
+        renderTasks(day) +
+        renderFooter(day) +
+        renderHowTo() +
+        renderPageFooter();
+    } else if (day.kind === "rest") {
+      dayView.innerHTML =
+        renderHero(day) +
+        renderRest(day) +
+        renderFooter(day) +
+        renderHowTo() +
+        renderPageFooter();
+    } else {
+      dayView.innerHTML =
+        renderHero(day) +
+        renderExam(day) +
+        renderFooter(day) +
+        renderHowTo() +
+        renderPageFooter();
+    }
+  }
+
+  function refreshStats() {
+    const day = daysByDate.get(selectedDate);
+    if (!day || day.kind !== "study") return;
+    const stats = dayStats(day);
+    const ring = document.getElementById("dayRing");
+    if (ring) {
+      ring.style.setProperty("--ring-p", String(stats.total ? (stats.done / stats.total) * 100 : 0));
+      ring.setAttribute("aria-label", `任务完成 ${stats.done}/${stats.total}`);
+    }
+    const ringBig = document.getElementById("ringBig");
+    if (ringBig) ringBig.textContent = `${stats.done}/${stats.total}`;
+    const ringCaption = document.getElementById("ringCaption");
+    if (ringCaption) ringCaption.textContent = `已记录 ${formatDuration(stats.recorded)} / 计划 ${formatDuration(day.plannedMinutes)}`;
+    const taskSummary = document.getElementById("taskSummary");
+    if (taskSummary) taskSummary.textContent = `已完成 ${stats.done}/${stats.total} · 已记录 ${formatDuration(stats.recorded)}`;
+    const progress = document.getElementById("progressBoard");
+    if (progress) progress.outerHTML = renderProgress(day);
+    const nextAction = document.getElementById("nextAction");
+    if (nextAction) nextAction.innerHTML = renderNext(day);
+    updateNavStatuses();
+  }
+
+  function selectDay(date, { scroll = true } = {}) {
+    if (!daysByDate.has(date)) return;
+    selectedDate = date;
+    renderDay();
+    updateChrome({ center: true });
+    if (scroll) window.scrollTo(0, 0);
+  }
+
+  function initialDate() {
+    const today = todayKey();
+    let queryDate = "";
+    try {
+      queryDate = new URLSearchParams(window.location.search).get("date") || "";
+    } catch {
+      queryDate = "";
+    }
+    if (queryDate && planDates.has(queryDate)) return queryDate;
+    if (planDates.has(today)) return today;
+    if (today < PLAN_START) return PLAN_START;
+    return PLAN_END;
+  }
+
+  function handleTaskCheck(checkbox) {
+    const day = daysByDate.get(selectedDate);
+    if (!day) return;
+    const id = checkbox.dataset.taskCheck;
+    const task = day.tasks.find((item) => item.id === id);
+    if (!task) return;
+    const record = ensureRecord(selectedDate);
+    const previous = record.tasks[id] || { done: false, actual: null };
+    let actual = previous.actual === null || previous.actual === undefined ? null : Number(previous.actual);
+    if (!Number.isFinite(actual)) actual = null;
+    if (checkbox.checked && (actual === null || actual === 0)) actual = task.minutes;
+    record.tasks[id] = { done: Boolean(checkbox.checked), actual };
+    record.updatedAt = new Date().toISOString();
+    const article = checkbox.closest(".task");
+    if (article) {
+      article.classList.toggle("is-done", checkbox.checked);
+      const actualInput = article.querySelector("[data-task-actual]");
+      if (actualInput) actualInput.value = actual === null ? "" : String(actual);
+    }
+    persist();
+    refreshStats();
+  }
+
+  function handleActualInput(input) {
+    const day = daysByDate.get(selectedDate);
+    if (!day) return;
+    const id = input.dataset.taskActual;
+    const task = day.tasks.find((item) => item.id === id);
+    if (!task) return;
+    const record = ensureRecord(selectedDate);
+    const previous = record.tasks[id] || { done: false, actual: null };
+    let actual;
+    if (input.value.trim() === "") actual = null;
+    else {
+      const parsed = clampMinutes(input.value);
+      if (parsed === null) return;
+      actual = parsed;
+    }
+    record.tasks[id] = { done: Boolean(previous.done), actual };
+    record.updatedAt = new Date().toISOString();
+    persist();
+    refreshStats();
+  }
+
+  function handleActualBlur(input) {
+    const day = daysByDate.get(selectedDate);
+    if (!day) return;
+    const id = input.dataset.taskActual;
+    const record = getRecord(selectedDate);
+    const item = record && record.tasks ? record.tasks[id] : null;
+    if (!item) return;
+    if (item.actual === null || item.actual === undefined) input.value = "";
+    else input.value = String(item.actual);
+  }
+
+  function handleFieldInput(field) {
+    const record = ensureRecord(selectedDate);
+    const key = field.dataset.field;
+    if (key === "journal") {
+      record.journal = textValue(field.value, 8000);
+    } else {
+      if (!record.review) record.review = { recall: "", error: "", next: "" };
+      const limits = { recall: 6000, error: 800, next: 400 };
+      record.review[key] = textValue(field.value, limits[key] || 1000);
+    }
+    record.updatedAt = new Date().toISOString();
+    persist();
+  }
+
+  function handleHealth(checkbox) {
+    const record = ensureRecord(selectedDate);
+    const key = checkbox.dataset.health;
+    if (key === "exercise" || key === "lightsOut") {
+      record.health[key] = Boolean(checkbox.checked);
+      record.updatedAt = new Date().toISOString();
+      persist();
+    }
+  }
+
+  function handleMood(button) {
+    const record = ensureRecord(selectedDate);
+    const value = Number(button.dataset.mood);
+    const current = Number.isInteger(record.mood) ? record.mood : 0;
+    record.mood = current === value ? 0 : value;
+    record.updatedAt = new Date().toISOString();
+    const group = button.closest(".mood-btns");
+    if (group) {
+      for (const item of $$(".mood-btn", group)) {
+        const active = Number(item.dataset.mood) === record.mood;
+        item.classList.toggle("is-active", active);
+        item.setAttribute("aria-pressed", String(active));
+      }
+    }
+    persist();
+  }
+
+  function focusTask(taskId) {
+    const article = dayView.querySelector(`.task[data-task-id="${taskId}"]`);
+    if (!article) return;
+    article.scrollIntoView({ behavior: reduceMotion ? "auto" : "smooth", block: "center" });
+    article.classList.add("is-target");
+    window.setTimeout(() => article.classList.remove("is-target"), 1200);
+    const checkbox = article.querySelector("[data-task-check]");
+    if (checkbox) window.setTimeout(() => checkbox.focus({ preventScroll: true }), reduceMotion ? 0 : 320);
+  }
+
+  function scrollToReview() {
+    const panel = document.getElementById("reviewPanel") || document.getElementById("dayFooter");
+    if (!panel) return;
+    panel.scrollIntoView({ behavior: reduceMotion ? "auto" : "smooth", block: "start" });
+    const focusTarget = panel.querySelector("textarea, input");
+    if (focusTarget) window.setTimeout(() => focusTarget.focus({ preventScroll: true }), reduceMotion ? 0 : 350);
+  }
+
+  function exportRecords() {
+    const payload = {
+      app: APP_ID,
+      version: DATA_VERSION,
+      planVersion: PLAN.meta.planVersion,
+      exportedAt: new Date().toISOString(),
+      records: STORE.records,
+    };
+    const blob = new Blob([JSON.stringify(payload, null, 2)], { type: "application/json;charset=utf-8" });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement("a");
+    a.href = url;
+    a.download = `期末冲刺学习记录_${todayKey().replaceAll("-", "")}.json`;
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    window.setTimeout(() => URL.revokeObjectURL(url), 1000);
+    showToast(`已导出学习记录（${Object.keys(STORE.records).length} 天）`);
+  }
+
+  function applyImport() {
+    if (!pendingImport) return;
+    const imported = pendingImport;
+    pendingImport = null;
+    for (const [date, record] of Object.entries(imported.records)) {
+      STORE.records[date] = record;
+    }
+    persist();
+    renderDay();
+    updateChrome();
+    showToast(`已导入 ${imported.count} 天记录`);
+  }
+
+  function handleImportFile(file) {
+    if (!file) return;
+    if (file.size > 2 * 1024 * 1024) {
+      showToast("文件过大，无法导入（最多 2 MB）。");
+      return;
+    }
+    const reader = new FileReader();
+    reader.onerror = () => showToast("读取文件失败，请重新选择备份文件。");
+    reader.onload = () => {
+      try {
+        const parsed = JSON.parse(String(reader.result || ""));
+        if (!parsed || parsed.app !== APP_ID || parsed.version !== DATA_VERSION || !parsed.records || typeof parsed.records !== "object" || Array.isArray(parsed.records)) {
+          throw new Error("这不是本执行板导出的学习记录。");
+        }
+        const records = sanitizeRecordMap(parsed.records);
+        const count = Object.keys(records).length;
+        if (count === 0) throw new Error("文件里没有本计划的可用记录。");
+        pendingImport = { records, count };
+        const dialog = document.getElementById("confirmDialog");
+        const message = document.getElementById("dialogMessage");
+        if (message) {
+          message.textContent = `备份中找到 ${count} 天记录。导入后将覆盖本机同日期记录，其他日期保留；确认继续吗？`;
+        }
+        if (dialog && typeof dialog.showModal === "function") {
+          dialog.returnValue = "";
+          dialog.showModal();
+        } else if (window.confirm(`备份中找到 ${count} 天记录。导入后将覆盖本机同日期记录，其他日期保留；确认继续吗？`)) {
+          applyImport();
+        } else {
+          pendingImport = null;
+        }
+      } catch (error) {
+        pendingImport = null;
+        showToast(`无法导入：${error instanceof Error ? error.message : "文件格式不正确"}`);
+      } finally {
+        const input = document.getElementById("importFile");
+        if (input && !(document.getElementById("confirmDialog") && document.getElementById("confirmDialog").open)) input.value = "";
+      }
+    };
+    reader.readAsText(file);
+  }
+
+  function bindEvents() {
+    const nav = document.getElementById("dayNav");
+    if (nav) {
+      nav.addEventListener("click", (event) => {
+        const button = event.target.closest(".day-item");
+        if (button && button.dataset.date) selectDay(button.dataset.date);
+      });
+    }
+
+    const todayBtn = document.getElementById("todayBtn");
+    if (todayBtn) {
+      todayBtn.addEventListener("click", () => {
+        const today = todayKey();
+        if (planDates.has(today)) selectDay(today);
+      });
+    }
+
+    dayView.addEventListener("click", (event) => {
+      const action = event.target.closest("[data-action]");
+      if (action) {
+        if (action.dataset.action === "focus-task" && action.dataset.taskId) focusTask(action.dataset.taskId);
+        if (action.dataset.action === "scroll-review") scrollToReview();
+        return;
+      }
+      const mood = event.target.closest("[data-mood]");
+      if (mood) handleMood(mood);
+    });
+
+    dayView.addEventListener("change", (event) => {
+      const target = event.target;
+      if (target instanceof HTMLInputElement) {
+        if (target.matches("[data-task-check]")) handleTaskCheck(target);
+        else if (target.matches("[data-health]")) handleHealth(target);
+      }
+    });
+
+    dayView.addEventListener("input", (event) => {
+      const target = event.target;
+      if (!(target instanceof HTMLInputElement || target instanceof HTMLTextAreaElement)) return;
+      if (target.matches("[data-task-actual]")) handleActualInput(target);
+      else if (target.matches("[data-field]")) handleFieldInput(target);
+    });
+
+    dayView.addEventListener("focusout", (event) => {
+      const target = event.target;
+      if (target instanceof HTMLInputElement && target.matches("[data-task-actual]")) handleActualBlur(target);
+    });
+
+    const exportBtn = document.getElementById("exportBtn");
+    if (exportBtn) exportBtn.addEventListener("click", exportRecords);
+
+    const importBtn = document.getElementById("importBtn");
+    const importFile = document.getElementById("importFile");
+    if (importBtn && importFile) {
+      importBtn.addEventListener("click", () => importFile.click());
+      importFile.addEventListener("change", () => {
+        const file = importFile.files && importFile.files[0];
+        handleImportFile(file || null);
+      });
+    }
+
+    const dialog = document.getElementById("confirmDialog");
+    if (dialog) {
+      dialog.addEventListener("close", () => {
+        if (dialog.returnValue === "confirm") applyImport();
+        else pendingImport = null;
+        if (importFile) importFile.value = "";
+      });
+    }
+
+    const printBtn = document.getElementById("printBtn");
+    if (printBtn) printBtn.addEventListener("click", () => window.print());
+
+    window.addEventListener("beforeprint", () => {
+      const openDetails = document.querySelectorAll(".howto[open]");
+      openDetails.forEach((item) => item.removeAttribute("open"));
+    });
+  }
+
+  function init() {
+    initStore();
+    buildNav();
+    renderCountdown();
+    bindEvents();
+    selectedDate = initialDate();
+    renderDay();
+    updateChrome({ center: true });
+    if (STORE.loadedFromDisk) setSaveState("saved", "本机记录已载入");
+  }
+
+  init();
+})();
+
+  </script>
+</body>
+</html>
