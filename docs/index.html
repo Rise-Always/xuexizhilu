@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>学习之路·全国公开版 — 官方免费下载</title>
+<meta name="description" content="学习之路·全国公开版官方下载页：安卓APK、Windows电脑版、网页离线包免费下载，纯离线、无联网权限、新高考真题题库。">
+<style>
+:root { --g:#1b6b4e; --gd:#124e38; --gl:#eaf5ef; --ink:#1d2b24; --sub:#56675e; --bg:#f4f7f5; --card:#fff; --amber:#b45309; --amberbg:#fff7ed; --amberbd:#fdba74; }
+* { box-sizing:border-box; -webkit-tap-highlight-color:transparent; }
+body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif; background:var(--bg); color:var(--ink); line-height:1.6; }
+.wrap { max-width:880px; margin:0 auto; padding:18px 14px 48px; }
+.hero { background:linear-gradient(135deg,#165c43,#238460); color:#fff; border-radius:20px; padding:24px 20px; box-shadow:0 10px 28px rgba(22,92,67,.18); }
+.badges { display:flex; flex-wrap:wrap; gap:8px; margin-bottom:12px; }
+.badge { background:rgba(255,255,255,.18); font-size:12px; padding:3px 10px; border-radius:999px; }
+.hero h1 { margin:0 0 8px; font-size:28px; line-height:1.25; }
+.hero p { margin:4px 0; opacity:.94; font-size:14px; }
+.notice { margin-top:14px; border-radius:16px; padding:16px 16px; border:1px solid; }
+#wxNotice { display:none; background:var(--amberbg); border-color:var(--amberbd); color:#7c2d12; }
+#wxNotice h2 { margin:0 0 8px; font-size:18px; color:var(--amber); }
+#wxNotice ol { margin:6px 0 10px; padding-left:20px; font-size:14px; }
+#wxNotice li { margin-bottom:6px; }
+#browserNotice { background:var(--gl); border-color:#b7dfc8; color:#14532d; font-size:14px; }
+.hidden { display:none !important; }
+.btn-row { display:flex; flex-wrap:wrap; gap:10px; margin-top:10px; }
+.btn { display:inline-flex; align-items:center; justify-content:center; gap:6px; border:none; cursor:pointer; text-decoration:none; font-weight:700; font-size:15px; border-radius:12px; padding:13px 18px; min-height:48px; transition:transform .06s; text-align:center; }
+.btn:active { transform:scale(.98); }
+.btn-amber { background:#d97706; color:#fff; }
+.btn-outline { background:#fff; color:var(--g); border:1.5px solid var(--g); }
+.cards { display:grid; grid-template-columns:1fr; gap:14px; margin-top:16px; }
+@media(min-width:720px) { .cards { grid-template-columns:repeat(3,1fr); } .hero h1 { font-size:34px; } }
+.card { background:var(--card); border-radius:18px; padding:20px 18px; box-shadow:0 3px 14px rgba(20,50,35,.05); border:2px solid transparent; display:flex; flex-direction:column; }
+.card.rec { border-color:var(--g); position:relative; }
+.rectag { position:absolute; top:-12px; right:14px; background:var(--g); color:#fff; font-size:12px; padding:2px 10px; border-radius:999px; font-weight:700; }
+.card h3 { margin:0 0 4px; font-size:19px; }
+.meta { font-size:12.5px; color:var(--sub); margin-bottom:12px; }
+.card p.desc { font-size:13.5px; color:var(--sub); margin:0 0 14px; flex:1; }
+.dl-btn { width:100%; background:var(--g); color:#fff; font-size:16px; padding:14px 10px; }
+.dl-btn:hover { background:var(--gd); }
+.copy-btn { width:100%; margin-top:8px; background:#f1f5f3; color:var(--ink); font-weight:600; font-size:13.5px; min-height:42px; padding:10px; }
+.tip { font-size:12.5px; color:#6b7c72; margin-top:10px; background:#f8faf9; border-radius:10px; padding:9px 10px; }
+.section { background:#fff; border-radius:18px; padding:20px 18px; margin-top:16px; box-shadow:0 3px 14px rgba(20,50,35,.04); }
+.section h2 { margin:0 0 12px; font-size:19px; }
+.steps { display:grid; gap:10px; }
+.step { background:#f6faf8; border-radius:12px; padding:12px 14px; font-size:14px; }
+.step b { color:var(--g); }
+details { border-bottom:1px solid #eef2ef; padding:11px 0; }
+details:last-child { border-bottom:none; }
+summary { font-weight:700; font-size:15px; cursor:pointer; }
+details p { margin:8px 0 2px; font-size:13.5px; color:#46574d; }
+.shots { display:grid; grid-template-columns:1fr 1fr; gap:10px; }
+.shots img { width:100%; border-radius:10px; border:1px solid #e3ebe6; background:#fafafa; display:block; }
+.shots div { font-size:12px; color:var(--sub); text-align:center; margin-top:4px; }
+footer { text-align:center; font-size:12px; color:#738279; margin-top:24px; line-height:1.8; }
+footer a { color:var(--g); text-decoration:none; }
+#toast { position:fixed; left:50%; bottom:32px; transform:translateX(-50%) translateY(80px); background:#1d2b24; color:#fff; padding:11px 20px; border-radius:999px; font-size:14px; opacity:0; pointer-events:none; transition:all .25s; z-index:99; box-shadow:0 6px 20px rgba(0,0,0,.2); max-width:88vw; text-align:center; }
+#toast.show { opacity:1; transform:translateX(-50%) translateY(0); }
+.warn-strip { margin-top:12px; background:#fffbeb; border:1px solid #fde68a; color:#92400e; font-size:13px; padding:10px 12px; border-radius:12px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="hero">
+    <div class="badges">
+      <span class="badge">💯 永久免费开源</span>
+      <span class="badge">📴 100% 纯离线</span>
+      <span class="badge">🔒 无联网权限</span>
+      <span class="badge">🎯 新高考真题</span>
+    </div>
+    <h1>学习之路 · 全国公开版</h1>
+    <p>高中生自己做给自己的学习软件 · 全国通用 · v1.0.0</p>
+    <p>开学 4 步填进度自动排每日计划 · 九科高考真题 3123 道 · 错题本 · 番茄钟 · 可打印纸质学习包</p>
+  </div>
+
+  <div id="wxNotice" class="notice">
+    <h2>⚠️ 检测到你在「微信」里打开（这样操作即可正常下载）</h2>
+    <div style="font-size:14px;">微信不允许在微信内置页面里直接安装 APK。<b>如果你之前点链接看到「该网页可能存在文件下载内容」的黑底提示页，那是微信对所有安装包直链的统一提示，不是安装包坏了！</b>按下面任一方法下载：</div>
+    <ol>
+      <li><b>方法一（最省事）</b>：点屏幕<b>右上角「···」</b> → 选择<b>「在浏览器打开」</b>（iPhone 选「在 Safari 打开」）→ 再点下面的下载按钮，就能直接下载！</li>
+      <li><b>方法二（也很稳）</b>：点下面「复制下载页网址」或对应按钮下方的「复制链接」，然后<b>打开手机自带浏览器</b>（华为/小米/OPPO/vivo 浏览器、夸克、Chrome 等），粘贴到顶部地址栏打开下载。</li>
+    </ol>
+    <div class="btn-row">
+      <button class="btn btn-amber" onclick="copyText('https://rise-always.github.io/xuexizhilu/', '下载页网址已复制！请粘贴到手机浏览器地址栏打开')">📋 复制下载页网址</button>
+      <a class="btn btn-outline" href="https://github.com/Rise-Always/xuexizhilu/releases/latest">打开 GitHub 下载页</a>
+    </div>
+  </div>
+
+  <div id="browserNotice" class="notice">
+    ✅ 你正在普通浏览器中访问，点击下方绿色按钮即可直接下载！<b>建议收藏本页网址</b>：以后软件更新版本，本页按钮会自动指向最新版安装包。
+  </div>
+
+  <div class="cards">
+    <div class="card" id="card-android">
+      <span class="rectag hidden" id="tag-android">📱 你的手机选这个</span>
+      <h3>📱 安卓手机版</h3>
+      <div class="meta">APK 安装包 · 约 10 MB · Android 7.0 及以上</div>
+      <p class="desc">手机上直接安装使用。独立应用名「学习之路全国版」，不占原软件数据，断网也能正常学。</p>
+      <a class="btn dl-btn" href="https://github.com/Rise-Always/xuexizhilu/releases/latest/download/xuexizhilu-android-v1.0.0.apk">⬇ 下载安卓安装包</a>
+      <button class="btn copy-btn" onclick="copyText('https://github.com/Rise-Always/xuexizhilu/releases/latest/download/xuexizhilu-android-v1.0.0.apk', '安卓下载直链已复制！请粘贴到手机浏览器地址栏下载')">复制安卓下载链接</button>
+      <div class="tip">安装提示：下载完成后点击安装；若提示“未知来源应用”，点「设置」允许本次安装即可（本软件无联网权限，很安全）。</div>
+    </div>
+
+    <div class="card" id="card-win">
+      <span class="rectag hidden" id="tag-win">💻 你的电脑选这个</span>
+      <h3>💻 Windows 电脑版</h3>
+      <div class="meta">ZIP 安装压缩包 · 约 91 MB · Win10 / Win11</div>
+      <p class="desc">电脑大屏看知识点和题型库更爽。解压后双击安装程序，桌面会出现独立的「学习之路全国版」图标。</p>
+      <a class="btn dl-btn" href="https://github.com/Rise-Always/xuexizhilu/releases/latest/download/xuexizhilu-windows-v1.0.0.zip">⬇ 下载电脑版安装包</a>
+      <button class="btn copy-btn" onclick="copyText('https://github.com/Rise-Always/xuexizhilu/releases/latest/download/xuexizhilu-windows-v1.0.0.zip', '电脑版下载链接已复制！')">复制电脑版下载链接</button>
+      <div class="tip">安装提示：下载后右键 zip「全部解压」→ 双击里面的「学习之路全国版-安装程序.exe」。若弹蓝色 SmartScreen 提示，点「更多信息」→「仍要运行」。<b>请勿下载 Source code（那是源码）</b>。</div>
+    </div>
+
+    <div class="card" id="card-web">
+      <span class="rectag hidden" id="tag-ios">🍎 苹果设备选这个</span>
+      <h3>🍎 网页离线版</h3>
+      <div class="meta">ZIP 离线网页包 · 约 10 MB · 苹果/iPad/任意电脑</div>
+      <p class="desc">不用安装软件！适合 iPhone、iPad（可配合「文件」App 或电脑解压使用），也适合不想装软件的电脑。</p>
+      <a class="btn dl-btn" href="https://github.com/Rise-Always/xuexizhilu/releases/latest/download/xuexizhilu-web-offline-v1.0.0.zip">⬇ 下载网页离线包</a>
+      <button class="btn copy-btn" onclick="copyText('https://github.com/Rise-Always/xuexizhilu/releases/latest/download/xuexizhilu-web-offline-v1.0.0.zip', '网页离线包下载链接已复制！')">复制网页包下载链接</button>
+      <div class="tip">使用提示：电脑下载后右键「全部解压」，双击文件夹里的 <b>index.html</b> 用浏览器打开即可（务必整文件夹一起解压，别只拖出单个 html）。</div>
+    </div>
+  </div>
+
+  <div class="warn-strip">
+    ⚠️ <b>重要提醒</b>：请只在本页面下载以 <code>xuexizhilu-</code> 开头的安装包。<b>不要</b>去 GitHub 仓库点绿色「Code」按钮下载 ZIP 或点「Source code」——那些是程序员看的源代码，不是能安装使用的软件！
+  </div>
+
+  <div class="section">
+    <h2>🚀 第一次打开怎么用？（30 秒上手）</h2>
+    <div class="steps">
+      <div class="step"><b>第 1 步 · 填你的真实情况</b>：第一次打开会弹出 4 步小向导，依次选年级 → 选科（3+1+2 或 3+3 都行）→ 填各科课本<b>学到第几章</b> → 填作息和在校能不能用手机，点「生成专属计划」。</div>
+      <div class="step"><b>第 2 步 · 每天跟着自动计划学</b>：软件按你的真实进度自动排每天任务（不会塞你没学过的章节）。任务随便改：打勾完成、加减分钟、移到明天、锁定、添加自己的任务都可以。</div>
+      <div class="step"><b>第 3 步 · 在校没手机也能用</b>：计划页把当天切为「在校纸质日」，点「打印今日 / 本周 A4 学习包」，打印出来带去学校照着纸学，周末回家再录入打勾！</div>
+      <div class="step"><b>💾 养成备份好习惯</b>：所有记录只存在你自己设备上。想换手机/电脑或防误删，在软件「档案中心 / 设置」里点「导出备份」保存备份文件即可随时恢复。</div>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>📸 软件真实界面预览</h2>
+    <div class="shots">
+      <div><img src="images/01-wizard.png" alt="新手向导" loading="lazy"><div>4 步建档：选科与薄弱项</div></div>
+      <div><img src="images/02-home.png" alt="专属首页" loading="lazy"><div>首页档案卡 + 今日计划</div></div>
+      <div><img src="images/03-plan.png" alt="每日计划" loading="lazy"><div>自动排计划 · 自由改 · 打印纸质包</div></div>
+      <div><img src="images/04-types.png" alt="题型库" loading="lazy"><div>高考真题标注年份卷别题号 · 在线判分</div></div>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>❓ 常见问题</h2>
+    <details open>
+      <summary>微信里点链接弹出「该网页可能存在文件下载内容」怎么办？</summary>
+      <p>这是微信对<b>所有</b>直接下载 .apk 链接的统一安全拦截，和软件本身无关。请回到本下载页，点右上角「···」→「在浏览器打开」，或者点「复制安卓下载链接」粘贴到手机自带浏览器地址栏里下载，就不会再出现那个提示。</p>
+    </details>
+    <details>
+      <summary>打不开 GitHub 或下载慢怎么办？</summary>
+      <p>GitHub 服务器在海外，个别网络环境下偶尔抽风。可以试试：① 手机从 Wi-Fi 切换成 5G/4G 流量下载；② 稍等几分钟再打开本页重试；③ 直接打开 <a href="https://github.com/Rise-Always/xuexizhilu/releases/latest" style="color:var(--g)">GitHub Release 官方下载页</a> 下载。</p>
+    </details>
+    <details>
+      <summary>软件会联网上传我的成绩吗？</summary>
+      <p>完全不会！本软件 100% 离线运行，安卓安装包<b>没有申请任何网络权限</b>，所有学习记录、错题、计划都只保存在你自己的手机或电脑本地。</p>
+    </details>
+    <details>
+      <summary>知识点和题库是真的吗？</summary>
+      <p>内置数理化地 75 章 410 课时精讲与学习方法资料；题型库收录 3123 道经过去重与新高考考纲过滤的高考真题，每题标注年份、卷别、科目、题号，删掉新高考不考题型与依赖图片的题。题库原始公开来源：GAOKAO-Bench（Apache-2.0）与 CNExams，仅用于个人学习交流。</p>
+    </details>
+  </div>
+
+  <footer>
+    <div>GitHub 开源仓库：<a href="https://github.com/Rise-Always/xuexizhilu">github.com/Rise-Always/xuexizhilu</a>（MIT 开源）</div>
+    <div>本软件完全免费，仅供高中生个人学习交流使用 · <a href="https://github.com/Rise-Always/xuexizhilu/releases/latest">Release 版本历史</a></div>
+  </footer>
+</div>
+
+<div id="toast"></div>
+<script>
+(function() {
+  var ua = navigator.userAgent || '';
+  var isWx = /MicroMessenger/i.test(ua);
+  if (isWx) {
+    document.getElementById('wxNotice').style.display = 'block';
+    document.getElementById('browserNotice').className = 'notice hidden';
+  }
+  if (/Android/i.test(ua)) {
+    document.getElementById('card-android').classList.add('rec');
+    document.getElementById('tag-android').classList.remove('hidden');
+  } else if (/iPhone|iPad|iPod/i.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1)) {
+    document.getElementById('card-web').classList.add('rec');
+    document.getElementById('tag-ios').classList.remove('hidden');
+  } else if (/Windows|Macintosh|Linux/i.test(ua)) {
+    document.getElementById('card-win').classList.add('rec');
+    document.getElementById('tag-win').classList.remove('hidden');
+  }
+})();
+
+var toastTimer = null;
+function showToast(msg) {
+  var t = document.getElementById('toast');
+  t.textContent = msg;
+  t.classList.add('show');
+  if (toastTimer) clearTimeout(toastTimer);
+  toastTimer = setTimeout(function() { t.classList.remove('show'); }, 3200);
+}
+
+function copyText(text, okMsg) {
+  function fallback() {
+    try {
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.left = '-9999px';
+      ta.style.top = '0';
+      document.body.appendChild(ta);
+      ta.focus();
+      ta.select();
+      var ok = document.execCommand('copy');
+      document.body.removeChild(ta);
+      showToast(ok ? okMsg : '复制未成功，请长按链接手动复制：' + text);
+    } catch (e) {
+      showToast('请长按下方链接手动复制：' + text);
+    }
+  }
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(text).then(function() { showToast(okMsg); }).catch(fallback);
+  } else {
+    fallback();
+  }
+}
+</script>
+</body>
+</html>
